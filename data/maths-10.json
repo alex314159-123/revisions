@@ -90,6 +90,23 @@
    "indication": "Séparer un nombre fixé $N$ de premiers termes (chacun $\\leqslant C\\frac{n^N}{2^n}\\to0$) et la fin de la somme (majorée par $\\varepsilon$ grâce au binôme $\\sum\\binom nk=2^n$)."
   },
   {
+   "num": "10.9",
+   "titre": "Lemme de Fekete",
+   "etoiles": 4,
+   "questions": [
+    {
+     "t": "Soit $(a_n)_{n\\geqslant1}$ réelle telle que $a_{i+j}\\leqslant a_i+a_j$ pour tous $i,j\\geqslant1$, et $E:=\\left\\{\\frac{a_k}{k},\\ k\\in\\mathbb{N}^*\\right\\}$. Si $E$ est minorée, montrer que $\\frac{a_n}{n}\\to\\inf(E)$."
+    },
+    {
+     "t": "Si $E$ n'est pas minorée, montrer que $\\frac{a_n}{n}\\to-\\infty$."
+    },
+    {
+     "t": "Soit $(a_n)$ strictement positive telle que $a_{i+j}\\leqslant a_ia_j$. Montrer que $(a_n)^{1/n}\\to\\inf_{k\\geqslant1}(a_k)^{1/k}$."
+    }
+   ],
+   "indication": "Fixer une longueur de bloc $k$ et utiliser la division euclidienne $n=qk+r$ ; pour la version multiplicative, passer au logarithme."
+  },
+  {
    "num": "10.10",
    "titre": "Suites adjacentes",
    "etoiles": 2,
@@ -233,6 +250,27 @@
    "indication": "Chercher des intervalles stables et le signe de $f(x)-x$. Pour 2, $f$ est décroissante : étudier $f\\circ f$ et les suites extraites paires et impaires."
   },
   {
+   "num": "10.19",
+   "titre": "Une condition initiale bien choisie",
+   "etoiles": 4,
+   "enonce": "Pour $a\\in\\mathbb{R}$, on note $x^{(a)}$ la suite définie par $x_0^{(a)}=a$ et $x_{n+1}^{(a)}=\\left(x_n^{(a)}\\right)^2-100+\\sin(n)$.",
+   "questions": [
+    {
+     "t": "Montrer que si $x^{(a)}$ est bornée et à valeurs positives, tous ses termes sont dans $[9,11]$."
+    },
+    {
+     "t": "Pour $n\\in\\mathbb{N}$, on pose $g_n:[9,11]\\to\\mathbb{R}$, $t\\mapsto\\sqrt{t+100-\\sin(n)}$. Montrer que $g_n([9,11])\\subset[9,11]$ et que $|g_n(s)-g_n(t)|\\leqslant\\frac{1}{18}|s-t|$."
+    },
+    {
+     "t": "On pose $I_0:=[9,11]$ et $I_N:=(g_0\\circ\\dots\\circ g_{N-1})([9,11])$. Montrer que les $I_N$ sont des segments non vides emboîtés et que leur longueur tend vers $0$."
+    },
+    {
+     "t": "En déduire qu'il existe un unique $a$ tel que $x^{(a)}$ soit bornée et à valeurs positives."
+    }
+   ],
+   "indication": "Reconstruire les premiers termes en remontant la récurrence depuis un rang fixé, puis utiliser le théorème des segments emboîtés."
+  },
+  {
    "num": "10.20",
    "titre": "Suites u et (−1)ⁿu",
    "etoiles": 1,
@@ -263,6 +301,36 @@
     }
    ],
    "indication": "Utiliser la propriété avec $\\varepsilon=1$ pour borner ; puis combiner Bolzano-Weierstrass et l'inégalité triangulaire $|u_n-\\ell|\\leqslant|u_n-u_{\\varphi(m)}|+|u_{\\varphi(m)}-\\ell|$."
+  },
+  {
+   "num": "10.23",
+   "titre": "Valeurs d'adhérence",
+   "etoiles": 4,
+   "enonce": "Soit $u$ une suite réelle. $\\lambda\\in\\mathbb{R}$ est une valeur d'adhérence de $u$ s'il existe une extractrice $\\varphi$ telle que $u_{\\varphi(n)}\\to\\lambda$. On note $\\mathrm{Adh}(u)$ leur ensemble. (À partir de la question 5, $u$ est bornée.)",
+   "questions": [
+    {
+     "t": "Quel est l'ensemble des valeurs d'adhérence d'une suite convergente ?"
+    },
+    {
+     "t": "Quel est $\\mathrm{Adh}(u)$ pour $u=(n)_{n\\in\\mathbb{N}}$ ?"
+    },
+    {
+     "t": "Quel est $\\mathrm{Adh}(u)$ pour $u=((-1)^n)_{n\\in\\mathbb{N}}$ ?"
+    },
+    {
+     "t": "Montrer que $\\lambda\\in\\mathrm{Adh}(u)$ si et seulement si, pour tout $\\varepsilon>0$, $\\{n\\mid u_n\\in[\\lambda-\\varepsilon,\\lambda+\\varepsilon]\\}$ est infini."
+    },
+    {
+     "t": "Montrer que $\\mathrm{Adh}(u)$ admet un plus petit et un plus grand élément."
+    },
+    {
+     "t": "Montrer que $\\sup_{k\\geqslant n}u_k\\to\\max(\\mathrm{Adh}(u))$ et $\\inf_{k\\geqslant n}u_k\\to\\min(\\mathrm{Adh}(u))$."
+    },
+    {
+     "t": "Montrer que $u$ converge si et seulement si $\\mathrm{Adh}(u)$ est un singleton."
+    }
+   ],
+   "indication": "Choisir des indices dans des intervalles centrés en $\\lambda$ de rayons de plus en plus petits. Pour les extrêmes de $\\mathrm{Adh}(u)$, appliquer le critère de la question 4."
   },
   {
    "num": "10.24",

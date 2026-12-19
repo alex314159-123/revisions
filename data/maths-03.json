@@ -100,6 +100,38 @@
    "indication": "Écrire $z=x+iy$, puis identifier parties réelle et imaginaire. Factoriser les relations obtenues et distinguer les cas."
   },
   {
+   "num": "3.9",
+   "titre": "Une racine carrée explicite",
+   "etoiles": 4,
+   "enonce": "Soit $z\\in\\mathbb{C}\\setminus\\mathbb{R}_-$. Montrer que $\\left(\\frac{z+|z|}{\\sqrt{\\mathrm{Re}(z)+|z|}}\\right)^2=2z$.",
+   "indication": "Vérifier d'abord que $\\mathrm{Re}(z)+|z|>0$. Développer ensuite $(z+|z|)^2$ et utiliser $z+\\overline z=2\\,\\mathrm{Re}(z)$ et $z\\overline z=|z|^2$."
+  },
+  {
+   "num": "3.10",
+   "titre": "Un ensemble de complexes",
+   "etoiles": 4,
+   "enonce": "On note $A$ l'ensemble des $z\\in\\mathbb{C}\\setminus\\{-i\\}$ tels que $\\frac{z^2}{z+i}$ soit imaginaire pur.",
+   "questions": [
+    {
+     "t": "Soit $z\\in\\mathbb{C}\\setminus\\{-i\\}$. Montrer que $z\\in A$ si et seulement si $\\overline z=-z$ ou $|z|^2+2\\,\\mathrm{Im}(z)=0$."
+    },
+    {
+     "t": "Représenter graphiquement l'ensemble $A$."
+    },
+    {
+     "t": "Montrer que, pour tout $a\\in\\mathbb{R}$, l'ensemble des solutions de $z^2+2iaz-2a=0$, d'inconnue $z\\in\\mathbb{C}$, est inclus dans $A$."
+    }
+   ],
+   "indication": "Un complexe est imaginaire pur si sa somme avec son conjugué est nulle. Pour la dernière question, regrouper les termes contenant le paramètre pour faire apparaître $z+i$, après avoir exclu $z=-i$."
+  },
+  {
+   "num": "3.11",
+   "titre": "Un produit réel",
+   "etoiles": 4,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$ et $(z_1,\\dots,z_n)\\in(\\mathbb{C}^*)^n$ de même module. Montrer que $\\frac{(z_1+z_2)\\cdots(z_{n-1}+z_n)(z_n+z_1)}{z_1z_2\\cdots z_n}$ est réel.",
+   "indication": "Noter $r$ le module commun et calculer le conjugué du quotient (avec $\\overline{z_k}=\\frac{r^2}{z_k}$). Utiliser la convention $z_{n+1}=z_1$ pour réorganiser les facteurs."
+  },
+  {
    "num": "3.12",
    "titre": "Puissances",
    "etoiles": 2,
@@ -194,6 +226,13 @@
    "indication": "Traiter $z=0$, puis imposer que $z^3$ soit réel à l'aide d'un argument. Distinguer ensuite les deux signes possibles de $z^3$."
   },
   {
+   "num": "3.22",
+   "titre": "Distances entières",
+   "etoiles": 4,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Montrer qu'il existe $(z_1,\\dots,z_n)\\in\\mathbb{C}^n$ tel que $|z_1|=\\dots=|z_n|$ et que, pour tout $(k,\\ell)\\in[\\![1,n]\\!]^2$ avec $k\\neq\\ell$, $|z_k-z_\\ell|\\in\\mathbb{N}$.",
+   "indication": "Chercher des nombres de la forme $\\frac{1+it}{1-it}$ avec $t\\in\\mathbb{Q}$ et $\\sqrt{1+t^2}\\in\\mathbb{Q}$. Terminer par une homothétie."
+  },
+  {
    "num": "3.23",
    "titre": "Linéarisation",
    "etoiles": 2,
@@ -264,6 +303,13 @@
     }
    ],
    "indication": "$C_n+iS_n=(1+e^{ix})^n$, puis angle moitié : $C_n=2^n\\cos^n\\frac x2\\cos\\frac{nx}{2}$. $D_n$ est la partie réelle d'une somme géométrique de raison $-\\frac{e^{ix}}{2}$."
+  },
+  {
+   "num": "3.29",
+   "titre": "Somme de $|\\cos k|$",
+   "etoiles": 4,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Montrer que $\\sum_{k=1}^n|\\cos(k)|\\geqslant\\frac n2-\\frac{1}{2\\sin(1)}$.",
+   "indication": "Comparer $|\\cos(k)|$ et $\\cos^2(k)$, puis utiliser une formule de duplication et le calcul d'une somme de cosinus."
   },
   {
    "num": "3.30",
@@ -441,6 +487,13 @@
    "indication": "Calculer le discriminant et reconnaître un carré. Résultat : $\\left\\{-\\frac{1+i}{2},-\\frac{a(1-i)}{2}\\right\\}$ (confondues ssi $a=i$)."
   },
   {
+   "num": "3.44",
+   "titre": "Trois complexes de module 1",
+   "etoiles": 4,
+   "enonce": "Soient $a$, $b$, $c$ trois nombres complexes de module $1$. Déterminer une CNS pour que $a+b+c=0$.",
+   "indication": "Calculer $\\frac1a+\\frac1b+\\frac1c$ en tenant compte du fait que $a$, $b$, $c$ sont de module $1$."
+  },
+  {
    "num": "3.45",
    "titre": "Racines cinquièmes",
    "etoiles": 2,
@@ -521,11 +574,99 @@
    "indication": "1 : se ramener à une racine cinquième de l'unité (attention au dénominateur). 2 : forme algébrique, puis égaler parties réelle et imaginaire."
   },
   {
+   "num": "3.51",
+   "titre": "Équation par changement d'inconnue",
+   "etoiles": 4,
+   "questions": [
+    {
+     "t": "Résoudre l'équation $Z^3+Z^2+Z+1=0$, d'inconnue $Z\\in\\mathbb{C}$."
+    },
+    {
+     "t": "Résoudre $\\left(\\frac{z+i}{z-i}\\right)^3+\\left(\\frac{z+i}{z-i}\\right)^2+\\frac{z+i}{z-i}+1=0$, d'inconnue $z\\in\\mathbb{C}\\setminus\\{i\\}$."
+    }
+   ],
+   "indication": "Factoriser le premier polynôme par regroupement. Puis poser $Z=\\frac{z+i}{z-i}$ et contrôler les valeurs exclues au retour à $z$."
+  },
+  {
+   "num": "3.52",
+   "titre": "Produit et somme sur les racines de l'unité",
+   "etoiles": 4,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. On pose $\\omega:=e^{2i\\pi/n}$. Calculer :",
+   "questions": [
+    {
+     "t": "$\\prod_{k=0}^{n-1}\\omega^k$ ;"
+    },
+    {
+     "t": "$\\sum_{p=0}^{n-1}(1+\\omega^p)^n$."
+    }
+   ],
+   "indication": "Additionner les exposants pour le produit. Pour la somme, développer par le binôme, échanger les deux sommes et reconnaître des sommes de puissances de $\\omega$."
+  },
+  {
+   "num": "3.53",
+   "titre": "Points alignés",
+   "etoiles": 4,
+   "enonce": "Soient $n\\in\\mathbb{N}^*$, $a\\in\\mathbb{U}$ et $z_0,\\dots,z_{n-1}$ les racines $n$-ièmes de $a$.",
+   "questions": [
+    {
+     "t": "Pour tout $k\\in[\\![0,n-1]\\!]$, écrire $(1+z_k)^n$ sous la forme $R_ke^{i\\theta_k}$ avec $(R_k,\\theta_k)\\in\\mathbb{R}^2$."
+    },
+    {
+     "t": "En déduire que les points d'affixes $(1+z_0)^n,\\dots,(1+z_{n-1})^n$ sont alignés."
+    }
+   ],
+   "indication": "Choisir un argument de $a$, exprimer ses racines et factoriser chaque $1+z_k$ par l'angle moitié. Comparer ensuite les directions des nombres obtenus après élévation à la puissance $n$."
+  },
+  {
+   "num": "3.54",
+   "titre": "Produit de sinus",
+   "etoiles": 4,
+   "enonce": "Soient $a\\in\\mathbb{R}$ et $n\\in\\mathbb{N}^*$.",
+   "questions": [
+    {
+     "t": "Résoudre l'équation $(z+1)^n=\\cos(2na)+i\\sin(2na)$, d'inconnue $z\\in\\mathbb{C}$."
+    },
+    {
+     "t": "En déduire une expression simple de $P_n(a):=\\prod_{k=0}^{n-1}\\sin\\left(a+\\frac{k\\pi}{n}\\right)$."
+    }
+   ],
+   "indication": "Utiliser les racines $n$-ièmes. Pour le produit, factoriser le polynôme associé à l'équation, comparer les termes constants et utiliser l'angle moitié."
+  },
+  {
    "num": "3.55",
    "titre": "Alignement de z, z², z⁴",
    "etoiles": 3,
    "enonce": "Déterminer l'ensemble des points d'affixe $z$ tels que les points d'affixes $z$, $z^2$ et $z^4$ soient alignés.",
    "indication": "Traiter les cas où des points sont égaux, puis utiliser le critère $\\frac{z^4-z}{z^2-z}\\in\\mathbb{R}$, à factoriser avant de passer à la forme algébrique."
+  },
+  {
+   "num": "3.56",
+   "titre": "Un polynôme de degré 6",
+   "etoiles": 4,
+   "enonce": "Soient $\\theta\\in\\mathbb{R}$ et $P:=X^6-2\\cos(\\theta)X^3+1$.",
+   "questions": [
+    {
+     "t": "Factoriser $P$ en un produit de trois trinômes à coefficients réels."
+    },
+    {
+     "t": "Résoudre l'équation $z^6-2z^3\\cos(\\theta)+1=0$, d'inconnue $z\\in\\mathbb{C}$."
+    }
+   ],
+   "indication": "$P$ est de la forme $Q(X^3)$ avec $Q$ un trinôme. Déterminer les racines complexes de $P$, puis regrouper les racines conjuguées pour obtenir des trinômes réels."
+  },
+  {
+   "num": "3.57",
+   "titre": "Solutions réelles",
+   "etoiles": 4,
+   "enonce": "Soient $a\\in\\mathbb{C}$ et $n\\in\\mathbb{N}^*$, avec $a\\notin\\{-1,1\\}$. Montrer qu'une CNS pour que l'équation $\\left(\\frac{1+ix}{1-ix}\\right)^n=a$, d'inconnue $x\\in\\mathbb{C}\\setminus\\{-i\\}$, admette au moins une solution réelle est $|a|=1$, et résoudre l'équation dans ce cas.",
+   "indication": "Si $x$ est réel, $1-ix$ est le conjugué de $1+ix$."
+  },
+  {
+   "num": "3.58",
+   "titre": "Triangle équilatéral",
+   "etoiles": 5,
+   "enonce": "Montrer que $a$, $b$, $c$ sont les affixes des sommets d'un triangle équilatéral si et seulement si $a^2+b^2+c^2=ab+ac+bc$.",
+   "indication": "$abc$ est équilatéral ssi $c$ est l'image de $b$ par la rotation de centre $a$ et d'angle $\\pm\\frac\\pi3$. Utiliser : $u\\in\\{\\alpha,\\beta\\}\\iff(u-\\alpha)(u-\\beta)=0$."
   },
   {
    "num": "3.59",
@@ -587,6 +728,62 @@
    "etoiles": 3,
    "enonce": "Soient $A$, $B$, $C$ d'affixes $a$, $b$, $c$. Montrer que $ABC$ est équilatéral direct si et seulement si $a+bj+cj^2=0$.",
    "indication": "Utiliser $1+j+j^2=0$ pour faire apparaître $b-a$ et $c-a$, puis reconnaître une rotation d'angle $\\frac\\pi3$."
+  },
+  {
+   "num": "3.65",
+   "titre": "Triangle rectangle isocèle",
+   "etoiles": 4,
+   "enonce": "Déterminer les $z\\in\\mathbb{C}\\setminus\\{0,1,i\\}$ tels que le triangle de sommets d'affixes $z$, $i$ et $iz$ soit rectangle isocèle en le point d'affixe $i$.",
+   "indication": "Comparer les deux vecteurs issus du sommet $i$ : « rectangle isocèle » se traduit par une rotation d'un quart de tour dans un sens ou dans l'autre."
+  },
+  {
+   "num": "3.66",
+   "titre": "Triangle et racines carrées",
+   "etoiles": 4,
+   "enonce": "Déterminer les $z\\in\\mathbb{C}$ tels que les points d'affixes $z$ et les deux racines carrées de $z$ forment un triangle rectangle en le point d'affixe $z$.",
+   "indication": "Noter $w$ une racine carrée de $z$ ($z=w^2$). Écrire le quotient des affixes des deux vecteurs issus de $z$, après avoir exclu les triangles dégénérés."
+  },
+  {
+   "num": "3.67",
+   "titre": "Droite d'Euler",
+   "etoiles": 4,
+   "questions": [
+    {
+     "t": "Soient $A$, $B$, $C$ distincts d'affixes $a$, $b$, $c$, avec $ABC$ inscrit dans un cercle de centre $O$. Montrer que le point $H$ d'affixe $h=a+b+c$ est l'orthocentre de $ABC$."
+    },
+    {
+     "t": "En déduire que le centre de gravité, le centre du cercle circonscrit et l'orthocentre d'un triangle sont alignés."
+    }
+   ],
+   "indication": "Utiliser $|a|=|b|=|c|$ pour montrer que $H$ est sur une hauteur, puis permuter les sommets. Ensuite, placer l'origine au centre du cercle circonscrit et exprimer l'affixe du centre de gravité."
+  },
+  {
+   "num": "3.68",
+   "titre": "Polygone des milieux",
+   "etoiles": 5,
+   "enonce": "Soit $n\\geqslant3$, $(z_1,\\dots,z_n)\\in\\mathbb{C}^n$ et $m:=\\frac1n\\sum_{r=1}^nz_r$. Pour tout $r$, on pose $z_r^{(0)}:=z_r$ et $z_r^{(k+1)}$ l'affixe du milieu de $[z_r^{(k)},z_{r+1}^{(k)}]$, avec $z_{n+1}^{(k)}:=z_1^{(k)}$. Montrer que pour tout $r\\in[\\![1,n]\\!]$, $|z_r^{(k)}-m|\\xrightarrow[k\\to+\\infty]{}0$.",
+   "indication": "Poser $\\omega=e^{2i\\pi/n}$ et étudier, pour $p\\in[\\![0,n-1]\\!]$, les sommes $\\sum_{r=1}^nz_r^{(k)}\\omega^{-p(r-1)}$ en fonction de $k$. Retrouver ensuite chaque $z_r^{(k)}$ à l'aide de sommes géométriques."
+  },
+  {
+   "num": "3.69",
+   "titre": "Isomorphismes de $\\mathbb{C}$ fixant $\\mathbb{R}$",
+   "etoiles": 3,
+   "enonce": "Soit $\\varphi:\\mathbb{C}\\to\\mathbb{C}$ un isomorphisme de corps tel que $\\varphi(x)=x$ pour tout $x\\in\\mathbb{R}$. Montrer que $\\varphi=\\mathrm{Id}_\\mathbb{C}$ ou $\\varphi:z\\mapsto\\overline z$.",
+   "indication": "Déterminer les valeurs possibles de $\\varphi(i)$, puis utiliser la forme algébrique."
+  },
+  {
+   "num": "3.70",
+   "titre": "Morphismes de $\\mathbb{Q}$ dans $\\mathbb{Z}$",
+   "etoiles": 5,
+   "enonce": "Déterminer l'ensemble des morphismes de groupes de $(\\mathbb{Q},+)$ dans $(\\mathbb{Z},+)$.",
+   "indication": "Exploiter $1=n\\times\\frac1n$ pour tout $n\\in\\mathbb{N}^*$ et l'additivité du morphisme."
+  },
+  {
+   "num": "3.71",
+   "titre": "Automorphismes de $\\mathbb{R}$",
+   "etoiles": 5,
+   "enonce": "Déterminer l'ensemble des isomorphismes de corps de $(\\mathbb{R},+,\\times)$ dans lui-même.",
+   "indication": "Étudier l'action d'un tel morphisme sur les rationnels et sur les carrés, puis sa croissance. Conclure avec des encadrements obtenus à l'aide de la partie entière."
   }
  ],
  "fiche": [

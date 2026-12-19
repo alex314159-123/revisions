@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '1.0';
+const VERSION = '1.1';
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const view = $('#view');
@@ -39,7 +39,7 @@ async function idb(store, mode, fn) {
   });
 }
 
-const DEFAULT = { progress: {}, cards: {}, plans: {}, newLog: {}, settings: { exPerDay: 3, newCards: 15, essOnly: false }, lastBackup: null };
+const DEFAULT = { progress: {}, cards: {}, plans: {}, newLog: {}, settings: { exPerDay: 3, essOnly: false }, lastBackup: null };
 let S;
 async function loadState() {
   const saved = await idb('kv', 'readonly', s => s.get('state'));
@@ -59,11 +59,13 @@ async function loadContent() {
   try {
     const idx = await fetch('data/index.json').then(r => r.json());
     base = await Promise.all(idx.map(f => fetch('data/' + f).then(r => r.json())));
+    base.forEach(c => { c.pdf = `pdf/${c.id}.pdf`; });
   } catch (e) { console.warn('Contenu intégré indisponible', e); }
   const imp = (await idb('content', 'readonly', s => s.getAll())) || [];
   const m = new Map();
   [...base, ...imp].forEach(c => m.set(c.id, c));
-  CH = [...m.values()].sort((a, b) => a.matiere === b.matiere ? a.ordre - b.ordre : a.matiere === 'maths' ? -1 : 1);
+  // L'appli ne garde que les maths pour l'instant
+  CH = [...m.values()].filter(c => c.matiere === 'maths').sort((a, b) => a.ordre - b.ordre);
 }
 const chap = id => CH.find(c => c.id === id);
 const mathsChapters = () => CH.filter(c => c.matiere === 'maths');
@@ -74,6 +76,8 @@ const eligible = () => { const m = mathsChapters(); return m.slice(0, Math.max(0
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function tex(t, display) {
   if (!window.katex) return esc(display ? `$$${t}$$` : `$${t}$`);
+  // Dans le texte, sommes, produits, intégrales et fractions sont affichés en grand (bornes au-dessus et en dessous) : plus lisible
+  if (!display && /\\(sum|prod|int|bigcup|bigcap|lim|frac|binom)(?![a-zA-Z])/.test(t)) t = '\\displaystyle ' + t;
   try { return katex.renderToString(t, { displayMode: display, throwOnError: false }); } catch { return esc(t); }
 }
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|\n)- /g, '$1• ').replace(/\n/g, '<br>');
@@ -184,15 +188,19 @@ function cardQueue(scope) {
     .sort((a, b) => S.cards[a.id].due.localeCompare(S.cards[b.id].due));
   let nw = cs.filter(k => !S.cards[k.id]);
   if (scope === 'all') {
-    // nouvelles cartes : on alterne les chapitres, dans la limite quotidienne
+    // Cartes jamais vues : toutes proposées (pas de limite), en alternant les chapitres
     const by = new Map();
     nw.forEach(k => { if (!by.has(k.ch.id)) by.set(k.ch.id, []); by.get(k.ch.id).push(k); });
     const lists = [...by.values()], mixed = [];
     while (lists.some(l => l.length)) for (const l of lists) if (l.length) mixed.push(l.shift());
-    nw = mixed.slice(0, Math.max(0, S.settings.newCards - (S.newLog[t] || 0)));
+    nw = mixed;
   }
   return [...due, ...nw];
 }
+const cardCounts = () => {
+  const t = today(), cs = allCards(null);
+  return { due: cs.filter(k => S.cards[k.id] && S.cards[k.id].due <= t).length, nw: cs.filter(k => !S.cards[k.id]).length };
+};
 function rateCard(id, r) {
   const t = today();
   const isNew = !S.cards[id];
@@ -284,15 +292,21 @@ function vToday() {
     if (!ex) return;
     const done = slotDone(s);
     const qn = s.units.filter(isSub).map(u => +u.split('|')[2] + 1).sort((a, b) => a - b);
-    h += row(`#/ex/${cid}/${exn}?s=${i}`, done ? '✓' : i + 1, esc(ex.titre),
+    const r = row(`#/ex/${cid}/${exn}?s=${i}`, done ? '✓' : i + 1, esc(ex.titre),
       `Ch. ${esc(ch.code)} · Ex. ${esc(exn)} ${stars(ex.etoiles)}${qn.length ? ` · questions ${qn.join(', ')}` : ''}`, done ? 'done' : '');
+    // Un exercice ajouté avec « + Un exercice de plus » peut être retiré (s'il n'est pas encore noté)
+    const extra = s.extra || i >= S.settings.exPerDay;
+    const rated = s.units.some(u => S.progress[u]?.lastDate === t);
+    h += extra && !rated ? `<div class="slot">${r}<button class="rm" data-rm="${i}" aria-label="Retirer cet exercice">✕</button></div>` : r;
   });
   if (p.slots.length) h += `<button class="link" id="more">+ Un exercice de plus</button>`;
 
-  const n = cardQueue('all').length;
+  const { due, nw } = cardCounts();
+  const n = due + nw;
   h += `<h2 class="sec">Flashcards</h2>`;
-  h += n ? row('#/cards/all', '◆', `${n} carte${n > 1 ? 's' : ''} à revoir`, 'Maths et physique-chimie')
-    : `<div class="empty">Aucune carte à revoir aujourd'hui.</div>`;
+  h += n ? row('#/cards/all', '◆', `${n} carte${n > 1 ? 's' : ''} à revoir aujourd'hui`,
+      [due ? `${due} à revoir` : '', nw ? `${nw} jamais vue${nw > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · '))
+    : `<div class="empty">Aucune carte à revoir aujourd'hui. Bravo !</div>`;
 
   const hasData = Object.keys(S.progress).length || Object.keys(S.cards).length;
   if (hasData && (!S.lastBackup || diffDays(S.lastBackup, t) >= 7)) {
@@ -300,7 +314,11 @@ function vToday() {
   }
   view.innerHTML = h;
   $('#more')?.addEventListener('click', () => {
-    if (addSlot(p)) { save(); render(); } else toast('Plus aucun exercice disponible.');
+    if (addSlot(p)) { p.slots[p.slots.length - 1].extra = true; save(); render(); } else toast('Plus aucun exercice disponible.');
+  });
+  $$('[data-rm]', view).forEach(b => b.onclick = () => {
+    p.slots.splice(+b.dataset.rm, 1);
+    save(); render();
   });
 }
 
@@ -441,22 +459,14 @@ function vChapters() {
   setHeader('Chapitres');
   if (!CH.length) { view.innerHTML = `<div class="empty">Aucun chapitre pour l'instant.</div>`; return; }
   const elig = new Set(eligible().map(c => c.id));
-  let h = '';
-  for (const [m, lab] of [['maths', 'Mathématiques'], ['physique', 'Physique-chimie']]) {
-    const cs = CH.filter(c => c.matiere === m);
-    if (!cs.length) continue;
-    h += `<h2 class="sec">${lab}</h2>`;
-    for (const c of cs) {
-      if (m === 'maths') {
-        const { done, total } = mastery(c);
-        h += row(`#/chapter/${c.id}`, esc(c.code), esc(c.titre), `${done}/${total} maîtrisés${elig.has(c.id) ? '' : ' · pas encore proposé'}`);
-      } else {
-        h += row(`#/fiche/${c.id}`, esc(c.code), esc(c.titre), `${(c.cartes || []).length} flashcards`);
-      }
-    }
+  let h = '<div style="margin-top:14px"></div>';
+  for (const c of CH) {
+    const { done, total } = mastery(c);
+    h += row(`#/chapter/${c.id}`, esc(c.code), esc(c.titre), `${done}/${total} maîtrisés${elig.has(c.id) ? '' : ' · pas encore proposé'}`);
   }
   view.innerHTML = h;
 }
+const pdfLink = c => c.pdf ? `<div class="pdf">${row(c.pdf, '⎙', 'Cours complet (PDF)', 'Ouvre le PDF du chapitre').replace('<a ', '<a target="_blank" rel="noopener" ')}</div>` : '';
 function vChapter(id) {
   const c = chap(id);
   if (!c) return notFound();
@@ -474,32 +484,29 @@ function vChapter(id) {
       : dn ? `${dn}/${us.length} maîtrisées` : 'en cours';
     h += row(`#/ex/${c.id}/${ex.num}`, esc(ex.num), esc(ex.titre), `${stars(ex.etoiles)} · ${sub}`);
   }
-  view.innerHTML = h;
+  view.innerHTML = h + pdfLink(c);
 }
 
 /* ---------- Vue : fiches ---------- */
 function vFiches() {
   setHeader('Fiches');
   const n = cardQueue('all').length;
-  let h = n ? `<div style="margin-top:12px">${row('#/cards/all', '◆', `Réviser ${n} carte${n > 1 ? 's' : ''}`, 'Toutes matières')}</div>` : '';
+  let h = n ? `<div style="margin-top:12px">${row('#/cards/all', '◆', `Réviser ${n} carte${n > 1 ? 's' : ''}`, 'Tous les chapitres')}</div>` : '';
   const t = today();
-  for (const [m, lab] of [['maths', 'Mathématiques'], ['physique', 'Physique-chimie']]) {
-    const cs = CH.filter(c => c.matiere === m && (c.fiche?.length || c.cartes?.length));
-    if (!cs.length) continue;
-    h += `<h2 class="sec">${lab}</h2>`;
-    for (const c of cs) {
-      const ks = allCards(c.id);
-      const due = ks.filter(k => S.cards[k.id] && S.cards[k.id].due <= t).length;
-      const seen = ks.filter(k => S.cards[k.id]).length;
-      h += row(`#/fiche/${c.id}`, esc(c.code), esc(c.titre), `${seen}/${ks.length} cartes vues${due ? ` · ${due} à revoir` : ''}`);
-    }
+  const cs = CH.filter(c => c.fiche?.length || c.cartes?.length);
+  if (cs.length) h += `<h2 class="sec">Chapitres</h2>`;
+  for (const c of cs) {
+    const ks = allCards(c.id);
+    const due = ks.filter(k => S.cards[k.id] && S.cards[k.id].due <= t).length;
+    const seen = ks.filter(k => S.cards[k.id]).length;
+    h += row(`#/fiche/${c.id}`, esc(c.code), esc(c.titre), `${seen}/${ks.length} cartes vues${due ? ` · ${due} à revoir` : ''}`);
   }
   view.innerHTML = h || `<div class="empty">Aucune fiche pour l'instant.</div>`;
 }
 function vFiche(id) {
   const c = chap(id);
   if (!c) return notFound();
-  setHeader(c.matiere === 'maths' ? `Chapitre ${c.code}` : c.code, true);
+  setHeader(`Chapitre ${c.code}`, true);
   const ess = S.settings.essOnly;
   let h = `<h2 class="extitle">${esc(c.titre)}</h2>`;
   if (c.cartes?.length) h += `<a class="btn wide" href="#/cards/${c.id}">Flashcards du chapitre</a>`;
@@ -513,7 +520,7 @@ function vFiche(id) {
         ${e.nom ? `<div class="en">${rich(e.nom)}</div>` : ''}
         <div class="ec">${rich(e.contenu)}</div></div>`).join('');
   }
-  view.innerHTML = h;
+  view.innerHTML = h + pdfLink(c);
   $$('.seg button', view).forEach(b => b.onclick = () => { S.settings.essOnly = b.dataset.e === '1'; save(); vFiche(id); });
 }
 
@@ -531,11 +538,12 @@ function vCards(scope) {
     }
     const k = q[i];
     view.innerHTML = `<div class="prog"><div style="width:${(i / q.length) * 100}%"></div></div>
-      <p class="meta">${k.ch.matiere === 'maths' ? 'Ch. ' : ''}${esc(k.ch.code)} · ${esc(k.ch.titre)}${free ? ' · révision libre' : ''} — ${i + 1}/${q.length}</p>
+      <p class="meta">Ch. ${esc(k.ch.code)} · ${esc(k.ch.titre)}${free ? ' · révision libre' : ''} — ${i + 1}/${q.length}</p>
       <div class="card" id="card"><div class="recto">${rich(k.r)}</div><div class="verso hidden">${rich(k.v)}</div></div>
       <button class="btn wide" id="flip">Voir la réponse</button>
-      <div class="rb hidden" id="rb">${RATINGS.map(([key, l]) => `<button data-r="${key}" class="r-${key}">${l}</button>`).join('')}</div>`;
-    const flip = () => { $('.verso', view).classList.remove('hidden'); $('#flip').classList.add('hidden'); $('#rb').classList.remove('hidden'); };
+      <div class="rb hidden" id="rb">${RATINGS.map(([key, l]) => `<button data-r="${key}" class="r-${key}">${l}</button>`).join('')}</div>
+      <p class="hintline hidden" id="rbh">Raté : revient demain (et en fin de séance) · Difficile : ~2 j · Bien : ~4 j · Parfait : ~10 j. Ensuite, chaque réussite allonge le délai.</p>`;
+    const flip = () => { $('.verso', view).classList.remove('hidden'); $('#flip').classList.add('hidden'); $('#rb').classList.remove('hidden'); $('#rbh').classList.remove('hidden'); };
     $('#flip').onclick = flip;
     $('#card').onclick = flip;
     $$('#rb button').forEach(b => b.onclick = () => {
@@ -552,12 +560,12 @@ const GEN_PROMPT = String.raw`Transforme le cours de prépa MPSI ci-joint en un 
 
 Format :
 {
-  "id": "maths-12"  (ou "physique-E6", "physique-AM2"…),
-  "matiere": "maths" ou "physique",
-  "ordre": numéro servant au tri (nombre),
-  "code": "12" (ou "E6", "AM2"…),
+  "id": "maths-12",
+  "matiere": "maths",
+  "ordre": 12  (numéro du chapitre),
+  "code": "12",
   "titre": "Titre du chapitre",
-  "exercices": [   (maths uniquement : la feuille de TD, dans l'ordre)
+  "exercices": [   (la feuille de TD, dans l'ordre)
     { "num": "12.1", "titre": "…", "etoiles": nombre d'étoiles pleines (1 à 5),
       "enonce": "énoncé commun",
       "questions": [ { "t": "sous-question", "dur": true si marquée ✪, "ind": "indication propre à la question" } ],
@@ -614,7 +622,8 @@ async function importChapterText(txt) {
   try { data = JSON.parse(txt); } catch (e) { toast('JSON invalide : ' + e.message); return false; }
   const list = Array.isArray(data) ? data : [data];
   for (const c of list) {
-    if (!c.id || !c.titre || !['maths', 'physique'].includes(c.matiere)) { toast('Il manque id, titre ou matière.'); return false; }
+    if (!c.id || !c.titre) { toast('Il manque id ou titre.'); return false; }
+    c.matiere = 'maths';
     c.ordre = Number(c.ordre) || 0;
     c.code = String(c.code ?? c.ordre);
     await idb('content', 'readwrite', s => s.put(c));
@@ -631,9 +640,10 @@ async function vSettings() {
     <h2 class="sec">Sauvegarde</h2>
     <p class="m">Tes progrès et tes photos sont stockés uniquement sur ce téléphone. Sauvegarde-les régulièrement (Drive, mail…).${S.lastBackup ? ` Dernière sauvegarde : ${fmtDate(S.lastBackup)}.` : ''}</p>
     <div class="actions"><button class="btn" id="exp">Sauvegarder</button><button class="btn ghost" id="imp">Restaurer</button></div>
+    <h2 class="sec">Affichage</h2>
+    <label class="field">Thème <select id="theme">${[['light', 'Clair'], ['dark', 'Sombre'], ['auto', 'Comme le téléphone']].map(([v, l]) => `<option value="${v}" ${v === (localStorage.getItem('theme') || 'light') ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
     <h2 class="sec">Rythme</h2>
     <label class="field">Exercices par jour <select id="epd">${opt([2, 3, 4, 5], S.settings.exPerDay)}</select></label>
-    <label class="field">Nouvelles flashcards par jour <select id="nc">${opt([5, 10, 15, 20, 30, 50], S.settings.newCards)}</select></label>
     <h2 class="sec">Ajouter un chapitre</h2>
     <p class="m">1. Copie la consigne. 2. Donne-la à une IA (Claude, ChatGPT, Gemini) avec ton cours en PDF ou en photos. 3. Colle sa réponse ici, ou importe le fichier .json.</p>
     <div class="actions"><button class="btn ghost" id="cp">Copier la consigne</button><button class="btn ghost" id="impf">Importer un fichier</button></div>
@@ -644,7 +654,7 @@ async function vSettings() {
   $('#exp').onclick = exportData;
   $('#imp').onclick = importBackup;
   $('#epd').onchange = e => { S.settings.exPerDay = +e.target.value; save(); };
-  $('#nc').onchange = e => { S.settings.newCards = +e.target.value; save(); };
+  $('#theme').onchange = e => { localStorage.setItem('theme', e.target.value); applyTheme(); };
   $('#cp').onclick = async () => { try { await navigator.clipboard.writeText(GEN_PROMPT); toast('Consigne copiée.'); } catch { toast('Copie impossible.'); } };
   $('#impf').onclick = async () => { const [f] = await pickFiles({ accept: '.json,.txt,application/json,text/plain' }); if (f && await importChapterText(await f.text())) vSettings(); };
   $('#impt').onclick = async () => { if (await importChapterText($('#paste').value)) vSettings(); };
@@ -653,6 +663,13 @@ async function vSettings() {
     await idb('content', 'readwrite', s => s.delete(b.dataset.delc));
     await loadContent(); vSettings();
   });
+}
+
+function applyTheme() {
+  let t = localStorage.getItem('theme') || 'light';
+  if (t === 'auto') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+  $('meta[name=theme-color]').content = t === 'dark' ? '#1f1f1f' : '#ffffff';
 }
 
 /* ---------- Routeur ---------- */

@@ -264,6 +264,21 @@
    "indication": "Tester les singletons pour les réciproques ; pour construire un antécédent de $B$ par $\\Phi$, utiliser $f^{-1}(B)$."
   },
   {
+   "num": "8.20",
+   "titre": "Reconstruction d'une partie",
+   "etoiles": 3,
+   "enonce": "Soient $E$ un ensemble et $(A,B)\\in\\mathscr P(E)^2$. On considère $\\Phi:\\mathscr P(E)\\to\\mathscr P(A)\\times\\mathscr P(B)$, $X\\mapsto(X\\cap A,X\\cap B)$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\Phi$ est injective si et seulement si $A\\cup B=E$."
+    },
+    {
+     "t": "Montrer que $\\Phi$ est surjective si et seulement si $A\\cap B=\\varnothing$."
+    }
+   ],
+   "indication": "Chercher comment reconstruire une partie à partir de ses deux intersections, et quelles conditions doivent satisfaire les deux morceaux."
+  },
+  {
    "num": "8.21",
    "titre": "Caractérisations par les parties",
    "etoiles": 3,
@@ -314,6 +329,13 @@
    "indication": "Renverser une chaîne pour la symétrie et raccorder deux chaînes pour la transitivité."
   },
   {
+   "num": "8.25",
+   "titre": "Équivalence issue d'une base de filtre",
+   "etoiles": 3,
+   "enonce": "Soient $E$ non vide et $\\mathscr B\\subset\\mathscr P(E)$ non vide tel que $\\varnothing\\notin\\mathscr B$ et $\\forall(X,Y)\\in\\mathscr B^2,\\ \\exists Z\\in\\mathscr B,\\ Z\\subset X\\cap Y$ (base de filtre). On pose, pour $(A,B)\\in\\mathscr P(E)^2$ : $A\\mathscr RB\\iff\\exists X\\in\\mathscr B,\\ X\\cap A=X\\cap B$. Montrer que $\\mathscr R$ est une relation d'équivalence et déterminer les classes de $\\varnothing$ et de $E$.",
+   "indication": "Pour la transitivité, utiliser une partie de la base incluse dans l'intersection des deux « témoins »."
+  },
+  {
    "num": "8.26",
    "titre": "Un ordre dans le plan",
    "etoiles": 3,
@@ -352,11 +374,78 @@
    "indication": "Distinguer éléments comparables et incomparables ; tester des ordres différents sur un même petit ensemble (ex. $\\{a,b\\}$ avec l'égalité au départ et un ordre total à l'arrivée)."
   },
   {
+   "num": "8.28",
+   "titre": "Un ordre défini par les dérivées",
+   "etoiles": 3,
+   "enonce": "Soit $E$ l'ensemble des $f:\\mathbb{R}_+\\to\\mathbb{R}$ continues sur $\\mathbb{R}_+$, dérivables sur $\\mathbb{R}_+^*$, avec $f(0)=1$. On pose $f\\lhd g\\iff\\forall x>0,\\ f'(x)\\leqslant g'(x)$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\lhd$ est une relation d'ordre sur $E$. Est-il total ?"
+    },
+    {
+     "t": "Soit $(f,g)\\in E^2$. Montrer que si $f\\lhd g$, alors $f(x)\\leqslant g(x)$ pour tout $x\\geqslant0$."
+    },
+    {
+     "t": "La réciproque est-elle vraie ?"
+    }
+   ],
+   "indication": "Étudier la différence de deux fonctions et chercher des contre-exemples parmi les fonctions usuelles valant $1$ en $0$."
+  },
+  {
+   "num": "8.29",
+   "titre": "Ordre lexicographique",
+   "etoiles": 3,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Pour $(x,y)\\in(\\mathbb{R}^n)^2$, on pose $x\\preccurlyeq y$ si $x=y$ ou s'il existe $k\\in\\{1,\\dots,n\\}$ tel que $x_1=y_1,\\dots,x_{k-1}=y_{k-1}$ et $x_k<y_k$. Montrer que $\\preccurlyeq$ est une relation d'ordre total sur $\\mathbb{R}^n$.",
+   "indication": "Utiliser le premier indice où deux $n$-uplets diffèrent et comparer ces indices dans une chaîne de trois $n$-uplets."
+  },
+  {
+   "num": "8.30",
+   "titre": "Images des intervalles d'entiers",
+   "etoiles": 3,
+   "enonce": "Un intervalle d'entiers est l'intersection de $\\mathbb{Z}$ avec un intervalle de $\\mathbb{R}$. Déterminer les applications injectives $f:\\mathbb{Z}\\to\\mathbb{Z}$ telles que l'image de tout intervalle d'entiers soit un intervalle d'entiers.",
+   "indication": "Étudier d'abord les images des intervalles de deux, puis de trois entiers consécutifs."
+  },
+  {
    "num": "8.31",
    "titre": "Argument diagonal de Cantor",
    "etoiles": 3,
    "enonce": "Soit $E$ un ensemble. On suppose qu'il existe une bijection $\\varphi:E\\to\\mathscr P(E)$. En considérant $A:=\\{x\\in E\\,|\\,x\\notin\\varphi(x)\\}$, aboutir à une contradiction.",
    "indication": "$A$ a un antécédent $a$ par $\\varphi$ : discuter selon que $a\\in A$ ou non."
+  },
+  {
+   "num": "8.32",
+   "titre": "Bijection sur le réseau entier",
+   "etoiles": 4,
+   "enonce": "Soient $(a,b,c,d)\\in\\mathbb{Z}^4$ et $f:\\mathbb{Z}^2\\to\\mathbb{Z}^2$, $(x,y)\\mapsto(ax+by,cx+dy)$. Déterminer une CNS sur $(a,b,c,d)$ pour que $f$ soit bijective.",
+   "indication": "Résoudre les deux systèmes correspondant aux images $(1,0)$ et $(0,1)$, puis exiger des antécédents entiers."
+  },
+  {
+   "num": "8.33",
+   "titre": "Déplacements d'une permutation de $\\mathbb{N}$",
+   "etoiles": 4,
+   "enonce": "Soit $\\sigma:\\mathbb{N}\\to\\mathbb{N}$ une bijection. On pose $A:=\\{n\\mid\\sigma(n)<n\\}$ et $B:=\\{n\\mid\\sigma(n)\\geqslant n\\}$.",
+   "questions": [
+    {
+     "t": "Est-il possible que $A$ et $B$ soient tous deux finis ?"
+    },
+    {
+     "t": "Est-il possible que $A$ et $B$ soient tous deux infinis ?"
+    },
+    {
+     "t": "Est-il possible que $A$ soit fini et $B$ infini ?"
+    },
+    {
+     "t": "Est-il possible que $A$ soit infini et $B$ fini ?"
+    }
+   ],
+   "indication": "Tester l'identité et une permutation échangeant des voisins, puis étudier un segment initial stable si $B$ est fini."
+  },
+  {
+   "num": "8.34",
+   "titre": "Composition sur un ensemble de fonctions",
+   "etoiles": 4,
+   "enonce": "Soient $E$ non vide et $f:E\\to E$. On définit $\\Phi:\\mathscr F(E,E)\\to\\mathscr F(E,E)$, $g\\mapsto g\\circ f$. Montrer que $\\Phi$ est bijective si et seulement si $f$ l'est.",
+   "indication": "Chercher un antécédent de l'identité par $\\Phi$, puis utiliser l'injectivité de $\\Phi$."
   }
  ],
  "fiche": [

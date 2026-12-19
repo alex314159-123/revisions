@@ -48,6 +48,48 @@
    "indication": "Calculer $f_1$ et $f_2$, conjecturer $f_n(t)=\\frac{(\\ln t)^n}{n!}t^\\alpha$, puis étudier la dérivée de $t\\mapsto t^{-\\alpha}f_{n+1}(t)$ pour une récurrence."
   },
   {
+   "num": "7.5",
+   "titre": "Solutions périodiques",
+   "etoiles": 4,
+   "enonce": "Soit $T>0$ et $a,b:\\mathbb{R}\\to\\mathbb{R}$ continues et $T$-périodiques. On considère $(\\mathcal E):\\ y'(t)+a(t)y(t)=b(t)$ sur $\\mathbb{R}$.",
+   "questions": [
+    {
+     "t": "Soit $y$ une solution de $(\\mathcal E)$. Montrer que $y$ est $T$-périodique si et seulement si $y(T)=y(0)$."
+    },
+    {
+     "t": "On pose $m:=\\frac1T\\int_0^Ta(t)\\,dt$. Si $m\\neq0$, montrer que $(\\mathcal E)$ possède une unique solution $T$-périodique."
+    },
+    {
+     "t": "Si $m=0$, montrer que toutes les solutions de $(\\mathcal E)$ sont $T$-périodiques ou qu'aucune ne l'est."
+    }
+   ],
+   "indication": "Comparer $t\\mapsto y(t+T)$ et $y$ grâce à l'unicité du problème de Cauchy, puis exprimer $y(T)$ en fonction de $y(0)$ par variation de la constante."
+  },
+  {
+   "num": "7.6",
+   "titre": "Une équation non linéaire",
+   "etoiles": 4,
+   "questions": [
+    {
+     "t": "Montrer que $\\mathrm{sh}$ est bijective et déterminer sa réciproque $\\mathrm{Argsh}$ à l'aide de $\\ln$."
+    },
+    {
+     "t": "Calculer la dérivée de $\\mathrm{Argsh}$."
+    },
+    {
+     "t": "Résoudre $y'(t)=\\sqrt{1+y^2(t)}$ sur $I$, d'inconnue $y:I\\to\\mathbb{R}$."
+    }
+   ],
+   "indication": "Exploiter la stricte croissance de $\\mathrm{sh}$, puis composer l'équation avec sa réciproque."
+  },
+  {
+   "num": "7.7",
+   "titre": "$y'=|y|$",
+   "etoiles": 4,
+   "enonce": "Résoudre sur $\\mathbb{R}$ l'équation différentielle $y'(t)=|y(t)|$, d'inconnue $y:\\mathbb{R}\\to\\mathbb{R}$.",
+   "indication": "Distinguer les solutions suivant la valeur initiale et vérifier qu'une solution ne change pas de signe."
+  },
+  {
    "num": "7.8",
    "titre": "Coefficient non continu",
    "etoiles": 3,
@@ -61,6 +103,31 @@
     }
    ],
    "indication": "Résoudre de chaque côté de 0, puis raccorder en 0 (continuité et dérivées à gauche et à droite)."
+  },
+  {
+   "num": "7.9",
+   "titre": "Une équation non résolue",
+   "etoiles": 4,
+   "enonce": "On considère $(\\mathcal E):\\ |t|y'(t)+(t-1)y(t)=0$ sur $I$, d'inconnue $y:I\\to\\mathbb{R}$.",
+   "questions": [
+    {
+     "t": "Résoudre $(\\mathcal E)$ lorsque $I=\\mathbb{R}_+^*$ et $I=\\mathbb{R}_-^*$."
+    },
+    {
+     "t": "En déduire l'ensemble des solutions de $(\\mathcal E)$ lorsque $I=\\mathbb{R}$."
+    },
+    {
+     "t": "Les problèmes de Cauchy associés sur $\\mathbb{R}$ ont-ils toujours une unique solution ?"
+    }
+   ],
+   "indication": "Résoudre sur chaque demi-droite, puis utiliser l'équation et la dérivabilité au point singulier."
+  },
+  {
+   "num": "7.10",
+   "titre": "Équation de Bernoulli",
+   "etoiles": 5,
+   "enonce": "Soit $n\\geqslant2$ et $I\\subset\\mathbb{R}^*$. Résoudre $(\\mathcal E):\\ y'(t)+\\frac{1}{t^2}y(t)+\\frac{1}{t^2}y^n(t)=0$, d'inconnue $y:I\\to\\mathbb{R}$, en traitant d'abord la solution nulle, puis en posant $z:=y^{1-n}$ pour une solution non nulle.",
+   "indication": "Isoler la solution nulle, puis faire le changement proposé sur un intervalle où la solution ne s'annule pas."
   },
   {
    "num": "7.11",
@@ -98,6 +165,13 @@
    "indication": "$X^2-(1+a)X+a=(X-1)(X-a)$. Selon que $a\\neq1$ (racine simple 1) ou $a=1$ (racine double), chercher $\\lambda te^t$ ou $\\lambda t^2e^t$."
   },
   {
+   "num": "7.14",
+   "titre": "Circuit RLC",
+   "etoiles": 4,
+   "enonce": "Soient $L,C>0$, $R\\geqslant0$, $V_0\\in\\mathbb{R}$ et $\\omega>0$. La tension aux bornes du condensateur vérifie $LC\\,u_C''+RC\\,u_C'+u_C=V_0\\sin(\\omega t)$. Résoudre cette équation, d'inconnue $u_C:\\mathbb{R}\\to\\mathbb{R}$, en discutant selon les valeurs des paramètres.",
+   "indication": "Classer d'abord les racines de l'équation caractéristique, puis chercher une réponse sinusoïdale ; le cas sans résistance à la pulsation propre demande un essai résonant ($t\\cos$, $t\\sin$)."
+  },
+  {
    "num": "7.15",
    "titre": "Système différentiel",
    "etoiles": 3,
@@ -105,11 +179,72 @@
    "indication": "Dériver la première équation et y reporter la seconde pour obtenir une équation scalaire d'ordre deux en $x$ : $x''-4x=0$. Utiliser ensuite les conditions initiales ($x'(0)=x(0)+y(0)$)."
   },
   {
+   "num": "7.16",
+   "titre": "Coefficient principal singulier",
+   "etoiles": 5,
+   "enonce": "Résoudre $(2t+1)y''(t)+(4t-2)y'(t)-8y(t)=0$ sur $I$, d'inconnue $y:I\\to\\mathbb{R}$, sachant qu'elle admet une solution $t\\mapsto e^{\\alpha t}$ avec $\\alpha\\in\\mathbb{C}$ à déterminer.",
+   "indication": "Substituer $e^{\\alpha t}$, puis chercher une seconde solution polynomiale ; examiner séparément le point où le coefficient de $y''$ s'annule."
+  },
+  {
+   "num": "7.17",
+   "titre": "Équation d'Euler",
+   "etoiles": 4,
+   "enonce": "On considère $(\\mathcal E):\\ t^2y''(t)-ty'(t)+y(t)=0$ sur $I$, d'inconnue $y:I\\to\\mathbb{R}$.",
+   "questions": [
+    {
+     "t": "Soit $\\varphi:\\mathbb{R}_+^*\\to\\mathbb{R}$ et $\\psi:u\\mapsto\\varphi(e^u)$. Montrer que $\\varphi$ est solution de $(\\mathcal E)$ ssi $\\psi$ est solution d'une équation du second ordre à coefficients constants à préciser."
+    },
+    {
+     "t": "En déduire les solutions de $(\\mathcal E)$ sur $\\mathbb{R}_+^*$."
+    },
+    {
+     "t": "Résoudre $(\\mathcal E)$ sur $\\mathbb{R}_-^*$, puis sur $\\mathbb{R}$."
+    }
+   ],
+   "indication": "Poser $t=e^u$ sur la demi-droite positive, puis examiner la régularité en $0$."
+  },
+  {
    "num": "7.18",
    "titre": "Équation intégrale",
    "etoiles": 3,
    "enonce": "Déterminer toutes les fonctions continues $f:\\mathbb{R}\\to\\mathbb{R}$ telles que $\\forall x\\in\\mathbb{R}$, $f(x)=x^2+\\displaystyle\\int_0^xtf(x-t)\\,dt$.",
    "indication": "Poser $u=x-t$ dans l'intégrale pour obtenir $x\\int_0^xf-\\int_0^xuf(u)\\,du$, puis dériver deux fois : on obtient un problème de Cauchy du second ordre vérifié par $f$."
+  },
+  {
+   "num": "7.19",
+   "titre": "Équations fonctionnelles",
+   "etoiles": 4,
+   "questions": [
+    {
+     "t": "Soit $\\lambda\\in\\mathbb{R}$. Trouver les $f:\\mathbb{R}\\to\\mathbb{R}$ dérivables telles que $\\forall t,\\ f'(t)=f(\\lambda-t)$. (Justifier d'abord qu'une solution est deux fois dérivable.)"
+    },
+    {
+     "t": "Trouver les $f:\\mathbb{R}_+^*\\to\\mathbb{R}$ dérivables telles que $\\forall t>0,\\ f'(t)=f\\left(\\frac1t\\right)$."
+    }
+   ],
+   "indication": "Dériver les relations pour obtenir une équation différentielle, puis reporter ses solutions dans la relation de départ."
+  },
+  {
+   "num": "7.20",
+   "titre": "Une équation d'ordre 3",
+   "etoiles": 5,
+   "enonce": "Résoudre $-y'''(t)+y''(t)-y'(t)+y(t)=\\sin(t)+1$ sur $I$, d'inconnue $y:I\\to\\mathbb{R}$.",
+   "indication": "Poser $z:=-y'+y$."
+  },
+  {
+   "num": "7.21",
+   "titre": "Inégalité intégrale (Grönwall)",
+   "etoiles": 4,
+   "enonce": "Soient $f,a,b:\\mathbb{R}_+\\to\\mathbb{R}$ continues, $a\\geqslant0$, $A$ une primitive de $a$. On suppose $\\forall x\\geqslant0,\\ 0\\leqslant f(x)\\leqslant b(x)+\\int_0^xa(t)f(t)\\,dt$.",
+   "questions": [
+    {
+     "t": "Montrer que $H:x\\mapsto\\int_0^xa(t)f(t)\\,dt$ vérifie $H'-aH=ab+\\varphi$, avec $\\varphi$ continue et négative."
+    },
+    {
+     "t": "En déduire que $\\forall x\\geqslant0,\\ f(x)\\leqslant b(x)+e^{A(x)}\\int_0^xa(t)b(t)e^{-A(t)}\\,dt$."
+    }
+   ],
+   "indication": "Traduire l'hypothèse en une inégalité sur $H'$, puis multiplier par le facteur intégrant positif $e^{-A}$."
   }
  ],
  "fiche": [

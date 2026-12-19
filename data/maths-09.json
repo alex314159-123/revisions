@@ -89,6 +89,20 @@
    "indication": "Calculer $f(0)$ puis $f(-x)$. Écrire $r=\\frac pq$ et calculer $qf\\left(\\frac pqx\\right)$. Pour 3, approcher $x$ par une suite de rationnels ; pour 4, encadrer $x$ par ses approximations décimales."
   },
   {
+   "num": "9.8",
+   "titre": "Théorème de Knaster-Tarski",
+   "etoiles": 4,
+   "enonce": "Soit $f:[0,1]\\to[0,1]$ croissante. Montrer qu'il existe $a\\in[0,1]$ tel que $f(a)=a$.",
+   "indication": "Considérer la borne supérieure de $\\{t\\in[0,1]\\mid t\\leqslant f(t)\\}$ et exploiter deux fois la croissance de $f$."
+  },
+  {
+   "num": "9.9",
+   "titre": "Image d'un segment",
+   "etoiles": 4,
+   "enonce": "Soient $f:\\mathbb{R}\\to\\mathbb{R}$ continue et $\\alpha\\leqslant\\beta$ tels que $[\\alpha,\\beta]\\subset\\mathrm{Im}(f)$. Montrer qu'il existe $a\\leqslant b$ tels que $f([a,b])=[\\alpha,\\beta]$.",
+   "indication": "Choisir un antécédent de chaque extrémité. Entre eux, prendre le dernier passage par la première valeur, puis le premier passage par la seconde, et appliquer le théorème des valeurs intermédiaires."
+  },
+  {
    "num": "9.10",
    "titre": "Encadrement par des puissances de deux",
    "etoiles": 1,
@@ -108,6 +122,49 @@
    "etoiles": 2,
    "enonce": "On pose $E:=\\left\\{\\frac{p}{2^n},\\ (p,n)\\in\\mathbb{Z}\\times\\mathbb{N}\\right\\}$. Montrer que $E$ est dense dans $\\mathbb{R}$.",
    "indication": "Fixer $x<y$, choisir $n$ tel que $\\frac{1}{2^n}<y-x$, puis $p=\\lfloor2^nx\\rfloor+1$ : on a $x<\\frac{p}{2^n}<y$."
+  },
+  {
+   "num": "9.13",
+   "titre": "Quotients d'éléments non majorés",
+   "etoiles": 4,
+   "enonce": "Soit $A\\subset\\mathbb{R}_+$ non majorée. Montrer que $E:=\\left\\{\\frac an,\\ (a,n)\\in A\\times\\mathbb{N}^*\\right\\}$ est dense dans $\\mathbb{R}_+$.",
+   "indication": "Dans $]x,y[$ avec $0\\leqslant x<y$, réécrire $x<\\frac an<y$ en $a\\in]nx,ny[$, puis étudier le recouvrement de ces intervalles quand $n$ augmente."
+  },
+  {
+   "num": "9.14",
+   "titre": "Différences de racines carrées",
+   "etoiles": 4,
+   "enonce": "Montrer que $E:=\\{\\sqrt m-\\sqrt n,\\ (m,n)\\in\\mathbb{N}^2\\}$ est dense dans $\\mathbb{R}$.",
+   "indication": "Fixer $x$, choisir $n$ grand, approcher $(\\sqrt n+x)^2$ par un entier, puis multiplier la différence par sa quantité conjuguée."
+  },
+  {
+   "num": "9.15",
+   "titre": "Cosinus de logarithmes",
+   "etoiles": 4,
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $n\\in\\mathbb{N}^*$, $0<\\ln(n+1)-\\ln(n)\\leqslant\\frac1n$."
+    },
+    {
+     "t": "Montrer que $E:=\\{\\cos(\\ln(n)),\\ n\\in\\mathbb{N}^*\\}$ est dense dans $[-1,1]$."
+    }
+   ],
+   "indication": "Comparer $\\ln$ à sa tangente en $1$. Pour la densité, fixer $\\theta$ dont le cosinus est la valeur visée, puis approcher les angles $\\theta+2k\\pi$ par des logarithmes d'entiers."
+  },
+  {
+   "num": "9.16",
+   "titre": "Approximation d'un irrationnel",
+   "etoiles": 4,
+   "enonce": "Soit $\\alpha\\in\\mathbb{R}\\setminus\\mathbb{Q}$.",
+   "questions": [
+    {
+     "t": "Montrer que pour tout $N\\in\\mathbb{N}^*$, il existe $(p,q)\\in\\mathbb{Z}\\times\\mathbb{N}^*$ tel que $q\\leqslant N$ et $|q\\alpha-p|<\\frac1N$."
+    },
+    {
+     "t": "En déduire qu'il existe une infinité de couples $(p,q)\\in\\mathbb{Z}\\times\\mathbb{N}^*$ tels que $\\left|\\alpha-\\frac pq\\right|<\\frac{1}{q^2}$."
+    }
+   ],
+   "indication": "Répartir les $N+1$ nombres $k\\alpha-\\lfloor k\\alpha\\rfloor$, $k\\in[\\![0,N]\\!]$, dans $N$ intervalles de même longueur (tiroirs). Pour conclure, supposer l'ensemble des couples fini."
   },
   {
    "num": "9.17",

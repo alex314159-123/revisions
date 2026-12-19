@@ -197,6 +197,20 @@
    "indication": "Utiliser le lien argument/arctangente (exercice 5.11) : $\\mathrm{Arctan}\\frac yx$ est un argument de $x+iy$ si $x>0$."
   },
   {
+   "num": "5.19",
+   "titre": "Formule d'addition de Arctan",
+   "etoiles": 4,
+   "enonce": "Résoudre l'équation $\\mathrm{Arctan}(x)+\\mathrm{Arctan}(y)=\\mathrm{Arctan}\\left(\\frac{x+y}{1-xy}\\right)$, d'inconnue $(x,y)\\in\\mathbb{R}^2$.",
+   "indication": "L'ensemble des solutions est $\\{(x,y)\\in\\mathbb{R}^2\\mid xy<1\\}$."
+  },
+  {
+   "num": "5.20",
+   "titre": "Principe des tiroirs et Arctan",
+   "etoiles": 4,
+   "enonce": "Soit $(x_i)_{1\\leqslant i\\leqslant13}\\in\\mathbb{R}^{13}$. Montrer qu'il existe $(i,j)\\in[\\![1,13]\\!]^2$ tel que $i\\neq j$ et $0\\leqslant\\frac{x_i-x_j}{1+x_ix_j}\\leqslant2-\\sqrt3$.",
+   "indication": "Calculer $\\tan\\left(\\frac{\\pi}{12}\\right)$."
+  },
+  {
    "num": "5.21",
    "titre": "Simplification hyperbolique",
    "etoiles": 1,
@@ -281,11 +295,25 @@
    "indication": "Poser $\\theta=\\mathrm{Arctan}(\\mathrm{sh}\\,x)$, calculer son sinus et contrôler les intervalles des angles (ou dériver la somme). Écrire $\\mathrm{th}(x)$ en fonction de $e^{2x}$."
   },
   {
+   "num": "5.28",
+   "titre": "Recollement ch / cos",
+   "etoiles": 4,
+   "enonce": "Soit $f:\\mathbb{R}\\to\\mathbb{R}$ définie par $f(x)=\\mathrm{ch}\\left(\\sqrt{-x}\\right)$ si $x\\leqslant0$ et $f(x)=\\cos\\left(\\sqrt x\\right)$ si $x>0$. Montrer que $f$ est dérivable sur $\\mathbb{R}$.",
+   "indication": "Seule la dérivabilité en $0$ pose problème. Montrer et utiliser $\\frac{1-\\cos(u)}{u^2}\\to\\frac12$ et $\\frac{\\mathrm{ch}(u)-1}{u^2}\\to\\frac12$ quand $u\\to0$."
+  },
+  {
    "num": "5.29",
    "titre": "Dérivée n-ième de eˣcos x",
    "etoiles": 3,
    "enonce": "Pour tout $n\\in\\mathbb{N}$, calculer la dérivée $n$-ième de $x\\mapsto e^x\\cos(x)$.",
    "indication": "C'est la partie réelle de $x\\mapsto e^{(1+i)x}$, dont la dérivée $n$-ième est $(1+i)^ne^{(1+i)x}$. On trouve $2^{n/2}e^x\\cos\\left(x+\\frac{n\\pi}{4}\\right)$."
+  },
+  {
+   "num": "5.30",
+   "titre": "Dérivées successives de Arctan",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout $n\\in\\mathbb{N}^*$ et tout $x\\in\\mathbb{R}$, $\\mathrm{Arctan}^{(n)}(x)=(n-1)!\\cos^n(\\mathrm{Arctan}(x))\\sin\\left(n\\left(\\frac\\pi2+\\mathrm{Arctan}(x)\\right)\\right)$.",
+   "indication": "Poser $\\theta:=\\mathrm{Arctan}(x)$ et remarquer que $e^{i\\theta}=\\frac{1+ix}{\\sqrt{1+x^2}}$, d'où $\\cos^n\\theta\\sin\\left(n(\\frac\\pi2+\\theta)\\right)=(-1)^n\\,\\mathrm{Im}\\left((x+i)^{-n}\\right)$. Montrer ensuite par récurrence que $\\mathrm{Arctan}^{(n)}(x)=(-1)^n(n-1)!\\,\\mathrm{Im}\\left((x+i)^{-n}\\right)$."
   }
  ],
  "fiche": [

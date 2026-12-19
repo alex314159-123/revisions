@@ -192,6 +192,48 @@
    "indication": "Appliquer l'inégalité des accroissements finis à $t\\mapsto\\ln(1+t)$ sur $[1,+\\infty[$, où sa dérivée est majorée par $\\frac12$."
   },
   {
+   "num": "4.14",
+   "titre": "Équation fonctionnelle du logarithme",
+   "etoiles": 4,
+   "enonce": "Déterminer l'ensemble des fonctions $f:\\mathbb{R}_+^*\\to\\mathbb{R}$ dérivables telles que $\\forall(x,y)\\in(\\mathbb{R}_+^*)^2,\\ f(xy)=f(x)+f(y)$.",
+   "indication": "Fixer $y$ et dériver l'identité par rapport à $x$. Choisir ensuite une valeur particulière de $x$ pour obtenir une équation différentielle vérifiée par $f$."
+  },
+  {
+   "num": "4.15",
+   "titre": "Une inégalité différentielle",
+   "etoiles": 5,
+   "enonce": "Soit $f:\\mathbb{R}_+\\to\\mathbb{R}_+$ dérivable telle que $f(0)=0$ et $\\forall x\\in\\mathbb{R}_+,\\ f'(x)\\leqslant f(x)$. Montrer que $f$ est nulle.",
+   "indication": "Étudier la fonction $g:x\\mapsto e^{-x}f(x)$."
+  },
+  {
+   "num": "4.16",
+   "titre": "Une inégalité fonctionnelle",
+   "etoiles": 5,
+   "questions": [
+    {
+     "t": "Trouver toutes les fonctions dérivables $f:\\mathbb{R}\\to\\mathbb{R}$ telles que $f(0)=0$ et, pour tout $(x,y)\\in\\mathbb{R}^2$, $f(x+y)\\leqslant xy+f(x)+f(y)$."
+    },
+    {
+     "t": "Existe-t-il des fonctions continues mais non dérivables qui satisfont ces conditions ?"
+    }
+   ],
+   "indication": "Introduire $g:x\\mapsto f(x)-\\frac{x^2}{2}$ et exploiter sa sous-additivité au voisinage de $0$."
+  },
+  {
+   "num": "4.17",
+   "titre": "$f''+f\\geqslant0$",
+   "etoiles": 5,
+   "enonce": "Soit $f:\\mathbb{R}\\to\\mathbb{R}$ deux fois dérivable telle que $f''(x)+f(x)\\geqslant0$ pour tout $x$. Montrer que $f(x+\\pi)+f(x)\\geqslant0$ pour tout $x\\in\\mathbb{R}$.",
+   "indication": "Pour $x$ fixé, étudier $t\\mapsto f'(t)\\sin(t-x)-f(t)\\cos(t-x)$."
+  },
+  {
+   "num": "4.18",
+   "titre": "Existence d'une fonction",
+   "etoiles": 5,
+   "enonce": "Existe-t-il $f:\\mathbb{R}\\to\\mathbb{R}$ dérivable, avec $f'$ continue, telle que pour tout $x\\in\\mathbb{R}$, $|f(x)|\\leqslant2$ et $f(x)f'(x)\\geqslant\\sin(x)$ ?",
+   "indication": "Penser à la formule de duplication du sinus pour chercher une fonction qui vérifie l'égalité."
+  },
+  {
    "num": "4.19",
    "titre": "Minimum d'une fonction convexe",
    "etoiles": 1,
@@ -236,6 +278,13 @@
    "indication": "1 : comparer des pentes de cordes en faisant tendre l'une des extrémités vers $\\pm\\infty$. 2 : chercher parmi les exponentielles composées avec une fonction affine."
   },
   {
+   "num": "4.23",
+   "titre": "Convexe s'annulant trois fois",
+   "etoiles": 4,
+   "enonce": "Que dire d'une fonction convexe s'annulant au moins trois fois ?",
+   "indication": "Si elle s'annule en $a<b<c$, montrer qu'elle est nulle sur $[a,c]$."
+  },
+  {
    "num": "4.24",
    "titre": "Majoration de n!",
    "etoiles": 2,
@@ -255,6 +304,35 @@
    "etoiles": 3,
    "enonce": "Soient $n\\in\\mathbb{N}^*$ et $x_1,\\dots,x_n>0$. On pose $m=\\frac1n\\sum x_k$, $\\gamma=\\sqrt[n]{\\prod x_k}$ et $h=\\left(\\frac1n\\sum\\frac{1}{x_k}\\right)^{-1}$. Montrer que $h\\leqslant\\gamma\\leqslant m$.",
    "indication": "Utiliser la concavité de $\\ln$ (Jensen) pour $\\gamma\\leqslant m$, puis appliquer ce résultat aux inverses $\\frac{1}{x_k}$."
+  },
+  {
+   "num": "4.27",
+   "titre": "Une inégalité d'exponentielles",
+   "etoiles": 5,
+   "enonce": "Soit $(x,y)\\in(\\mathbb{R}_+^*)^2$ tel que $x\\leqslant y<1$. Montrer que $e^{x\\ln(x)}+e^{y\\ln(y)}\\geqslant e^{y\\ln(x)}+e^{x\\ln(y)}$. Que devient l'inégalité lorsque $y\\geqslant1$ ?",
+   "indication": "Regrouper les termes par puissances de même base et comparer les exposants selon la position des bases par rapport à $1$."
+  },
+  {
+   "num": "4.28",
+   "titre": "Inégalités de Hölder et de Minkowski",
+   "etoiles": 5,
+   "enonce": "Soient $p,q>1$ tels que $\\frac1p+\\frac1q=1$, $n\\in\\mathbb{N}^*$ et $x_1,\\dots,x_n,y_1,\\dots,y_n$ des réels positifs. On veut montrer l'inégalité de Hölder : $\\sum_{k=1}^nx_ky_k\\leqslant\\left(\\sum x_k^p\\right)^{1/p}\\left(\\sum y_k^q\\right)^{1/q}$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\forall(x,y)\\in\\mathbb{R}_+^2,\\ xy\\leqslant\\frac{x^p}{p}+\\frac{y^q}{q}$."
+    },
+    {
+     "t": "Démontrer l'inégalité de Hölder dans le cas où $\\sum x_k^p=1$ et $\\sum y_k^q=1$."
+    },
+    {
+     "t": "En déduire le cas général."
+    },
+    {
+     "t": "Démontrer l'inégalité de Minkowski : $\\left(\\sum(x_k+y_k)^p\\right)^{1/p}\\leqslant\\left(\\sum x_k^p\\right)^{1/p}+\\left(\\sum y_k^p\\right)^{1/p}$.",
+     "dur": true
+    }
+   ],
+   "indication": "Pour Hölder, traiter d'abord le cas normalisé puis s'y ramener en divisant chaque famille par une valeur bien choisie. Pour Minkowski, écrire $(x_k+y_k)^p=(x_k+y_k)(x_k+y_k)^{p-1}$ et appliquer Hölder aux deux sommes obtenues."
   }
  ],
  "fiche": [

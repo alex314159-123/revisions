@@ -1,13 +1,19 @@
+/* Thème clair (par défaut) : blanc, texte quasi noir, accent bleu-vert sobre */
 :root {
-  --bg: #ffffff; --fg: #141416; --mut: #76767c; --line: #ebebee; --soft: #f5f5f7;
-  --acc: #3d5afe; --acc-soft: #eef1ff;
-  --red: #d64545; --ora: #d9822b; --grn: #2f9e66;
-  color-scheme: light dark;
+  --bg: #ffffff; --fg: #1d1d1f; --mut: #6e6e73; --line: #e6e6e9; --soft: #f4f4f5;
+  --acc: #2b6f8f; --acc-soft: #e9f2f6;
+  --red: #c9402f; --ora: #c27a1a; --grn: #2c8a57;
+  color-scheme: light;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #0f0f11; --fg: #ececef; --mut: #8d8d94; --line: #232327; --soft: #18181c; --acc: #8c9eff; --acc-soft: #1b1f35; }
+/* Thème sombre : gris neutres (pas de bleu), contraste doux */
+:root[data-theme="dark"] {
+  --bg: #1f1f1f; --fg: #e8e8e8; --mut: #a0a0a0; --line: #363636; --soft: #2a2a2a;
+  --acc: #8cc3d9; --acc-soft: #2b3438;
+  --red: #ef8a7c; --ora: #e5b062; --grn: #7cc79b;
+  color-scheme: dark;
 }
+:root[data-theme="dark"] .row.done .check, :root[data-theme="dark"] .btn:not(.ghost) { color: #111; }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: var(--bg); color: var(--fg); }
 body { font-size: 16px; line-height: 1.5; padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
@@ -147,5 +153,19 @@ textarea {
   width: 100%; min-height: 130px; font: 13px ui-monospace, monospace; border: 1px solid var(--line);
   border-radius: 12px; padding: 10px; background: var(--bg); color: var(--fg);
 }
-.katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; margin: .6em 0; }
-.katex { font-size: 1.06em; }
+/* Formules : plus d'air autour des sommes, intégrales, fractions */
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; margin: .7em 0; }
+.katex { font-size: 1.08em; }
+.ec, .enonce, ol.qs li, details.hint div, .card { line-height: 1.75; }
+.ec .katex, .enonce .katex, ol.qs .katex, .card .katex, details.hint .katex { margin: 0 .12em; }
+
+/* Exercice ajouté en trop : bouton pour le retirer */
+.slot { display: flex; align-items: stretch; gap: 6px; }
+.slot .row { flex: 1; min-width: 0; }
+.slot .rm {
+  flex: none; width: 44px; margin-bottom: 8px; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--bg); color: var(--mut); font-size: 20px;
+}
+.slot .rm:active { background: var(--soft); }
+
+.pdf { margin-top: 26px; }

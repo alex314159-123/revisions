@@ -61,6 +61,13 @@
    "indication": "Apparier $d$ et $\\frac nd$ (ou utiliser les exposants de la décomposition) : $P^2=n^N$."
   },
   {
+   "num": "11.4",
+   "titre": "Un PGCD de cubes",
+   "etoiles": 4,
+   "enonce": "Soit $(n,p)\\in(\\mathbb{N}^*)^2$. Calculer $(n-p)^3\\wedge(n^3-p^3)$.",
+   "indication": "Introduire $d:=n\\wedge p$, puis $n':=n/d$ et $p':=p/d$."
+  },
+  {
    "num": "11.5",
    "titre": "Restes de grandes puissances",
    "etoiles": 1,
@@ -195,6 +202,28 @@
    "indication": "Compter les facteurs de $n!$ divisibles par $p$ ($\\lfloor n/p\\rfloor$), puis par $p^2$, etc. $v_2(100!)=50+25+12+6+3+1=97$."
   },
   {
+   "num": "11.18",
+   "titre": "L'un divise l'autre",
+   "etoiles": 4,
+   "enonce": "Soient $n\\in\\mathbb{N}^*$ et $A\\subset[\\![1,2n]\\!]$ à $n+1$ éléments. Montrer qu'il existe deux éléments de $A$ dont l'un divise l'autre.",
+   "indication": "Écrire chaque élément comme le produit d'une puissance de $2$ et d'un entier impair. Combien de valeurs cet impair peut-il prendre ?"
+  },
+  {
+   "num": "11.19",
+   "titre": "Sommes harmoniques",
+   "etoiles": 5,
+   "enonce": "Soit $(m,n)\\in(\\mathbb{N}^*)^2$ avec $m<n$.",
+   "questions": [
+    {
+     "t": "Pour $x\\in\\mathbb{N}^*$, on pose $v_2(x):=\\max\\{k\\in\\mathbb{N}\\mid2^k\\mid x\\}$. Montrer que $v_2$ admet un maximum sur $[\\![m,n]\\!]$ atteint en un unique point."
+    },
+    {
+     "t": "Montrer que $\\sum_{k=m}^n\\frac1k\\notin\\mathbb{N}$."
+    }
+   ],
+   "indication": "Si deux entiers atteignent le même maximum $r$, les diviser par $2^r$ et comparer les impairs obtenus. Pour la somme, réduire au même dénominateur et comparer les valuations $2$-adiques des numérateurs."
+  },
+  {
    "num": "11.20",
    "titre": "Entiers consécutifs non premiers",
    "etoiles": 2,
@@ -225,6 +254,61 @@
     }
    ],
    "indication": "Si $d$ est impair, $b+1\\mid b^d+1$. $F_0,\\dots,F_3=3,5,17,257$ (premiers). Pour 3 : $F_m-2=\\prod_{k<m}F_k$ (pour $m>n$), donc un diviseur commun divise $2$."
+  },
+  {
+   "num": "11.23",
+   "titre": "Croissance des nombres premiers",
+   "etoiles": 4,
+   "enonce": "Pour $n\\in\\mathbb{N}$, on note $p_n$ le $n$-ième nombre premier ($p_0=2$, $p_1=3$, $p_2=5$…).",
+   "questions": [
+    {
+     "t": "Montrer que $p_{n+1}\\leqslant p_0p_1\\cdots p_n+1$."
+    },
+    {
+     "t": "En déduire que $p_n\\leqslant2^{2^n}$."
+    },
+    {
+     "t": "Pour $x\\geqslant1$, on note $\\pi(x)$ le nombre de nombres premiers $\\leqslant x$. Montrer que, pour $x$ assez grand, $\\ln(\\ln(x))\\leqslant\\pi(x)\\leqslant x$."
+    }
+   ],
+   "indication": "Chercher un diviseur premier de $p_0\\cdots p_n+1$, puis raisonner par récurrence. Pour la dernière question, encadrer $x$ par deux nombres premiers consécutifs."
+  },
+  {
+   "num": "11.24",
+   "titre": "Théorème des restes chinois",
+   "etoiles": 4,
+   "enonce": "Soient $a,b\\in\\mathbb{N}^*$ premiers entre eux. Montrer que $\\theta:\\mathbb{Z}/ab\\mathbb{Z}\\to\\mathbb{Z}/a\\mathbb{Z}\\times\\mathbb{Z}/b\\mathbb{Z}$, $\\overline x_{ab}\\mapsto(\\overline x_a,\\overline x_b)$ est bien définie et est un isomorphisme d'anneaux.",
+   "indication": "Vérifier que l'image ne dépend pas du représentant. Pour l'injectivité, comparer deux entiers modulo $a$ et modulo $b$ ; conclure avec les cardinaux."
+  },
+  {
+   "num": "11.25",
+   "titre": "Indicatrice d'Euler",
+   "etoiles": 4,
+   "enonce": "Pour $n\\in\\mathbb{N}^*$, on pose $\\varphi(n):=|\\{k\\in[\\![0,n-1]\\!]\\mid k\\wedge n=1\\}|$.",
+   "questions": [
+    {
+     "t": "Pour $k\\in\\mathbb{Z}$, montrer que $\\overline k$ est inversible dans $\\mathbb{Z}/n\\mathbb{Z}$ ssi $k\\wedge n=1$, et en déduire $\\varphi(n)=|(\\mathbb{Z}/n\\mathbb{Z})^\\times|$."
+    },
+    {
+     "t": "Pour $p$ premier et $\\alpha\\in\\mathbb{N}^*$, montrer que $\\varphi(p^\\alpha)=p^{\\alpha-1}(p-1)$."
+    },
+    {
+     "t": "Montrer que si $a\\wedge b=1$, alors $\\varphi(ab)=\\varphi(a)\\varphi(b)$."
+    },
+    {
+     "t": "En notant $p_1,\\dots,p_k$ les diviseurs premiers de $n$, montrer que $\\varphi(n)=n\\prod_{j=1}^k\\left(1-\\frac{1}{p_j}\\right)$."
+    },
+    {
+     "t": "Soit $k$ premier avec $n$. Montrer que $\\psi:x\\mapsto\\overline kx$ est une bijection de $(\\mathbb{Z}/n\\mathbb{Z})^\\times$, puis, avec $P:=\\prod_{x\\in(\\mathbb{Z}/n\\mathbb{Z})^\\times}x=\\prod(\\overline kx)$, obtenir la formule d'Euler $k^{\\varphi(n)}\\equiv1\\,[n]$ et retrouver le petit théorème de Fermat."
+    },
+    {
+     "t": "Montrer que $\\sum_{d\\mid n,\\ d>0}\\varphi(d)=n$."
+    },
+    {
+     "t": "Montrer que pour $n\\geqslant3$, $\\varphi(n)\\geqslant\\frac{n\\ln2}{\\ln(n)+\\ln2}$."
+    }
+   ],
+   "indication": "Utiliser le théorème de Bézout, puis l'isomorphisme de l'exercice 11.24. Pour la question 5, comparer le produit des inversibles et celui de leurs images par $\\psi$. Pour la somme, regrouper les entiers de $0$ à $n-1$ selon leur PGCD avec $n$. Enfin, ranger les diviseurs premiers dans l'ordre croissant et minorer chaque facteur du produit."
   }
  ],
  "fiche": [

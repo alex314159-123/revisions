@@ -1,6 +1,6 @@
-// Hors ligne : on répond depuis le cache, et on met à jour le cache en arrière-plan.
-// Exception : le contenu (data/) est lu sur le réseau d'abord, pour que les nouveaux chapitres apparaissent tout de suite.
-const CACHE = 'revisions-v2';
+// Réseau d'abord : chaque mise à jour publiée sur GitHub apparaît dès la prochaine ouverture.
+// Sans connexion, on répond depuis le cache (l'appli marche hors ligne).
+const CACHE = 'revisions-v3';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'data/index.json'];
 
 self.addEventListener('install', e => {
@@ -14,20 +14,9 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET') return;
-  if (new URL(r.url).pathname.includes('/data/')) {
-    e.respondWith(caches.open(CACHE).then(c =>
-      fetch(r, { cache: 'no-cache' })
-        .then(res => { if (res.ok) c.put(r, res.clone()); return res; })
-        .catch(() => c.match(r, { ignoreSearch: true }))));
-    return;
-  }
-  e.respondWith(caches.open(CACHE).then(async c => {
-    const hit = await c.match(r, { ignoreSearch: true });
-    const net = fetch(r).then(res => {
-      if (res.ok || res.type === 'opaque') c.put(r, res.clone());
-      return res;
-    }).catch(() => hit);
-    e.waitUntil(net.catch(() => {}));
-    return hit || net;
-  }));
+  const local = new URL(r.url).origin === location.origin;
+  e.respondWith(caches.open(CACHE).then(c =>
+    fetch(r, local ? { cache: 'no-cache' } : undefined)
+      .then(res => { if (res.status === 200 || res.type === 'opaque') c.put(r, res.clone()).catch(() => {}); return res; })
+      .catch(async () => (await c.match(r, { ignoreSearch: true })) || Response.error())));
 });
