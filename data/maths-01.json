@@ -457,5 +457,168 @@
    "r": "Vecteur normal à la droite $ax+by=c$ ? au plan $ax+by+cz=d$ ?",
    "v": "$(a,b)$ et $(a,b,c)$."
   }
+ ],
+ "exemples": [
+  {
+   "num": "1.1",
+   "titre": "Notions de proposition et de prédicat",
+   "enonce": "Soit $x\\in\\mathbb{R}$. Montrer que $x^2+x=6 \\iff (x=-3 \\text{ ou } x=2)$.",
+   "questions": []
+  },
+  {
+   "num": "1.2",
+   "titre": "Raisonnement par récurrence",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que $\\forall n\\in\\mathbb{N},\\ 1+2+\\cdots+n=\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}$."
+    },
+    {
+     "t": "On considère la suite de Fibonacci définie par $u_0=0$, $u_1=1$ et $\\forall n\\in\\mathbb{N},\\ u_{n+2}=u_{n+1}+u_n$. Montrer que $\\forall n\\in\\mathbb{N},\\ u_n\\leqslant 2^n$."
+    },
+    {
+     "t": "On considère la suite définie par $u_0=1$ et $\\forall n\\in\\mathbb{N},\\ u_{n+1}=\\sum_{k=0}^{n}u_k=u_0+u_1+\\cdots+u_n$. Montrer que $\\forall n\\in\\mathbb{N},\\ u_n>0$."
+    },
+    {
+     "t": "Les hypothèses de récurrence suivantes sont-elles correctes ? Pour tout $n\\in\\mathbb{N}$, $\\mathcal{P}(n)$ est la proposition :\na) « $\\forall n\\in\\mathbb{N},\\ u_n\\leqslant v_n$ » ; b) « $(u_n)_{n\\in\\mathbb{N}}$ est décroissante » ; c) « $u_n\\geqslant u_{n+1}$ » ; d) « $(u_n)_{n\\in\\mathbb{N}}$ tend vers 2 » ; e) « $u_n$ tend vers 2 »."
+    }
+   ]
+  },
+  {
+   "num": "1.3",
+   "titre": "Le symbole",
+   "enonce": "Soit $n\\in\\mathbb{N}^*$.",
+   "questions": [
+    {
+     "t": "Écrire à l’aide des symboles $\\Sigma$ et $\\Pi$ : $1+2^2+3^2+\\cdots+100^2$ ; $2^2+3^2+\\cdots+n^2$ ; $3^2\\times\\cdots\\times100^2$ ; $1^2\\times2^2\\times3^2\\times\\cdots\\times(2n+1)^2$ ; $\\frac12+\\frac23+\\cdots+\\frac{98}{99}+\\frac{99}{100}$ ; $\\frac12\\times\\frac23\\times\\cdots\\times\\frac{n-1}{n}\\times\\frac{n}{n+1}$."
+    },
+    {
+     "t": "Soient $z\\in\\mathbb{C}$ et $m,n\\in\\mathbb{Z}$ tels que $m\\leqslant n$. Simplifier $\\sum_{i=m}^{n}z$ et $\\prod_{i=m}^{n}z$."
+    }
+   ]
+  },
+  {
+   "num": "1.4",
+   "titre": "Propriétés élémentaires",
+   "enonce": "Soient $I$ un ensemble fini, $\\lambda\\in\\mathbb{C}$ et $(z_i)_{i\\in I}$ une famille de complexes. On sait que $\\lambda\\sum_{i\\in I}z_i=\\sum_{i\\in I}\\lambda z_i$. Expliciter une propriété analogue pour le produit $\\prod_{i\\in I}\\lambda z_i$.",
+   "questions": []
+  },
+  {
+   "num": "1.5",
+   "titre": "Propriétés élémentaires",
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Simplifier $\\sum_{k=1}^{n}(k+2)$, $\\sum_{k=1}^{n}(2k)$ et $\\prod_{k=1}^{n}(2k)$.",
+   "questions": []
+  },
+  {
+   "num": "1.6",
+   "titre": "Changement d’indices",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $n\\in\\mathbb{N}^*$. Justifier : $\\sum_{k=0}^{n}\\sqrt{k+1}=\\sum_{k=1}^{n+1}\\sqrt{k}$ et $\\sum_{k=1}^{n}\\ln(n+1-k)=\\sum_{k=1}^{n}\\ln(k)$."
+    },
+    {
+     "t": "Soit $n\\in\\mathbb{N}^*$. Simplifier $\\sum_{k=1}^{n}k$."
+    },
+    {
+     "t": "Soient $z\\in\\mathbb{C}$ et $n\\in\\mathbb{N}^*$. En utilisant $(1-z)\\sum_{k=0}^{n}z^k$, simplifier $\\sum_{k=0}^{n}z^k$."
+    },
+    {
+     "t": "Soient $z\\in\\mathbb{C}$ et $n\\in\\mathbb{N}^*$. En utilisant $(1-z)\\sum_{k=1}^{n}kz^k$, simplifier $\\sum_{k=1}^{n}kz^k$."
+    }
+   ]
+  },
+  {
+   "num": "1.7",
+   "titre": "Éliminations en cascade",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Simplifier $\\sum_{k=1}^{n}\\ln\\left(\\frac{k+1}{k}\\right)$ et $\\prod_{k=1}^{n}\\left(1+\\frac1k\\right)$."
+    },
+    {
+     "t": "Soit $n\\in\\mathbb{N}^*$. Simplifier $\\sum_{k=1}^{n}\\frac{1}{k(k+1)}$."
+    }
+   ]
+  },
+  {
+   "num": "1.8",
+   "titre": "Sommes et produits doubles",
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Simplifier $\\sum_{1\\leqslant i\\leqslant j\\leqslant n}\\frac{i}{j}$.",
+   "questions": []
+  },
+  {
+   "num": "1.9",
+   "titre": "Sommes et produits doubles",
+   "enonce": "Pour tout $n\\in\\mathbb{N}^*$, calculer $S_n=\\sum_{1\\leqslant i,j\\leqslant n}ij$.",
+   "questions": []
+  },
+  {
+   "num": "1.10",
+   "titre": "Exemples",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Résoudre le système $\\begin{cases}4x+y=5\\\\6x-2y=-3\\end{cases}$ d’inconnue $(x,y)\\in\\mathbb{R}^2$."
+    },
+    {
+     "t": "Résoudre le système $\\begin{cases}x+3y=5\\\\5x+15y=-1\\end{cases}$ d’inconnue $(x,y)\\in\\mathbb{R}^2$."
+    },
+    {
+     "t": "Résoudre le système $\\begin{cases}x+10y-3z=5\\\\2x-y+2z=2\\\\-x+y+z=-3\\end{cases}$ d’inconnue $(x,y,z)\\in\\mathbb{R}^3$."
+    },
+    {
+     "t": "Résoudre le système $\\begin{cases}2x+y+2z=7\\\\x+y+z=4\\\\-2x+y-2z=-4\\end{cases}$ d’inconnue $(x,y,z)\\in\\mathbb{R}^3$."
+    },
+    {
+     "t": "Résoudre le système $\\begin{cases}2x+y+2z=7\\\\x+y+z=4\\\\-2x+y-2z=-5\\end{cases}$ d’inconnue $(x,y,z)\\in\\mathbb{R}^3$."
+    },
+    {
+     "t": "Soit $m\\in\\mathbb{R}$. Résoudre le système $\\begin{cases}x+y+(2m-1)z=1\\\\mx+y+z=1\\\\x+my+z=3m+3\\end{cases}$ d’inconnue $(x,y,z)\\in\\mathbb{R}^3$."
+    },
+    {
+     "t": "Soit $(a,b)\\in\\mathbb{R}^2$. Résoudre le système $\\begin{cases}x+y+2z=1\\\\x+2y+z=2\\\\3x+4y+5z=a\\\\y+3z=b\\end{cases}$ d’inconnue $(x,y,z)\\in\\mathbb{R}^3$."
+    }
+   ]
+  },
+  {
+   "num": "1.11",
+   "titre": "Formules de Cramer",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Résoudre le système $\\begin{cases}4x+y=5\\\\6x-2y=-3\\end{cases}$ d’inconnue $(x,y)\\in\\mathbb{R}^2$."
+    },
+    {
+     "t": "Soit $(a,b)\\in\\mathbb{R}^2$. Résoudre le système $\\begin{cases}ax+by=1\\\\-bx+ay=-1\\end{cases}$ d’inconnue $(x,y)\\in\\mathbb{R}^2$."
+    }
+   ]
+  },
+  {
+   "num": "1.12",
+   "titre": "Géométrie",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Déterminer une équation cartésienne de la droite $\\mathcal{D}$ passant par les points $(2,0)$ et $(0,3)$."
+    },
+    {
+     "t": "Déterminer l’intersection des droites $\\mathcal{D}_1$ et $\\mathcal{D}_2$ d’équations cartésiennes $4x+y=5$ et $6x-2y=-3$."
+    }
+   ]
+  },
+  {
+   "num": "1.13",
+   "titre": "Géométrie",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Déterminer une équation cartésienne du plan $\\mathcal{P}$ passant par les points $(2,0,0)$, $(0,1,0)$ et $(0,0,3)$."
+    },
+    {
+     "t": "Soit $m\\in\\mathbb{R}$. Déterminer (en fonction de $m$) l’intersection des plans $\\mathcal{P}$, $\\mathcal{Q}$ et $\\mathcal{R}$ d’équations cartésiennes $x+y+(2m-1)z=1$, $mx+y+z=1$ et $x+my+z=3m+3$."
+    }
+   ]
+  }
  ]
 }

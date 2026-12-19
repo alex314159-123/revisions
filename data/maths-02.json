@@ -997,5 +997,76 @@
    "r": "Avant d'élever une inéquation au carré, que faut-il vérifier ?",
    "v": "Que les deux membres sont positifs (sinon on perd l'équivalence)."
   }
+ ],
+ "exemples": [
+  {
+   "num": "2.1",
+   "titre": "Analyse-synthèse",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Résoudre l’équation $x-1=\\sqrt{x^2+1}$ d’inconnue $x\\in\\mathbb{R}$."
+    },
+    {
+     "t": "Résoudre l’équation $x=\\sqrt{2-x}$ d’inconnue $x\\in\\mathbb{R}$."
+    },
+    {
+     "t": "Résoudre l’équation $1+x+x^2+x^3=0$ d’inconnue $x\\in\\mathbb{C}$."
+    }
+   ]
+  },
+  {
+   "num": "2.2",
+   "titre": "Discussion de cas",
+   "enonce": "Soit $(a,b)\\in\\mathbb{R}^2$. Résoudre l’équation $z+|z|=a+ib$, d’inconnue $z\\in\\mathbb{C}$.",
+   "questions": []
+  },
+  {
+   "num": "2.3",
+   "titre": "Généralités",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $(a,b)\\in\\mathbb{R}_+^2$, $\\sqrt{ab}\\leqslant\\frac{a+b}{2}$. En déduire que pour tout $x\\in\\mathbb{R}_+^*$, $x+\\frac1x\\geqslant2$."
+    },
+    {
+     "t": "Soit $(a,b,c)\\in\\mathbb{R}^3$. On suppose que $a^2+b^2+c^2=ab+bc+ac$. Montrer que $a=b=c$."
+    },
+    {
+     "t": "La proposition suivante est-elle vraie ? $\\forall(a,b,c,d)\\in\\mathbb{R}^4,\\ [a\\leqslant b \\text{ et } 0\\leqslant c\\leqslant d]\\implies ac\\leqslant bd$."
+    }
+   ]
+  },
+  {
+   "num": "2.4",
+   "titre": "Valeur absolue",
+   "enonce": "Montrer que $\\forall(x,y)\\in\\mathbb{R}^2,\\ \\cos(x)\\sin(y)\\geqslant-1$.",
+   "questions": []
+  },
+  {
+   "num": "2.5",
+   "titre": "Valeur absolue",
+   "enonce": "Soient $(a_k)_{1\\leqslant k\\leqslant n}\\in\\mathbb{R}^n$ et $(\\theta_k)_{1\\leqslant k\\leqslant n}\\in\\mathbb{R}^n$. Montrer que $\\left|\\sum_{k=1}^{n}a_k\\sin(\\theta_k)\\right|\\leqslant\\sum_{k=1}^{n}|a_k|$.",
+   "questions": []
+  },
+  {
+   "num": "2.6",
+   "titre": "Une inégalité classique",
+   "enonce": "Montrer que $\\forall(x,y)\\in\\mathbb{R}^2,\\ xy\\leqslant|xy|\\leqslant\\frac{x^2+y^2}{2}$.",
+   "questions": []
+  },
+  {
+   "num": "2.7",
+   "titre": "Partie entière",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $x\\in\\mathbb{R}$. Que vaut $\\lfloor -x\\rfloor$ en fonction de $\\lfloor x\\rfloor$ ?"
+    },
+    {
+     "t": "Déterminer $\\lim_{x\\to+\\infty}\\frac{\\lfloor x\\rfloor}{x}$ si elle existe."
+    }
+   ]
+  }
  ]
 }

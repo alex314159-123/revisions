@@ -1,5 +1,5 @@
-'use strict';
-const VERSION = '1.1';
+﻿'use strict';
+const VERSION = '1.2';
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const view = $('#view');
@@ -53,7 +53,8 @@ const addPhoto = (key, blob) => idb('photos', 'readwrite', s => s.add({ key, blo
 const delPhoto = id => idb('photos', 'readwrite', s => s.delete(id));
 
 /* ---------- Contenu ---------- */
-let CH = [];
+let CH = [], CORR = {};
+const getJSON = u => fetch(u).then(r => r.json()).catch(() => null);
 async function loadContent() {
   let base = [];
   try {
@@ -61,13 +62,20 @@ async function loadContent() {
     base = await Promise.all(idx.map(f => fetch('data/' + f).then(r => r.json())));
     base.forEach(c => { c.pdf = `pdf/${c.id}.pdf`; });
   } catch (e) { console.warn('Contenu intégré indisponible', e); }
+  CORR = (await getJSON('corr/index.json')) || {};
   const imp = (await idb('content', 'readonly', s => s.getAll())) || [];
   const m = new Map();
   [...base, ...imp].forEach(c => m.set(c.id, c));
   // L'appli ne garde que les maths pour l'instant
   CH = [...m.values()].filter(c => c.matiere === 'maths').sort((a, b) => a.ordre - b.ordre);
+  // Exemples du cours (cadres verts du PDF), traités comme des exercices faciles
+  for (const c of CH) c.exemples = (c.exemples || []).filter(e => !e.exemple).map(e => ({
+    ...e, num: 'E' + e.num, label: `Exemple ${e.num}`, titre: e.titre || `Exemple ${e.num}`, etoiles: 1, exemple: true, questions: e.questions || [],
+  })).concat((c.exemples || []).filter(e => e.exemple));
 }
 const chap = id => CH.find(c => c.id === id);
+const findItem = (ch, num) => ch?.exercices?.find(e => e.num === num) || ch?.exemples?.find(e => e.num === num);
+const itemName = ex => ex.exemple ? ex.label : `Exercice ${ex.num}`;
 const mathsChapters = () => CH.filter(c => c.matiere === 'maths');
 // Exercices proposés : tous les chapitres de maths sauf les 2 derniers
 const eligible = () => { const m = mathsChapters(); return m.slice(0, Math.max(0, m.length - 2)); };
@@ -128,10 +136,25 @@ function rateUnit(id, r) {
   save();
 }
 
+// Réussi = dernière note « Bien » ou « Parfait »
+const succeeded = id => { const p = S.progress[id]; return !!p && (p.done || p.last === 'bien' || p.last === 'parfait'); };
+// Niveau d'étoiles débloqué : ★/★★ d'abord ; quand tout ce qui est ≤ L est réussi, on passe à L+1 (jusqu'à 5).
+function levelOf(items) {
+  let L = 2;
+  while (L < 5) {
+    const us = items.filter(([, ex]) => ex.etoiles <= L).flatMap(([ch, ex]) => units(ch, ex));
+    if (us.length && us.every(u => succeeded(u.id))) L++; else break;
+  }
+  return L;
+}
+const dayItems = () => eligible().flatMap(ch => (ch.exercices || []).map(ex => [ch, ex]));
+const dayLevel = () => levelOf(dayItems());
+const starsTxt = L => '★'.repeat(L);
+
 function pickSlot(usedKeys, usedCh) {
-  const cands = [];
+  const cands = [], L = dayLevel();
   for (const ch of eligible()) for (const ex of ch.exercices || []) {
-    if (!(ex.etoiles <= 2)) continue;
+    if (!(ex.etoiles <= L)) continue;
     const key = `${ch.id}|${ex.num}`;
     if (usedKeys.has(key)) continue;
     const us = units(ch, ex);
@@ -146,7 +169,7 @@ function pickSlot(usedKeys, usedCh) {
   const newC = shuffle(cands.filter(c => !c.due.length));
   const ordered = [...dueC, ...newC];
   const c = ordered.find(c => !usedCh.has(c.ch.id)) || ordered[0];
-  const k = c.split ? (c.ex.etoiles === 1 ? 3 : 2) : 1;
+  const k = c.split ? (c.ex.etoiles === 1 ? 3 : c.ex.etoiles === 2 ? 2 : 1) : 1;
   return { key: c.key, units: [...c.due, ...c.nw].slice(0, k).map(u => u.id) };
 }
 function addSlot(p) {
@@ -228,21 +251,38 @@ function toast(msg) {
   document.body.append(el);
   setTimeout(() => el.remove(), 3500);
 }
+// Fenêtres (bas de l'écran) et visionneuse : bouton ✕ ; le bouton « retour » d'Android les ferme aussi.
+const overlays = [];
+function overlay(el) {
+  document.body.append(el);
+  const o = { el, closed: false };
+  o.close = (fromPop = false) => {
+    if (o.closed) return;
+    o.closed = true; el.remove();
+    overlays.splice(overlays.indexOf(o), 1);
+    if (!fromPop) history.back();
+  };
+  overlays.push(o);
+  history.pushState({ overlay: true }, '');
+  return o;
+}
+window.addEventListener('popstate', () => { const o = overlays[overlays.length - 1]; if (o) o.close(true); });
 function sheet(html) {
   const el = document.createElement('div');
   el.className = 'sheet-bg';
-  el.innerHTML = `<div class="sheet"><div class="grab"></div>${html}</div>`;
-  const close = () => el.remove();
-  el.addEventListener('click', e => { if (e.target === el) close(); });
-  document.body.append(el);
-  return { el, close };
+  el.innerHTML = `<div class="sheet"><button class="x" aria-label="Fermer">✕</button><div class="grab"></div>${html}</div>`;
+  const o = overlay(el);
+  el.addEventListener('click', e => { if (e.target === el) o.close(); });
+  $('.x', el).onclick = () => o.close();
+  return o;
 }
-function lightbox(url) {
+function lightbox(url, cls = '') {
   const el = document.createElement('div');
-  el.className = 'lightbox';
-  el.innerHTML = `<img src="${url}" alt="">`;
-  el.onclick = () => el.remove();
-  document.body.append(el);
+  el.className = 'lightbox ' + cls;
+  el.innerHTML = `<div class="lb-bar"><button class="lb-z" aria-label="Zoom">＋</button><button class="x" aria-label="Fermer">✕</button></div><div class="lb-in"><img src="${url}" alt=""></div>`;
+  const o = overlay(el);
+  $('.x', el).onclick = () => o.close();
+  $('.lb-z', el).onclick = e => { const z = el.classList.toggle('zoom'); e.target.textContent = z ? '－' : '＋'; };
 }
 const row = (href, badge, title, sub, cls = '') =>
   `<a class="row ${cls}" href="${href}"><span class="check">${badge}</span><span class="grow"><span class="t">${title}</span>${sub ? `<span class="m">${sub}</span>` : ''}</span><span class="chev">›</span></a>`;
@@ -280,10 +320,11 @@ function vToday() {
   const p = todayPlan();
   const t = today();
   const dateTxt = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
-  let h = `<p class="date">${dateTxt}</p><h2 class="sec">Exercices</h2>`;
+  const L = dayLevel();
+  let h = `<p class="date">${dateTxt}</p><h2 class="sec">Exercices${L > 2 ? ` <span class="lvl">jusqu'à ${starsTxt(L)} débloqué</span>` : ''}</h2>`;
   if (!p.slots.length) {
     h += `<div class="empty">${eligible().length
-      ? 'Plus aucun exercice ★ ou ★★ à revoir aujourd\'hui. Bravo !'
+      ? 'Plus aucun exercice à revoir aujourd\'hui. Bravo !'
       : 'Les exercices arrivent dès qu\'il y a au moins 3 chapitres de maths (les 2 derniers ne sont pas proposés).'}</div>`;
   }
   p.slots.forEach((s, i) => {
@@ -308,6 +349,12 @@ function vToday() {
       [due ? `${due} à revoir` : '', nw ? `${nw} jamais vue${nw > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · '))
     : `<div class="empty">Aucune carte à revoir aujourd'hui. Bravo !</div>`;
 
+  h += `<h2 class="sec">DS</h2>`;
+  if (S.ds?.chapters?.length) {
+    const st = dsState();
+    h += row('#/ds', '✎', 'Réviser le DS', `Ch. ${S.ds.chapters.map(id => esc(chap(id)?.code ?? '?')).join(', ')} · niveau ${starsTxt(st.L)} · ${st.ok}/${st.total} réussis`);
+  } else h += row('#/ds', '✎', 'Réviser un DS', 'Choisis les chapitres du DS');
+
   const hasData = Object.keys(S.progress).length || Object.keys(S.cards).length;
   if (hasData && (!S.lastBackup || diffDays(S.lastBackup, t) >= 7)) {
     h += `<a class="banner" href="#/settings">${S.lastBackup ? `Dernière sauvegarde il y a ${diffDays(S.lastBackup, t)} jours.` : 'Pense à sauvegarder tes progrès.'} Sauvegarder →</a>`;
@@ -323,20 +370,23 @@ function vToday() {
 }
 
 /* ---------- Vue : exercice ---------- */
-async function vEx(cid, exn, slotIdx) {
-  const ch = chap(cid), ex = ch?.exercices?.find(e => e.num === exn);
+async function vEx(cid, exn, slotIdx, ds) {
+  const ch = chap(cid), ex = findItem(ch, exn);
   if (!ex) return notFound();
-  setHeader(`Exercice ${exn}`, true);
+  setHeader(itemName(ex), true);
   const t = today();
   const slot = slotIdx != null ? todayPlan().slots[slotIdx] : null;
   const inSlot = slot && slot.key === `${cid}|${exn}`;
   const us = units(ch, ex);
-  const shown = inSlot ? us.filter(u => slot.units.includes(u.id)) : [];
+  // En mode DS, on note tout l'exercice (toutes ses parties)
+  const shown = inSlot ? us.filter(u => slot.units.includes(u.id)) : ds ? us : [];
+  const rating = inSlot || ds;
   const qs = inSlot ? shown.flatMap(u => u.qs) : (ex.questions || []).map((q, i) => ({ ...q, i }));
 
-  let h = `<p class="meta">Chapitre ${esc(ch.code)} · ${esc(ch.titre)}</p>
-    <h2 class="extitle">${esc(ex.titre)} ${stars(ex.etoiles)}</h2>
-    <div class="enonce">${rich(ex.enonce)}</div>`;
+  let h = `<p class="meta">Chapitre ${esc(ch.code)} · ${esc(ch.titre)}${ds ? ' · révision DS' : ''}</p>
+    <h2 class="extitle">${ex.exemple ? `${esc(ex.label)} <span class="m">· exemple du cours</span>` : `${esc(ex.titre)} ${stars(ex.etoiles)}`}</h2>`;
+  if (ex.exemple) h += `<p class="m small">${rich(ex.titre)}</p>`;
+  h += `<div class="enonce">${rich(ex.enonce)}</div>`;
   if (qs.length) {
     h += `<ol class="qs">${qs.map(q => `<li value="${q.i + 1}" class="${q.dur ? 'dur' : ''}">${q.dur ? '<span class="tag">✪</span> ' : ''}${rich(q.t)}</li>`).join('')}</ol>`;
   }
@@ -344,40 +394,53 @@ async function vEx(cid, exn, slotIdx) {
   if (hints.length) h += `<details class="hint"><summary>Indication</summary><div>${hints.join('<br>')}</div></details>`;
 
   const photos = await photosFor(`${cid}|${exn}`);
+  const prof = CORR[`${cid}|${exn}`];
   h += `<div class="actions">
       <button class="btn" id="ai">Corriger avec l'IA</button>
-      <button class="btn ghost" id="corr">Correction du cours${photos.length ? ` (${photos.length})` : ''}</button>
+      <button class="btn ghost" id="corr">Ma correction (cours)${photos.length ? ` (${photos.length})` : ''}</button>
+      ${prof ? `<button class="btn ghost" id="prof">Correction du prof</button>` : ''}
     </div>`;
 
-  if (inSlot) {
+  const L = dayLevel();
+  if (rating) {
     h += `<h3 class="sec">Comment ça s'est passé ?</h3>`;
     for (const u of shown) {
       const cur = S.progress[u.id]?.lastDate === t ? S.progress[u.id].last : null;
       h += `<div class="rate" data-u="${esc(u.id)}">${isSub(u.id) ? `<span class="rl">Question ${u.qs[0].i + 1}</span>` : ''}
         <div class="rb">${RATINGS.map(([k, l]) => `<button data-r="${k}" class="r-${k}${cur === k ? ' on' : ''}">${l}</button>`).join('')}</div></div>`;
     }
-    h += `<p class="hintline">Raté : revient dans 3 jours · Difficile : 7 jours · Bien : 21 jours · Parfait : retiré</p>
-      <div id="donebar" class="${slotDone(slot) ? '' : 'hidden'}"><a class="btn wide" href="#/today">Terminé ✓ Retour</a></div>`;
-  } else if (ex.etoiles <= 2) {
+    h += ds
+      ? `<p class="hintline">Bien ou Parfait : réussi. Raté ou Difficile : il te sera reproposé avant le DS.</p>
+        <div id="donebar" class="${shown.every(u => S.progress[u.id]?.lastDate === t) ? '' : 'hidden'}"><a class="btn wide" href="#/ds">Suivant →</a></div>`
+      : `<p class="hintline">Raté : revient dans 3 jours · Difficile : 7 jours · Bien : 21 jours · Parfait : retiré</p>
+        <div id="donebar" class="${slotDone(slot) ? '' : 'hidden'}"><a class="btn wide" href="#/today">Terminé ✓ Retour</a></div>`;
+  } else if (ex.exemple) {
+    h += `<p class="hintline">Exemple du cours : proposé dans « Réviser un DS ».</p>`;
+  } else if (ex.etoiles <= L) {
     h += `<h3 class="sec">Suivi</h3><div class="status">${us.map(u => {
       const st = ustate(u.id);
       return `<span class="chip st-${st}">${isSub(u.id) ? `Q${u.qs[0].i + 1}` : 'Exercice'} · ${stLabel(u.id)}</span>${st === 'done' ? `<button class="link sm" data-reset="${esc(u.id)}">remettre</button>` : ''}`;
     }).join('')}</div>`;
   } else {
-    h += `<p class="hintline">Exercice ${ex.etoiles} étoiles : il n'est pas proposé dans les exercices du jour.</p>`;
+    h += `<p class="hintline">Exercice ${ex.etoiles} étoiles : il arrivera dans les exercices du jour une fois tous les exercices jusqu'à ${starsTxt(ex.etoiles - 1)} réussis (Bien ou Parfait).</p>`;
   }
   view.innerHTML = h;
 
   $$('.rate', view).forEach(div => $$('button', div).forEach(b => b.onclick = () => {
     rateUnit(div.dataset.u, b.dataset.r);
     $$('button', div).forEach(x => x.classList.toggle('on', x === b));
-    if (slotDone(slot)) $('#donebar').classList.remove('hidden');
+    if (ds ? shown.every(u => S.progress[u.id]?.lastDate === t) : slotDone(slot)) $('#donebar').classList.remove('hidden');
   }));
   $$('[data-reset]', view).forEach(b => b.onclick = () => { delete S.progress[b.dataset.reset]; save(); render(); });
   $('#ai').onclick = () => openAI(ch, ex, qs.filter(q => inSlot || !q.dur));
-  $('#corr').onclick = () => openPhotos(`${cid}|${exn}`, `Exercice ${exn} · ${ex.titre}`, n => {
-    $('#corr').textContent = `Correction du cours${n ? ` (${n})` : ''}`;
+  $('#corr').onclick = () => openPhotos(`${cid}|${exn}`, `${itemName(ex)} · ${ex.titre}`, n => {
+    $('#corr').textContent = `Ma correction (cours)${n ? ` (${n})` : ''}`;
   });
+  if (prof) $('#prof').onclick = () => {
+    const sh = sheet(`<h3>Correction du prof</h3><p class="m">${esc(itemName(ex))} · ${esc(ex.titre)} — touche l'image pour l'agrandir.</p>
+      <img class="corr-img" src="${prof}" alt="Correction de l'exercice ${esc(exn)}">`);
+    $('.corr-img', sh.el).onclick = e => lightbox(e.target.src);
+  };
 }
 
 function aiPrompt(ch, ex, qs) {
@@ -389,7 +452,8 @@ function aiPrompt(ch, ex, qs) {
     '3. Donne ensuite une correction rédigée et concise.',
     '4. Termine par le point clé à retenir.',
     '',
-    `Exercice ${ex.num} — ${ex.titre} (chapitre ${ch.code} : ${ch.titre})`,
+    ex.exemple ? `${ex.label} du cours — ${ex.titre} (chapitre ${ch.code} : ${ch.titre})`
+      : `Exercice ${ex.num} — ${ex.titre} (chapitre ${ch.code} : ${ch.titre})`,
     ex.enonce || '',
     ...qs.map(q => `${q.i + 1}. ${q.t}`),
   ];
@@ -415,17 +479,18 @@ function openAI(ch, ex, qs) {
   $('#gal', sh.el).onclick = async () => add(await pickFiles({ multiple: true }));
   send.onclick = async () => {
     navigator.clipboard?.writeText(prompt).catch(() => {});
-    const data = { files, text: prompt, title: `Exercice ${ex.num}` };
+    const all = files;
+    const data = { files: all, text: prompt, title: itemName(ex) };
     try {
       if (navigator.canShare?.(data)) await navigator.share(data);
-      else if (navigator.canShare?.({ files })) await navigator.share({ files });
+      else if (navigator.canShare?.({ files: all })) await navigator.share({ files: all });
       else toast("Partage indisponible ici : la consigne est copiée. Ouvre ton appli d'IA, colle-la et ajoute la photo.");
     } catch (e) { /* partage annulé */ }
   };
 }
 
 async function openPhotos(key, label, onChange) {
-  const sh = sheet(`<h3>Correction du cours</h3><p class="m">${esc(label)}</p>
+  const sh = sheet(`<h3>Ma correction (cours)</h3><p class="m">${esc(label)}</p>
     <div id="pl" class="plist"></div>
     <div class="actions"><button class="btn ghost" id="pcam">Prendre une photo</button><button class="btn ghost" id="pgal">Galerie</button></div>`);
   const draw = async () => {
@@ -473,18 +538,89 @@ function vChapter(id) {
   setHeader(`Chapitre ${c.code}`, true);
   let h = `<h2 class="extitle">${esc(c.titre)}</h2>`;
   if (c.fiche?.length) h += row(`#/fiche/${c.id}`, '◆', 'Fiche et flashcards', `${(c.cartes || []).length} cartes`);
+  const L = dayLevel();
+  if (c.exemples?.length) {
+    h += `<details class="exl"><summary>Exemples du cours (${c.exemples.length})</summary>`;
+    for (const ex of c.exemples) h += row(`#/ex/${c.id}/${ex.num}`, esc(ex.num.slice(1)), esc(ex.titre), succeeded(`${c.id}|${ex.num}`) ? 'réussi' : S.progress[`${c.id}|${ex.num}`] ? 'à retravailler' : 'jamais fait');
+    h += `</details>`;
+  }
   h += `<h2 class="sec">Feuille de TD</h2>`;
   for (const ex of c.exercices || []) {
     const us = units(c, ex), sts = us.map(u => ustate(u.id));
     const dn = sts.filter(s => s === 'done').length;
-    const sub = ex.etoiles > 2 ? 'hors exercices du jour'
+    const sub = ex.etoiles > L ? 'pas encore dans les exercices du jour'
       : dn === us.length ? 'maîtrisé'
       : sts.includes('due') ? 'à revoir'
       : sts.every(s => s === 'new') ? 'jamais fait'
       : dn ? `${dn}/${us.length} maîtrisées` : 'en cours';
-    h += row(`#/ex/${c.id}/${ex.num}`, esc(ex.num), esc(ex.titre), `${stars(ex.etoiles)} · ${sub}`);
+    h += row(`#/ex/${c.id}/${ex.num}`, esc(ex.num), esc(ex.titre), `${stars(ex.etoiles)} · ${sub}${CORR[`${c.id}|${ex.num}`] ? ' · corrigé' : ''}`);
   }
   view.innerHTML = h + pdfLink(c);
+}
+
+/* ---------- Vue : réviser un DS ---------- */
+// Tous les exemples du cours et exercices des chapitres choisis. Les exemples comptent comme ★.
+function dsItems() {
+  return (S.ds?.chapters || []).map(chap).filter(Boolean)
+    .flatMap(ch => [...(ch.exemples || []), ...(ch.exercices || [])].map(ex => [ch, ex]));
+}
+function dsState() {
+  const items = dsItems(), L = levelOf(items);
+  const pool = items.filter(([, ex]) => ex.etoiles <= L);
+  const ok = pool.filter(([ch, ex]) => units(ch, ex).every(u => succeeded(u.id))).length;
+  return { items, L, pool, ok, total: pool.length };
+}
+function dsQueue(st) {
+  const t = today();
+  const todo = st.pool.filter(([ch, ex]) => !units(ch, ex).every(u => succeeded(u.id)));
+  const info = ([ch, ex]) => {
+    const ps = units(ch, ex).map(u => S.progress[u.id]).filter(Boolean);
+    const last = ps.map(p => p.lastDate).sort().pop() || '';
+    return { tried: ps.length > 0, today: last === t, last };
+  };
+  // Ordre : jamais faits (exemples puis ★ puis ★★…, en alternant les chapitres), puis ratés les plus anciens, puis ceux faits aujourd'hui
+  const order = new Map(S.ds.chapters.map((id, i) => [id, i]));
+  const rank = new Map();
+  todo.forEach(it => { const k = it[0].id + it[1].etoiles; rank.set(k, (rank.get(k) ?? -1) + 1); it.r = rank.get(k); });
+  return todo.map(it => ({ it, ...info(it) })).sort((a, b) =>
+    (a.today - b.today) || (a.tried - b.tried) || a.last.localeCompare(b.last)
+    || ((a.it[1].exemple ? 0 : a.it[1].etoiles) - (b.it[1].exemple ? 0 : b.it[1].etoiles))
+    || (a.it.r - b.it.r) || (order.get(a.it[0].id) - order.get(b.it[0].id)));
+}
+function vDS(edit) {
+  setHeader('Réviser un DS', true);
+  if (!S.ds?.chapters?.length || edit) {
+    const cur = new Set(S.ds?.chapters || []);
+    view.innerHTML = `<p class="m" style="margin-top:14px">Coche les chapitres du DS. Tu auras d'abord les exemples du cours et les exercices ★ et ★★ ; quand ils sont tous réussis (Bien ou Parfait), les ★★★ arrivent, puis les ★★★★, etc.</p>
+      <div class="checks">${CH.map(c => `<label class="ck"><input type="checkbox" value="${esc(c.id)}" ${cur.has(c.id) ? 'checked' : ''}><span><b>${esc(c.code)}</b> · ${esc(c.titre)}</span></label>`).join('')}</div>
+      <button class="btn wide" id="go" disabled>Commencer</button>
+      ${S.ds?.chapters?.length ? `<button class="link" id="stop">Arrêter ce DS</button>` : ''}`;
+    const upd = () => { $('#go').disabled = !$$('.ck input:checked', view).length; };
+    $$('.ck input', view).forEach(i => i.onchange = upd); upd();
+    $('#go').onclick = () => {
+      const ids = $$('.ck input:checked', view).map(i => i.value);
+      S.ds = { chapters: CH.map(c => c.id).filter(id => ids.includes(id)), since: today() };
+      save();
+      if (location.hash === '#/ds') render(); else go('/ds');
+    };
+    $('#stop')?.addEventListener('click', () => { if (confirm('Arrêter la révision de ce DS ? Tes notes sont gardées.')) { S.ds = null; save(); go('/today'); } });
+    return;
+  }
+  const st = dsState(), q = dsQueue(st);
+  let h = `<div class="dshead"><span>Ch. ${S.ds.chapters.map(id => esc(chap(id)?.code ?? '?')).join(', ')}</span><a class="link sm" href="#/ds/edit">modifier</a></div>
+    <p class="meta">Niveau ${starsTxt(st.L)}${st.L === 2 ? ' (et exemples du cours)' : ''} · ${st.ok}/${st.total} réussis</p>
+    <div class="prog"><div style="width:${st.total ? st.ok / st.total * 100 : 0}%"></div></div>`;
+  if (!q.length) {
+    h += `<div class="empty big">Tout est réussi, jusqu'aux ${starsTxt(st.L)} ! 🎉<br><br>Bonne chance pour le DS.</div>`;
+  } else {
+    h += `<h2 class="sec">À faire ensuite</h2>`;
+    q.slice(0, 6).forEach(({ it: [ch, ex], tried, today: td }, i) => {
+      const sub = `Ch. ${esc(ch.code)} · ${ex.exemple ? 'exemple du cours' : `Ex. ${esc(ex.num)} ${stars(ex.etoiles)}`}${td ? ' · refait aujourd\'hui' : tried ? ' · à retravailler' : ''}`;
+      h += row(`#/ex/${ch.id}/${ex.num}?ds=1`, i + 1, ex.exemple ? `${esc(ex.label)} · ${esc(ex.titre)}` : esc(ex.titre), sub);
+    });
+    if (q.length > 6) h += `<p class="m small">… et encore ${q.length - 6} à ce niveau.</p>`;
+  }
+  view.innerHTML = h;
 }
 
 /* ---------- Vue : fiches ---------- */
@@ -681,15 +817,16 @@ function render() {
   const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
   const q = new URLSearchParams(qs || '');
   const [r, a, b] = parts;
-  let tab = { today: 'today', chapters: 'chapters', chapter: 'chapters', ex: 'chapters', fiches: 'fiches', fiche: 'fiches', cards: 'fiches' }[r] || '';
-  if ((r === 'ex' && q.has('s')) || (r === 'cards' && a === 'all')) tab = 'today';
+  let tab = { today: 'today', ds: 'today', chapters: 'chapters', chapter: 'chapters', ex: 'chapters', fiches: 'fiches', fiche: 'fiches', cards: 'fiches' }[r] || '';
+  if ((r === 'ex' && (q.has('s') || q.has('ds'))) || (r === 'cards' && a === 'all')) tab = 'today';
   $$('#tabs button').forEach(x => x.classList.toggle('on', x.dataset.tab === tab));
   window.scrollTo(0, 0);
   switch (r) {
     case 'today': return vToday();
     case 'chapters': return vChapters();
     case 'chapter': return vChapter(a);
-    case 'ex': return vEx(a, b, q.has('s') ? +q.get('s') : null);
+    case 'ex': return vEx(a, b, q.has('s') ? +q.get('s') : null, q.has('ds'));
+    case 'ds': return vDS(a === 'edit');
     case 'fiches': return vFiches();
     case 'fiche': return vFiche(a);
     case 'cards': return vCards(a || 'all');

@@ -398,5 +398,39 @@
    "r": "$\\inf\\left\\{\\frac1n,\\ n\\in\\mathbb{N}^*\\right\\}$ ? Est-ce un min ?",
    "v": "$0$ ; non, $0$ n'est pas atteint."
   }
+ ],
+ "exemples": [
+  {
+   "num": "9.1",
+   "titre": "Bornes supérieures & inférieures",
+   "enonce": "Soit $E$ un ensemble. Dans $(\\mathcal{P}(E),\\subset)$, soient $A,B\\in\\mathcal{P}(E)$. Que valent $\\inf(\\{A,B\\})$ et $\\sup(\\{A,B\\})$ ?",
+   "questions": []
+  },
+  {
+   "num": "9.2",
+   "titre": "Caractérisations de la borne supérieure",
+   "enonce": "Soient $A$ et $B$ deux parties de $\\mathbb{R}$ non vides et majorées.",
+   "questions": [
+    {
+     "t": "Montrer que $A\\cup B$ est majorée et que $\\sup(A\\cup B)=\\max(\\sup(A),\\sup(B))$."
+    },
+    {
+     "t": "On pose $A+B=\\{a+b,\\ a\\in A \\text{ et } b\\in B\\}$. Montrer que $A+B$ est majorée et que $\\sup(A+B)=\\sup(A)+\\sup(B)$."
+    }
+   ]
+  },
+  {
+   "num": "9.3",
+   "titre": "Caractérisations de la borne supérieure",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Reprendre les deux questions de l’exemple 9.2 (avec $A$, $B$ non vides et majorées) en utilisant la caractérisation séquentielle de la borne supérieure."
+    },
+    {
+     "t": "On pose $A:=\\left\\{(-1)^n-\\frac{(-1)^n}{n},\\ n\\in\\mathbb{N}^*\\right\\}$. Montrer que $A$ admet une borne sup et une borne inf et les déterminer."
+    }
+   ]
+  }
  ]
 }

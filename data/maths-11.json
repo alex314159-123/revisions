@@ -611,5 +611,82 @@
    "r": "Théorème chinois ($a\\wedge b=1$) ?",
    "v": "$\\mathbb{Z}/ab\\mathbb{Z}\\simeq\\mathbb{Z}/a\\mathbb{Z}\\times\\mathbb{Z}/b\\mathbb{Z}$ via $\\overline x\\mapsto(\\overline x_a,\\overline x_b)$."
   }
+ ],
+ "exemples": [
+  {
+   "num": "11.1",
+   "titre": "",
+   "enonce": "Les propriétés suivantes sont-elles vraies ou fausses ?",
+   "questions": [
+    {
+     "t": "Si $a$ divise $b+c$, alors $a$ divise $b$ et $c$."
+    },
+    {
+     "t": "Si $a$ et $b$ divisent $c$, alors $ab$ divise $c$."
+    }
+   ]
+  },
+  {
+   "num": "11.2",
+   "titre": "",
+   "enonce": "Résoudre l’équation $12x\\equiv11\\,[13]$ d’inconnue $x\\in\\mathbb{Z}$.",
+   "questions": []
+  },
+  {
+   "num": "11.4",
+   "titre": "Propriétés",
+   "enonce": "Calculer $294\\wedge105$ et $(2n)\\wedge(3n+1)$ pour tout $n\\in\\mathbb{N}$.",
+   "questions": []
+  },
+  {
+   "num": "11.5",
+   "titre": "Calcul effectif — Algorithme d’Euclide",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer $294\\wedge24$ et $137\\wedge64$."
+    },
+    {
+     "t": "Déterminer un couple de Bézout associé à $19$ et $25$."
+    }
+   ]
+  },
+  {
+   "num": "11.6",
+   "titre": "Nombres entiers premiers entre eux",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer un inverse de $2$ modulo $9$."
+    },
+    {
+     "t": "Résoudre l’équation $2x\\equiv7\\,[9]$, d’inconnue $x\\in\\mathbb{Z}$."
+    }
+   ]
+  },
+  {
+   "num": "11.7",
+   "titre": "PGCD de plusieurs entiers",
+   "enonce": "Résoudre l’équation $x^2+y^2=3z^2$ d’inconnue $(x,y,z)\\in\\mathbb{Z}^3$.",
+   "questions": []
+  },
+  {
+   "num": "11.9",
+   "titre": "Définition et premières propriétés",
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. $n^2-1$ est-il premier ?",
+   "questions": []
+  },
+  {
+   "num": "11.10",
+   "titre": "Définition et premières propriétés",
+   "enonce": "Calculer le reste de la division euclidienne de $2^{1000}$ par $13$.",
+   "questions": []
+  },
+  {
+   "num": "11.11",
+   "titre": "Théorème de factorisation",
+   "enonce": "Quel est le plus petit entier naturel non nul $n$ admettant exactement $21$ diviseurs positifs distincts ?",
+   "questions": []
+  }
  ]
 }

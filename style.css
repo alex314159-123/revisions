@@ -169,3 +169,32 @@ textarea {
 .slot .rm:active { background: var(--soft); }
 
 .pdf { margin-top: 26px; }
+
+/* Bouton ✕ des fenêtres et de la visionneuse */
+.sheet { position: relative; }
+.sheet .x {
+  position: sticky; top: 0; float: right; margin: 0 -6px 0 8px; z-index: 2;
+  width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--soft); color: var(--fg); font-size: 18px;
+}
+.lightbox { flex-direction: column; align-items: stretch; }
+.lb-bar { position: sticky; top: 0; display: flex; justify-content: flex-end; gap: 10px; padding: 10px calc(10px + env(safe-area-inset-right)) 10px 10px; z-index: 2; }
+.lb-bar button { width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.88); color: #111; font-size: 20px; }
+.lb-in { margin: auto 0; overflow-x: auto; background: #fff; }
+.lightbox.zoom .lb-in img { width: 200%; max-width: none; }
+
+/* Images : énoncé d'un exemple du cours, correction du prof */
+.exo-img, .corr-img { width: 100%; display: block; border-radius: 10px; border: 1px solid var(--line); background: #fff; cursor: zoom-in; }
+.exo-img { margin: 6px 0 4px; }
+.corr-img { margin-top: 12px; }
+:root[data-theme="dark"] .exo-img, :root[data-theme="dark"] .corr-img { filter: invert(.88) hue-rotate(180deg); border-color: #444; }
+
+.actions { flex-wrap: wrap; }
+.lvl { font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--acc); margin-left: 6px; }
+details.exl { margin: 10px 0 0; }
+details.exl summary { cursor: pointer; padding: 10px 2px; color: var(--acc); font-weight: 600; }
+
+/* Réviser un DS */
+.checks { margin: 12px 0 16px; }
+.ck { display: flex; gap: 12px; align-items: center; padding: 12px 4px; border-bottom: 1px solid var(--line); }
+.ck input { width: 22px; height: 22px; accent-color: var(--acc); flex: none; }
+.dshead { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; font-weight: 650; font-size: 17px; }

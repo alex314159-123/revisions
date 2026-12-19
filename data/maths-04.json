@@ -527,5 +527,41 @@
    "r": "Symétrie du graphe si $f(T-x)=f(x)$ ?",
    "v": "Axe de symétrie $x=\\frac T2$."
   }
+ ],
+ "exemples": [
+  {
+   "num": "4.2",
+   "titre": "Théorème des accroissements finis",
+   "enonce": "Soit $x\\in\\mathbb{R}^*$. Montrer qu’il existe un réel $c$ strictement compris entre $0$ et $x$ tel que $\\sin(x)=x\\cos(c)$.",
+   "questions": []
+  },
+  {
+   "num": "4.3",
+   "titre": "Théorème des accroissements finis",
+   "enonce": "Montrer que $\\forall x\\in\\mathbb{R},\\ |\\sin(x)|\\leqslant|x|$.",
+   "questions": []
+  },
+  {
+   "num": "4.4",
+   "titre": "Définition et premières propriétés",
+   "enonce": "Montrer que les fonctions $x\\mapsto|x|$ et $x\\mapsto x^2$ sont convexes sur $\\mathbb{R}$.",
+   "questions": []
+  },
+  {
+   "num": "4.5",
+   "titre": "Convexité et dérivation",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que : $\\forall x\\in\\mathbb{R},\\ e^x\\geqslant1+x$ et $\\forall x\\in\\,]-1,+\\infty[,\\ \\ln(1+x)\\leqslant x$."
+    },
+    {
+     "t": "Montrer que : $\\forall x\\in\\left[0,\\frac{\\pi}{2}\\right],\\ \\frac{2}{\\pi}x\\leqslant\\sin(x)\\leqslant x$."
+    },
+    {
+     "t": "Soient $n\\in\\mathbb{N}^*$ et $(x_1,\\ldots,x_n)\\in\\mathbb{R}_+^n$. Montrer que $\\sqrt[n]{x_1x_2\\cdots x_n}\\leqslant\\frac{x_1+x_2+\\cdots+x_n}{n}$."
+    }
+   ]
+  }
  ]
 }

@@ -1090,5 +1090,184 @@
    "r": "Comment exprimer $\\cos(nx)$ en fonction de $\\cos x$ ?",
    "v": "Partie réelle de $(\\cos x+i\\sin x)^n$ (Moivre), développée par le binôme, puis $\\sin^2=1-\\cos^2$."
   }
+ ],
+ "exemples": [
+  {
+   "num": "3.1",
+   "titre": "Négation, disjonction et conjonction",
+   "enonce": "Écrire la négation (ou compléter).",
+   "questions": [
+    {
+     "t": "Quelle est la négation de « tous les chats sont noirs » ?"
+    },
+    {
+     "t": "Soit $x\\in\\mathbb{R}$. $\\neg\\left(x^2\\geqslant2\\right)\\iff\\ \\ldots$"
+    },
+    {
+     "t": "$\\neg$(il fait toujours beau) $\\iff\\ \\ldots$"
+    },
+    {
+     "t": "Soit $(x,y)\\in\\mathbb{R}^2$. $\\neg(x=0 \\text{ et } y=0)\\iff\\ \\ldots$"
+    },
+    {
+     "t": "Soit $x\\in\\mathbb{R}$. $\\neg(x\\geqslant0 \\text{ ou } x\\leqslant-1)\\iff\\ \\ldots$"
+    },
+    {
+     "t": "Soit $x\\in\\mathbb{R}$. $\\neg(2\\leqslant x<5)\\iff\\ \\ldots$"
+    },
+    {
+     "t": "Raisonnement par l’absurde : montrer que $\\sqrt2$ est irrationnel."
+    }
+   ]
+  },
+  {
+   "num": "3.2",
+   "titre": "Implication",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Dans chacun des cas, identifier la condition nécessaire et la condition suffisante :\n- Si $x\\in\\mathbb{R}$ : $(x\\in\\mathbb{Q})$ et $(x^2\\in\\mathbb{Q})$.\n- Soit $T$ un triangle du plan : ($T$ est isocèle) et ($T$ est équilatéral).\n- Soit $(x,y)\\in\\mathbb{R}^2$ : $(x\\equiv y\\,[2\\pi])$ et $(x\\equiv y\\,[\\pi])$."
+    },
+    {
+     "t": "Soit $f$ une fonction de $\\mathbb{R}$ dans $\\mathbb{R}$ dérivable. Pour que $f$ soit croissante, est-il nécessaire ou suffisant que $f^{\\prime}\\geqslant0$ ? Et pour que $f$ soit strictement croissante, est-il nécessaire ou suffisant que $f^{\\prime}>0$ ?"
+    },
+    {
+     "t": "Montrer que si $n$ est un entier naturel pair, alors $n^2$ est pair."
+    }
+   ]
+  },
+  {
+   "num": "3.3",
+   "titre": "Implication",
+   "enonce": "Soient $\\lambda\\in\\mathbb{R}$ et $f:\\mathbb{R}\\to\\mathbb{R},\\ x\\mapsto\\sin(\\lambda x)$. Montrer que $f$ est $2\\pi$-périodique si et seulement si $\\lambda\\in\\mathbb{Z}$.",
+   "questions": []
+  },
+  {
+   "num": "3.5",
+   "titre": "Implication",
+   "enonce": "Quelle est la négation de « si je porte des lunettes, alors je suis intelligent » ?",
+   "questions": []
+  },
+  {
+   "num": "3.6",
+   "titre": "Implication",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $n\\in\\mathbb{N}$. Montrer que si $n^2$ est pair, alors $n$ est pair."
+    },
+    {
+     "t": "Soient $n\\in\\mathbb{N}^*$ et $x_1,x_2,\\ldots,x_n$ des réels positifs. Montrer que $x_1+x_2+\\cdots+x_n=0\\iff x_1=x_2=\\cdots=x_n=0$."
+    }
+   ]
+  },
+  {
+   "num": "3.7",
+   "titre": "Implication",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $f:E\\to F$ telle qu’il existe $g:F\\to E$ telle que $g\\circ f=\\mathrm{Id}_E$. Montrer que $f$ est injective. Est-elle nécessairement surjective ?"
+    },
+    {
+     "t": "Soit $f:E\\to F$ telle qu’il existe $g:F\\to E$ telle que $f\\circ g=\\mathrm{Id}_F$. Montrer que $f$ est surjective. Est-elle nécessairement injective ?"
+    }
+   ]
+  },
+  {
+   "num": "3.10",
+   "titre": "Arguments d’un nombre complexe — forme trigonométrique",
+   "enonce": "Soit $n\\in\\mathbb{N}$. Pour tout $t\\in\\mathbb{R}$, calculer $S_n(t)=\\sum_{k=0}^{n}\\sin(kt)$ et $C_n(t)=\\sum_{k=0}^{n}\\cos(kt)$.",
+   "questions": []
+  },
+  {
+   "num": "3.11",
+   "titre": "Arguments d’un nombre complexe — forme trigonométrique",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $t\\in\\mathbb{R}$. Factoriser $1+e^{it}$ et $1-e^{it}$. En déduire la valeur du module et, lorsque le nombre considéré est non nul, un argument dans le cas où $t\\in[0,2\\pi[$."
+    },
+    {
+     "t": "Soit $(p,q)\\in\\mathbb{R}^2$. Factoriser $e^{ip}+e^{iq}$ et $e^{ip}-e^{iq}$."
+    },
+    {
+     "t": "Soit $(a,b,t)\\in\\mathbb{R}^3$. Montrer qu’il existe $A\\in\\mathbb{R}_+$ et $\\varphi\\in\\mathbb{R}$ tels que $a\\cos(t)+b\\sin(t)=A\\cos(t-\\varphi)$."
+    }
+   ]
+  },
+  {
+   "num": "3.12",
+   "titre": "Linéarisation d’expressions trigonométriques",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Linéariser $x\\mapsto\\sin^6(x)$."
+    },
+    {
+     "t": "Linéariser $x\\mapsto\\sin^3(x)\\cos^3(x)$."
+    }
+   ]
+  },
+  {
+   "num": "3.13",
+   "titre": "Expression de x 7→cos (nx) et x 7→sin (nx) en fonction de cos et sin",
+   "enonce": "Exprimer $x\\mapsto\\cos(6x)$ en fonction de $\\cos$, puis exprimer $x\\mapsto\\sin(6x)$ en fonction de $\\cos$ et $\\sin$.",
+   "questions": []
+  },
+  {
+   "num": "3.14",
+   "titre": "Exponentielle complexe",
+   "enonce": "Résoudre l’équation $\\exp(z)=1+i$, d’inconnue $z\\in\\mathbb{C}$.",
+   "questions": []
+  },
+  {
+   "num": "3.15",
+   "titre": "Division euclidienne",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Effectuer la division euclidienne de $A:=X^4+X^3+X^2+X+1$ par $B:=X^2+2X-1$."
+    },
+    {
+     "t": "Pour tout $n\\in\\mathbb{N}$, déterminer le reste de la division euclidienne de $X^n$ par $(X-1)(X-2)$."
+    }
+   ]
+  },
+  {
+   "num": "3.16",
+   "titre": "Racines carrées d’un nombre complexe",
+   "enonce": "Soit $f:\\mathbb{C}^*\\to\\mathbb{C}^*$ une fonction telle que :\n- $\\forall a\\in\\mathbb{C}^*,\\ f(a)^2=a$ ;\n- $\\forall(a,b)\\in(\\mathbb{C}^*)^2,\\ f(ab)=f(a)f(b)$.\nCalculer $f(1)$, puis montrer que $f(-1)^2=1$. En déduire une contradiction.",
+   "questions": []
+  },
+  {
+   "num": "3.17",
+   "titre": "Racines carrées d’un nombre complexe",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer les racines carrées de $3+4i$."
+    },
+    {
+     "t": "Calculer les racines carrées de $1+i$. En déduire une expression de $\\cos\\left(\\frac{\\pi}{8}\\right)$ et de $\\sin\\left(\\frac{\\pi}{8}\\right)$ par radicaux."
+    }
+   ]
+  },
+  {
+   "num": "3.18",
+   "titre": "Racines et factorisation",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Déterminer les racines complexes de $X^2+X+1$."
+    },
+    {
+     "t": "Résoudre l’équation $x^2+2x-i=0$ d’inconnue $x\\in\\mathbb{C}$."
+    },
+    {
+     "t": "Soit $\\theta\\in\\mathbb{R}$. Déterminer les racines complexes de $X^2-2\\cos(\\theta)X+1$."
+    }
+   ]
+  }
  ]
 }

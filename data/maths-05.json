@@ -556,5 +556,70 @@
    "r": "Énoncé du théorème de la bijection ?",
    "v": "$f$ continue strictement monotone sur un intervalle $I$ : bijection de $I$ sur l'intervalle $f(I)$, réciproque continue de même monotonie."
   }
+ ],
+ "exemples": [
+  {
+   "num": "5.1",
+   "titre": "Logarithmes en base quelconque",
+   "enonce": "Calculer la dérivée de la fonction $\\mathbb{R}_+^*\\to\\mathbb{R},\\ t\\mapsto t^t$.",
+   "questions": []
+  },
+  {
+   "num": "5.2",
+   "titre": "Fonction Arcsin",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer $\\mathrm{Arcsin}\\left(\\sin\\left(\\frac{23\\pi}{5}\\right)\\right)$."
+    },
+    {
+     "t": "Tracer le graphe de $\\mathrm{Arcsin}\\circ\\sin$."
+    }
+   ]
+  },
+  {
+   "num": "5.3",
+   "titre": "Fonction Arccos",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer $\\mathrm{Arccos}\\left(\\cos\\left(\\frac{19\\pi}{5}\\right)\\right)$."
+    },
+    {
+     "t": "Tracer le graphe de $\\mathrm{Arccos}\\circ\\cos$."
+    }
+   ]
+  },
+  {
+   "num": "5.4",
+   "titre": "Fonction Arccos",
+   "enonce": "Montrer que pour tout $x\\in[-1,1]$, $\\mathrm{Arcsin}(x)+\\mathrm{Arccos}(x)=\\frac{\\pi}{2}$.",
+   "questions": []
+  },
+  {
+   "num": "5.5",
+   "titre": "Fonction Arctan",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer $\\mathrm{Arctan}\\left(\\tan\\left(\\frac{19\\pi}{5}\\right)\\right)$."
+    },
+    {
+     "t": "Montrer que $\\forall x\\in\\mathbb{R}$, $\\cos(\\mathrm{Arctan}(x))=\\frac{1}{\\sqrt{1+x^2}}$ et $\\sin(\\mathrm{Arctan}(x))=\\frac{x}{\\sqrt{1+x^2}}$."
+    }
+   ]
+  },
+  {
+   "num": "5.6",
+   "titre": "À connaître",
+   "enonce": "Montrer que $\\forall x\\in\\mathbb{R}^*$, $\\mathrm{Arctan}(x)+\\mathrm{Arctan}\\left(\\frac1x\\right)=\\begin{cases}\\frac{\\pi}{2} & \\text{si } x>0\\\\-\\frac{\\pi}{2} & \\text{si } x<0\\end{cases}$.",
+   "questions": []
+  },
+  {
+   "num": "5.7",
+   "titre": "Fonctions t 7→eφ(t) où φ est une fonction à valeurs complexes",
+   "enonce": "Calculer la dérivée de $f:\\mathbb{R}\\to\\mathbb{C},\\ x\\mapsto e^{x+ix^2}$.",
+   "questions": []
+  }
  ]
 }

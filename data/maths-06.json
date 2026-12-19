@@ -408,5 +408,101 @@
    "r": "Deux primitives d'une même fonction diffèrent d'une constante : à quelle condition ?",
    "v": "Sur un **intervalle**. Sur une réunion d'intervalles (ex. $\\mathbb{R}^*$), la constante peut changer d'un morceau à l'autre."
   }
+ ],
+ "exemples": [
+  {
+   "num": "6.1",
+   "titre": "Résultats importants",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer la dérivée de $f:x\\mapsto\\int_0^x\\frac{1}{1+t^4}\\,\\mathrm{d}t$."
+    },
+    {
+     "t": "Calculer la dérivée de $g:x\\mapsto\\int_x^{2x}e^{t^2}\\,\\mathrm{d}t$."
+    }
+   ]
+  },
+  {
+   "num": "6.2",
+   "titre": "Résultats importants",
+   "enonce": "Décomposer en éléments simples les fractions rationnelles suivantes.",
+   "questions": [
+    {
+     "t": "$\\frac{1}{X^2-3X+2}$"
+    },
+    {
+     "t": "$\\frac{1}{(X-1)(X+2)(X-3)}$"
+    },
+    {
+     "t": "$\\frac{X^4+1}{X(X+1)(X+2)(X+3)}$"
+    },
+    {
+     "t": "$\\frac{X+1}{(X-1)^2(X+2)}$"
+    }
+   ]
+  },
+  {
+   "num": "6.3",
+   "titre": "Exponentielle complexe et fonctions trigonométriques",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Déterminer une primitive de la fonction $x\\mapsto e^{(2+3i)x}$."
+    },
+    {
+     "t": "En déduire une primitive de la fonction $x\\mapsto e^{2x}\\cos(3x)$, puis une primitive de la fonction $x\\mapsto e^{2x}\\sin(3x)$."
+    }
+   ]
+  },
+  {
+   "num": "6.4",
+   "titre": "Calcul de primitives",
+   "enonce": "Calculer $I_1=\\int_0^1\\sqrt{1-x^2}\\,\\mathrm{d}x$, $I_2=\\int_0^1\\frac{1}{1+e^x}\\,\\mathrm{d}x$ et $I_3=\\int_1^4\\frac{\\sqrt x}{1+\\sqrt x}\\,\\mathrm{d}x$.",
+   "questions": []
+  },
+  {
+   "num": "6.5",
+   "titre": "Calcul de primitives",
+   "enonce": "Calculer $I_1=\\int_0^{\\pi}t\\sin(t)\\,\\mathrm{d}t$ et $I_2=\\int_1^2\\ln(t)\\,\\mathrm{d}t$.",
+   "questions": []
+  },
+  {
+   "num": "6.6",
+   "titre": "Quelques exemples de calcul de primitives",
+   "enonce": "Calculer une primitive de :",
+   "questions": [
+    {
+     "t": "$x\\mapsto x\\,\\mathrm{ch}(x)$"
+    },
+    {
+     "t": "$x\\mapsto\\frac{e^{2x}}{1+e^x}$"
+    },
+    {
+     "t": "$x\\mapsto\\frac{1}{x^2+a^2}$ (où $a\\in\\mathbb{R}^*$)"
+    },
+    {
+     "t": "$\\frac{1}{\\sin}$"
+    },
+    {
+     "t": "$\\tan$"
+    },
+    {
+     "t": "$\\frac{1}{\\mathrm{ch}}$"
+    },
+    {
+     "t": "$x\\mapsto\\frac{2x+1}{x^2+x+1}$"
+    },
+    {
+     "t": "$x\\mapsto\\frac{x+1}{1+x+x^2}$"
+    },
+    {
+     "t": "$x\\mapsto\\frac{1}{x^2-3x+2}$"
+    },
+    {
+     "t": "$x\\mapsto\\frac{1}{(x-1)(x+2)(x-3)}$"
+    }
+   ]
+  }
  ]
 }

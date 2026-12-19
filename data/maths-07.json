@@ -404,5 +404,100 @@
    "r": "Changement de variable pour $t^2y''+aty'+by=0$ sur $\\mathbb{R}_+^*$ ?",
    "v": "$t=e^u$, $z(u)=y(e^u)$ : équation à coefficients constants."
   }
+ ],
+ "exemples": [
+  {
+   "num": "7.1",
+   "titre": "Équations différentielles résolues homogènes",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Résoudre l’équation différentielle $\\forall t\\in I,\\ (1+t^2)y^{\\prime}(t)+ty(t)=0$, d’inconnue $y:I\\to\\mathbb{R}$."
+    },
+    {
+     "t": "Résoudre $\\forall t\\in I,\\ y^{\\prime}(t)+\\frac{1}{t(t+1)}y(t)=0$, d’inconnue $y:I\\to\\mathbb{R}$."
+    },
+    {
+     "t": "Quelles sont les solutions impaires de $\\forall t\\in\\mathbb{R},\\ y^{\\prime}(t)+e^{t^2}y(t)=0$, d’inconnue $y:\\mathbb{R}\\to\\mathbb{R}$ ?"
+    }
+   ]
+  },
+  {
+   "num": "7.2",
+   "titre": "Équations différentielles avec second membre",
+   "enonce": "Résoudre les équations différentielles suivantes, d’inconnue $y:I\\to\\mathbb{R}$.",
+   "questions": [
+    {
+     "t": "$\\forall t\\in I,\\ y^{\\prime}(t)+y(t)=e^t$"
+    },
+    {
+     "t": "$\\forall t\\in I,\\ y^{\\prime}(t)-y(t)=1+t$"
+    },
+    {
+     "t": "$\\forall t\\in I,\\ y^{\\prime}(t)+2y(t)=\\cos(t)$"
+    }
+   ]
+  },
+  {
+   "num": "7.3",
+   "titre": "Équations différentielles avec second membre",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Résoudre l’équation différentielle $\\forall t\\in I,\\ y^{\\prime}(t)+\\frac1t y(t)=\\frac{\\ln(t)}{t}$, d’inconnue $y:I\\to\\mathbb{R}$."
+    },
+    {
+     "t": "Résoudre $\\forall t\\in\\left]0,\\frac{\\pi}{2}\\right[,\\ y^{\\prime}(t)+\\tan(t)y(t)=\\mathrm{cotan}(t)$, d’inconnue $y:\\left]0,\\frac{\\pi}{2}\\right[\\to\\mathbb{R}$."
+    }
+   ]
+  },
+  {
+   "num": "7.4",
+   "titre": "Problème de Cauchy",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que les solutions de $\\forall t\\in\\mathbb{R},\\ y^{\\prime}(t)+t\\,\\mathrm{Arctan}(t^2)\\,y(t)=\\sin(t)$, d’inconnue $y:\\mathbb{R}\\to\\mathbb{R}$, sont paires."
+    },
+    {
+     "t": "Résoudre le problème de Cauchy $\\forall t\\in I,\\ y^{\\prime}(t)+\\frac1t y(t)=t$ et $y(1)=1$, d’inconnue $y:I\\to\\mathbb{R}$."
+    }
+   ]
+  },
+  {
+   "num": "7.5",
+   "titre": "Équation différentielle homogène",
+   "enonce": "Résoudre, d’inconnue $y:\\mathbb{R}\\to\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\forall t\\in\\mathbb{R},\\ y''(t)+2y^{\\prime}(t)+y(t)=0$"
+    },
+    {
+     "t": "$\\forall t\\in\\mathbb{R},\\ y''(t)+y(t)=0$"
+    },
+    {
+     "t": "$\\forall t\\in\\mathbb{R},\\ y''(t)+y^{\\prime}(t)+y(t)=0$"
+    }
+   ]
+  },
+  {
+   "num": "7.6",
+   "titre": "Recherche de solutions particulières",
+   "enonce": "Résoudre les équations différentielles suivantes, d’inconnue $y:I\\to\\mathbb{R}$.",
+   "questions": [
+    {
+     "t": "$\\forall t\\in I,\\ y''(t)+y^{\\prime}(t)-2y(t)=e^{-t}$"
+    },
+    {
+     "t": "$\\forall t\\in I,\\ y''(t)+y^{\\prime}(t)-2y(t)=e^{t}$"
+    },
+    {
+     "t": "$\\forall t\\in I,\\ y''(t)-y(t)=\\mathrm{ch}(t)$"
+    },
+    {
+     "t": "$\\forall t\\in I,\\ y''(t)+y(t)=\\cos^2(t)$"
+    }
+   ]
+  }
  ]
 }

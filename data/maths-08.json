@@ -736,5 +736,90 @@
    "r": "Théorème de Cantor ?",
    "v": "Il n'existe pas de surjection de $E$ sur $\\mathscr P(E)$ (considérer $\\{x\\,|\\,x\\notin\\varphi(x)\\}$)."
   }
+ ],
+ "exemples": [
+  {
+   "num": "8.1",
+   "titre": "Ensemble, élément",
+   "enonce": "Déterminer $\\mathcal{P}(\\varnothing)$, $\\mathcal{P}(\\mathcal{P}(\\varnothing))$, $\\mathcal{P}(\\{0,1\\})$ et $\\mathcal{P}(\\{0,1,2\\})$.",
+   "questions": []
+  },
+  {
+   "num": "8.2",
+   "titre": "Opérations sur les ensembles",
+   "enonce": "On définit la **différence symétrique** de $E$ et $F$, notée $E\\Delta F$, comme l’ensemble des éléments appartenant à la réunion, mais pas à l’intersection : $E\\Delta F:=(E\\cup F)\\setminus(E\\cap F)$.\nMontrer que $E\\Delta F=(E\\setminus F)\\cup(F\\setminus E)$.",
+   "questions": []
+  },
+  {
+   "num": "8.3",
+   "titre": "Définition (culturel)",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soient $E$ un ensemble et $(A,B)\\in\\mathcal{P}(E)^2$. Exprimer $\\mathbf{1}_{A\\cap B}$, $\\mathbf{1}_{A\\cup B}$ et $\\mathbf{1}_{A\\Delta B}$ à l’aide de $\\mathbf{1}_A$ et $\\mathbf{1}_B$."
+    },
+    {
+     "t": "Soit $f:\\mathbb{R}^2\\to\\mathbb{R}^2,\\ (x,y)\\mapsto(x+2y,xy)$. Déterminer les antécédents de $(3,1)$."
+    }
+   ]
+  },
+  {
+   "num": "8.4",
+   "titre": "Images directes et réciproques",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $f:E\\to F$. a) Si $A$ est une partie de $E$, comparer $A$ et $f^{-1}(f(A))$. b) De même, si $B$ est une partie de $F$, comparer $B$ et $f\\left(f^{-1}(B)\\right)$."
+    },
+    {
+     "t": "Soient $E$ et $F$ deux ensembles et $f:E\\to F$. Montrer que : a) $f^{-1}(f(E))=E$ ; a-t-on nécessairement $f\\left(f^{-1}(F)\\right)=F$ ? b) $\\forall(A,B)\\in\\mathcal{P}(F)^2,\\ f^{-1}(B\\setminus A)=f^{-1}(B)\\setminus f^{-1}(A)$."
+    }
+   ]
+  },
+  {
+   "num": "8.5",
+   "titre": "Injection — Surjection — Bijection (rappel)",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $f:E\\to F$ telle qu’il existe $g:F\\to E$ telle que $g\\circ f=\\mathrm{Id}_E$. Montrer que $f$ est injective. Est-elle nécessairement surjective ?"
+    },
+    {
+     "t": "Soit $f:E\\to F$ telle qu’il existe $g:F\\to E$ telle que $f\\circ g=\\mathrm{Id}_F$. Montrer que $f$ est surjective. Est-elle nécessairement injective ?"
+    }
+   ]
+  },
+  {
+   "num": "8.7",
+   "titre": "Injection — Surjection — Bijection (rappel)",
+   "enonce": "Soit $u:\\mathbb{R}^2\\to\\mathbb{R}^2,\\ (x,y)\\mapsto(x+y,2x+3y)$. Montrer que $u$ est bijective et déterminer sa bijection réciproque.",
+   "questions": []
+  },
+  {
+   "num": "8.8",
+   "titre": "Familles d’éléments",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soient $E$ et $F$ deux ensembles et $f:E\\to F$ ; soient $(I,J)$ deux ensembles d’indices, $(A_i)_{i\\in I}\\in\\mathcal{P}(E)^I$ et $(B_j)_{j\\in J}\\in\\mathcal{P}(F)^J$. Montrer que :\n$$f^{-1}\\Big(\\bigcup_{j\\in J}B_j\\Big)=\\bigcup_{j\\in J}f^{-1}(B_j),\\qquad f^{-1}\\Big(\\bigcap_{j\\in J}B_j\\Big)=\\bigcap_{j\\in J}f^{-1}(B_j)$$\n$$f\\Big(\\bigcup_{i\\in I}A_i\\Big)=\\bigcup_{i\\in I}f(A_i),\\qquad f\\Big(\\bigcap_{i\\in I}A_i\\Big)\\subset\\bigcap_{i\\in I}f(A_i).$$"
+    },
+    {
+     "t": "On suppose $I\\neq\\varnothing$. Montrer que si $f$ est injective, alors $f\\Big(\\bigcap_{i\\in I}A_i\\Big)=\\bigcap_{i\\in I}f(A_i)$."
+    }
+   ]
+  },
+  {
+   "num": "8.13",
+   "titre": "Ordre et applications",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "On ordonne $\\mathbb{N}$ par la divisibilité $\\mid$. Montrer que $f:\\mathbb{N}\\to\\mathbb{N},\\ n\\mapsto n^2$ est strictement croissante, mais pas $g:\\mathbb{N}\\to\\mathbb{N},\\ n\\mapsto n+1$."
+    },
+    {
+     "t": "Soient $E$ un ensemble non vide et $a\\in E$. On considère l’ensemble ordonné $(\\mathcal{P}(E),\\subset)$. Montrer que $f:\\mathcal{P}(E)\\to\\mathcal{P}(E),\\ X\\mapsto X\\cup\\{a\\}$ est croissante (est-elle strictement croissante ?) et que $g:\\mathcal{P}(E)\\to\\mathcal{P}(E),\\ X\\mapsto E\\setminus X$ est strictement décroissante."
+    }
+   ]
+  }
  ]
 }

@@ -1,6 +1,6 @@
-// Réseau d'abord : chaque mise à jour publiée sur GitHub apparaît dès la prochaine ouverture.
+﻿// Réseau d'abord : chaque mise à jour publiée sur GitHub apparaît dès la prochaine ouverture.
 // Sans connexion, on répond depuis le cache (l'appli marche hors ligne).
-const CACHE = 'revisions-v3';
+const CACHE = 'revisions-v4';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'data/index.json'];
 
 self.addEventListener('install', e => {

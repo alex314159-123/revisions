@@ -739,5 +739,208 @@
    "r": "Théorème de Cesàro ?",
    "v": "$u_n\\to\\ell$ ⇒ $\\frac1n\\sum_{k=0}^{n-1}u_k\\to\\ell$."
   }
+ ],
+ "exemples": [
+  {
+   "num": "10.1",
+   "titre": "Définition",
+   "enonce": "Soit $u$ une suite.",
+   "questions": [
+    {
+     "t": "Traduire à l’aide de quantificateurs la propriété « $u$ est nulle à partir d’un certain rang »."
+    },
+    {
+     "t": "La propriété « $u$ est nulle » est-elle asymptotique ?"
+    }
+   ]
+  },
+  {
+   "num": "10.2",
+   "titre": "Relation d’ordre",
+   "enonce": "Étudier la monotonie des suites $u:=\\left(\\sum_{k=1}^{n}\\frac{1}{k^3}\\right)_{n\\in\\mathbb{N}^*}$, $v:=\\left(\\binom{2n}{n}\\right)_{n\\in\\mathbb{N}}$ et $w:=\\left(\\left(1+\\frac1n\\right)^n\\right)_{n\\in\\mathbb{N}^*}$.",
+   "questions": []
+  },
+  {
+   "num": "10.3",
+   "titre": "Important",
+   "enonce": "Soit $u$ une suite bornée à partir d’un certain rang. Montrer que $u$ est bornée.",
+   "questions": []
+  },
+  {
+   "num": "10.4",
+   "titre": "Convergence",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soient $a\\in\\mathbb{C}$ et $u:=(a)_{n\\in\\mathbb{N}}$ la suite constante égale à $a$. Montrer que $u$ converge vers $a$."
+    },
+    {
+     "t": "Montrer que la suite $\\left(\\frac1n\\right)_{n\\in\\mathbb{N}^*}$ converge vers $0$."
+    }
+   ]
+  },
+  {
+   "num": "10.5",
+   "titre": "Convergence",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $u\\in\\mathbb{Z}^{\\mathbb{N}}$. On suppose que $u$ converge. Montrer que $u$ est constante à partir d’un certain rang."
+    },
+    {
+     "t": "En déduire que la suite $\\left((-1)^n\\right)_{n\\in\\mathbb{N}}$ diverge."
+    }
+   ]
+  },
+  {
+   "num": "10.6",
+   "titre": "Convergence",
+   "enonce": "Montrer que la suite $\\left((-1)^n n\\right)_{n\\in\\mathbb{N}}$ diverge.",
+   "questions": []
+  },
+  {
+   "num": "10.7",
+   "titre": "Convergence",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que $\\forall p\\in\\mathbb{N}^*,\\ \\frac{1}{n^p}\\xrightarrow[n\\to\\infty]{}0$."
+    },
+    {
+     "t": "Soit $u$ une suite réelle positive telle que la suite $\\frac{u}{1+u}$ converge vers $0$. Montrer que $u$ converge vers $0$."
+    },
+    {
+     "t": "Soit $u:=(\\sin(n))_{n\\in\\mathbb{N}}$. On suppose que $u$ converge. Montrer que la suite $v:=(\\cos(n))_{n\\in\\mathbb{N}}$ converge également. Aboutir à une contradiction."
+    }
+   ]
+  },
+  {
+   "num": "10.8",
+   "titre": "Limites infinies",
+   "enonce": "Une suite non majorée diverge-t-elle toujours vers $+\\infty$ ? Une suite divergeant vers $+\\infty$ est-elle toujours croissante à partir d’un certain rang ?",
+   "questions": []
+  },
+  {
+   "num": "10.9",
+   "titre": "Limites infinies",
+   "enonce": "Montrer que, pour tout $p\\in\\mathbb{N}^*$, $n^p\\xrightarrow[n\\to\\infty]{}+\\infty$.",
+   "questions": []
+  },
+  {
+   "num": "10.10",
+   "titre": "Limites et relation d’ordre",
+   "enonce": "Soient $\\alpha>0$ et $u$ une suite réelle. On suppose que $u_{n+1}-u_n\\xrightarrow[n\\to\\infty]{}\\alpha$. Montrer que $u$ diverge vers $+\\infty$.",
+   "questions": []
+  },
+  {
+   "num": "10.11",
+   "titre": "Limites et relation d’ordre",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Étudier la limite éventuelle de la suite $\\left(\\frac{\\lfloor\\sqrt n\\rfloor}{\\sqrt n}\\right)_{n\\in\\mathbb{N}^*}$ et de la suite $\\left(\\frac1n\\sum_{k=1}^{n}\\cos(k)\\right)_{n\\in\\mathbb{N}^*}$."
+    },
+    {
+     "t": "Montrer qu’une suite positive convergeant vers $0$ n’est pas nécessairement décroissante à partir d’un certain rang."
+    },
+    {
+     "t": "Soient $u$ et $v$ deux suites à valeurs dans $[0,1]$. On suppose que $u+v\\longrightarrow2$. Que dire de $u$ et $v$ ?"
+    },
+    {
+     "t": "Soit $x\\in\\mathbb{R}$. Étudier la limite éventuelle de la suite $\\left(\\sum_{k=1}^{n}\\sin\\left(\\frac{k}{n^3}\\right)\\right)_{n\\in\\mathbb{N}^*}$ et de la suite $\\left(\\sum_{k=1}^{n}\\frac{\\lfloor kx\\rfloor}{n^2}\\right)_{n\\in\\mathbb{N}^*}$."
+    }
+   ]
+  },
+  {
+   "num": "10.12",
+   "titre": "Limites et relation d’ordre",
+   "enonce": "Étudier la limite de la suite $(n+\\sin(n))_{n\\in\\mathbb{N}}$.",
+   "questions": []
+  },
+  {
+   "num": "10.13",
+   "titre": "Théorèmes usuels",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $x\\in\\mathbb{R}_+^*$. Étudier la convergence de la suite $\\left(\\frac{x^n}{n!}\\right)_{n\\in\\mathbb{N}}$."
+    },
+    {
+     "t": "Soit $z\\in\\mathbb{C}$. Étudier la convergence de la suite $\\left(\\frac{z^n}{n!}\\right)_{n\\in\\mathbb{N}}$."
+    }
+   ]
+  },
+  {
+   "num": "10.14",
+   "titre": "Théorèmes usuels",
+   "enonce": "On considère une suite réelle $u$ telle que, pour tout $n\\in\\mathbb{N}$, $u_{n+1}=e^{u_n}$. Montrer que $u$ diverge.",
+   "questions": []
+  },
+  {
+   "num": "10.15",
+   "titre": "Théorèmes usuels",
+   "enonce": "Déterminer la limite de la suite $\\left(\\sqrt[n]{n!}\\right)_{n\\in\\mathbb{N}^*}$.",
+   "questions": []
+  },
+  {
+   "num": "10.16",
+   "titre": "Théorème de la limite monotone",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $u:=\\left(\\sum_{k=1}^{n}\\frac{1}{k^2}\\right)_{n\\in\\mathbb{N}^*}$. Montrer que $u$ converge."
+    },
+    {
+     "t": "Soit $u$ la suite réelle définie par $u_0=0$ et, pour tout $n\\in\\mathbb{N}$, $u_{n+1}=e^{u_n}$. Montrer que $u$ diverge vers $+\\infty$."
+    }
+   ]
+  },
+  {
+   "num": "10.17",
+   "titre": "Suites adjacentes",
+   "enonce": "On considère les suites $u:=\\left(\\sum_{k=1}^{n}\\frac{1}{n+k}\\right)_{n\\in\\mathbb{N}^*}$ et $v:=\\left(\\sum_{k=n}^{2n}\\frac1k\\right)_{n\\in\\mathbb{N}^*}$. Montrer que les suites $u$ et $v$ sont adjacentes.",
+   "questions": []
+  },
+  {
+   "num": "10.19",
+   "titre": "Suites adjacentes",
+   "enonce": "Soit $u$ une suite réelle non majorée. Montrer que l’on peut en extraire une sous-suite divergeant vers $+\\infty$.",
+   "questions": []
+  },
+  {
+   "num": "10.20",
+   "titre": "Suites adjacentes",
+   "enonce": "Montrer que la suite $\\left(\\frac1n+(-1)^n\\right)_{n\\in\\mathbb{N}^*}$ diverge.",
+   "questions": []
+  },
+  {
+   "num": "10.21",
+   "titre": "Suites adjacentes",
+   "enonce": "Étudier la suite $u$ définie par :",
+   "questions": [
+    {
+     "t": "$u_0=\\alpha$ et $\\forall n\\in\\mathbb{N},\\ u_{n+1}=\\sqrt{1+u_n}$, où $\\alpha\\geqslant0$."
+    },
+    {
+     "t": "$u_0=\\alpha$ et $\\forall n\\in\\mathbb{N},\\ u_{n+1}=\\frac{u_n^2+2}{3}$, où $\\alpha\\in\\mathbb{R}$."
+    },
+    {
+     "t": "$u_0=\\alpha$ et $\\forall n\\in\\mathbb{N},\\ u_{n+1}=\\cos(u_n)$, où $\\alpha\\geqslant0$."
+    }
+   ]
+  },
+  {
+   "num": "10.22",
+   "titre": "Étude du cas réel",
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Donner l’ensemble des suites réelles vérifiant la relation de récurrence : a) $\\forall n\\in\\mathbb{N},\\ u_{n+2}=5u_{n+1}-6u_n$ ; b) $\\forall n\\in\\mathbb{N},\\ u_{n+2}=-4u_{n+1}-4u_n$ ; c) $\\forall n\\in\\mathbb{N},\\ u_{n+2}=2u_{n+1}-4u_n$."
+    },
+    {
+     "t": "Pour tout $n\\in\\mathbb{N}$, exprimer en fonction de $n$ le terme $u_n$ des suites définies par : a) $u_{n+2}=3u_{n+1}-2u_n$, $u_0=2$ et $u_1=1$ ; b) $u_{n+2}=-2u_{n+1}-u_n$, $u_0=1$ et $u_1=1$ ; c) $u_{n+2}=2\\sqrt2\\,u_{n+1}-4u_n$, $u_0=1$ et $u_1=3$."
+    }
+   ]
+  }
  ]
 }
