@@ -1,0 +1,675 @@
+{
+ "id": "maths-10",
+ "matiere": "maths",
+ "ordre": 10,
+ "code": "10",
+ "titre": "Suites numériques",
+ "exercices": [
+  {
+   "num": "10.1",
+   "titre": "Convergence de suites",
+   "etoiles": 1,
+   "enonce": "Étudier la convergence des suites suivantes.",
+   "questions": [
+    {
+     "t": "$\\left(\\dfrac{\\sin(n!)}{n}\\right)_{n\\in\\mathbb{N}^*}$"
+    },
+    {
+     "t": "$\\left(\\dfrac{n^3+5n}{5n^3+\\cos(n)+\\frac{1}{n^2}}\\right)_{n\\in\\mathbb{N}^*}$"
+    },
+    {
+     "t": "$\\left(\\mathrm{Arctan}\\left(\\dfrac{n^2-n\\cos(n)+(-1)^n}{\\ln(n)+n^2}\\right)\\right)_{n\\in\\mathbb{N}^*}$"
+    },
+    {
+     "t": "$\\left(\\dfrac{2n+(-1)^n}{5n+(-1)^n}\\right)_{n\\in\\mathbb{N}}$"
+    },
+    {
+     "t": "$\\left(\\cos\\left(\\dfrac{n\\pi}{4}\\right)\\right)_{n\\in\\mathbb{N}}$"
+    },
+    {
+     "t": "$\\left(\\dfrac{5n^2+\\sin(n)}{2(n+1)^2\\cos\\left(\\frac{n\\pi}{3}\\right)}\\right)_{n\\in\\mathbb{N}}$"
+    }
+   ],
+   "indication": "Majorer les termes oscillants (bornés) et factoriser par le terme dominant ; examiner des sous-suites quand cela est nécessaire (5 et 6 divergent)."
+  },
+  {
+   "num": "10.2",
+   "titre": "Deux sommes",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Pour $n\\in\\mathbb{N}$, $u_n:=\\displaystyle\\sum_{k=1}^n\\frac{n}{n^2+k}$. Montrer que $u$ converge et déterminer sa limite."
+    },
+    {
+     "t": "Pour $n\\in\\mathbb{N}$, $v_n:=\\displaystyle\\sum_{k=0}^n\\frac{1}{\\binom nk}$. Montrer que $v$ converge et déterminer sa limite."
+    }
+   ],
+   "indication": "1 : encadrer chaque terme entre $\\frac{n}{n^2+n}$ et $\\frac{n}{n^2+1}$ (limite $1$). 2 : isoler les termes $k=0,1,n-1,n$ et majorer les autres par $\\frac{1}{\\binom n2}$ (limite $2$)."
+  },
+  {
+   "num": "10.3",
+   "titre": "Une double majoration",
+   "etoiles": 2,
+   "enonce": "Soit $u$ une suite réelle telle que $\\forall(n,k)\\in(\\mathbb{N}^*)^2$, $0\\leqslant u_n\\leqslant\\dfrac kn+\\dfrac1k$. Montrer que $u_n\\to0$.",
+   "indication": "Pour $\\varepsilon>0$, choisir $k$ tel que $\\frac1k\\leqslant\\frac\\varepsilon2$, puis un rang à partir duquel $\\frac kn\\leqslant\\frac\\varepsilon2$."
+  },
+  {
+   "num": "10.4",
+   "titre": "Une moyenne trigonométrique",
+   "etoiles": 2,
+   "enonce": "Soit $\\theta\\in\\mathbb{R}$ tel que $\\frac\\theta\\pi\\notin\\mathbb{Q}$. Étudier la convergence de $u:=\\left(\\dfrac1n\\displaystyle\\sum_{k=1}^n\\cos(k\\theta)\\right)_{n\\in\\mathbb{N}^*}$.",
+   "indication": "Prendre la partie réelle de la somme géométrique $\\sum e^{ik\\theta}$ (raison $\\neq1$), qui est bornée ; $u\\to0$."
+  },
+  {
+   "num": "10.5",
+   "titre": "Partie entière et convergence",
+   "etoiles": 2,
+   "enonce": "Soit $u$ une suite réelle convergente. Que dire de la suite $(\\lfloor u_n\\rfloor)_{n\\in\\mathbb{N}}$ ?",
+   "indication": "Si $\\ell\\notin\\mathbb{Z}$ : stationnaire égale à $\\lfloor\\ell\\rfloor$. Si $\\ell\\in\\mathbb{Z}$ : pas forcément convergente (ex. $u_n=\\frac{(-1)^n}{n}$)."
+  },
+  {
+   "num": "10.6",
+   "titre": "Forme indéterminée 1^∞",
+   "etoiles": 2,
+   "enonce": "Soit $\\ell\\in\\mathbb{R}_+\\cup\\{+\\infty\\}$. Montrer qu'il existe des suites $u,v$ de réels strictement positifs telles que $u_n\\to1$, $v_n\\to+\\infty$ et $u_n^{v_n}\\to\\ell$.",
+   "indication": "Écrire $u_n^{v_n}=e^{v_n\\ln u_n}$ et utiliser $\\frac{\\ln(1+x)}{x}\\to1$ : par exemple $u_n=1+\\frac an$, $v_n=n$ donne $e^a$."
+  },
+  {
+   "num": "10.7",
+   "titre": "Ralentir une suite",
+   "etoiles": 2,
+   "enonce": "Soit $u$ une suite réelle telle que $u_n\\to+\\infty$. Montrer qu'il existe une suite réelle $v$ telle que $v_n\\to0$ et $u_nv_n\\to+\\infty$.",
+   "indication": "À partir d'un rang où $u_n>0$, prendre $v_n=\\frac{1}{\\sqrt{u_n}}$."
+  },
+  {
+   "num": "10.8",
+   "titre": "Une moyenne binomiale",
+   "etoiles": 3,
+   "enonce": "Soit $u$ une suite à valeurs dans $\\mathbb{K}$ telle que $u_n\\to0$. Montrer que $\\dfrac{1}{2^n}\\displaystyle\\sum_{k=0}^n\\binom nku_k\\to0$.",
+   "indication": "Séparer un nombre fixé $N$ de premiers termes (chacun $\\leqslant C\\frac{n^N}{2^n}\\to0$) et la fin de la somme (majorée par $\\varepsilon$ grâce au binôme $\\sum\\binom nk=2^n$)."
+  },
+  {
+   "num": "10.10",
+   "titre": "Suites adjacentes",
+   "etoiles": 2,
+   "enonce": "Pour $n\\in\\mathbb{N}^*$, $u_n:=\\displaystyle\\sum_{k=1}^n\\frac{1}{\\sqrt k}-2\\sqrt n$ et $v_n:=\\displaystyle\\sum_{k=1}^n\\frac{1}{\\sqrt k}-2\\sqrt{n+1}$. Montrer que $u$ et $v$ sont adjacentes.",
+   "indication": "Calculer $u_{n+1}-u_n$ et $v_{n+1}-v_n$ et utiliser la quantité conjuguée : $\\sqrt{n+1}-\\sqrt n=\\frac{1}{\\sqrt{n+1}+\\sqrt n}$."
+  },
+  {
+   "num": "10.11",
+   "titre": "Un produit logarithmique",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que $\\forall x\\in\\mathbb{R}_+^*$, $x-\\dfrac{x^2}{2}\\leqslant\\ln(1+x)\\leqslant x$."
+    },
+    {
+     "t": "Soit $u_n:=\\displaystyle\\prod_{k=1}^n\\left(1+\\frac{k}{n^2}\\right)$. Montrer que $u$ converge et déterminer sa limite."
+    }
+   ],
+   "indication": "Étudier les différences de fonctions. Prendre le logarithme du produit et encadrer : $\\ln u_n\\to\\frac12$, donc $u_n\\to\\sqrt e$."
+  },
+  {
+   "num": "10.12",
+   "titre": "Constante d'Euler",
+   "etoiles": 3,
+   "enonce": "Pour $n\\in\\mathbb{N}^*$, $H_n:=\\displaystyle\\sum_{k=1}^n\\frac1k$ et $d_n:=H_n-\\ln n$.",
+   "questions": [
+    {
+     "t": "Montrer que $d$ est strictement décroissante et converge vers un réel $\\gamma>0$."
+    },
+    {
+     "t": "Montrer que $\\forall(p,q)\\in(\\mathbb{N}^*)^2$, $\\gamma<H_p+H_q-H_{pq}\\leqslant1$."
+    }
+   ],
+   "indication": "Encadrer $\\frac{1}{n+1}\\leqslant\\ln\\left(1+\\frac1n\\right)\\leqslant\\frac1n$. Pour 2, regrouper les termes de $H_{pq}$ en blocs de même longueur."
+  },
+  {
+   "num": "10.13",
+   "titre": "Critère des séries alternées",
+   "etoiles": 2,
+   "enonce": "Soit $u$ réelle décroissante de limite nulle, et $S_n:=\\displaystyle\\sum_{k=0}^n(-1)^ku_k$.",
+   "questions": [
+    {
+     "t": "Montrer que $(S_{2n})$ et $(S_{2n+1})$ sont adjacentes."
+    },
+    {
+     "t": "En déduire que $S$ converge."
+    },
+    {
+     "t": "Application : montrer que $\\left(\\displaystyle\\sum_{k=1}^n\\frac{(-1)^k}{k}\\right)_{n\\in\\mathbb{N}^*}$ converge."
+    }
+   ],
+   "indication": "Calculer $S_{2n+2}-S_{2n}=u_{2n+2}-u_{2n+1}\\leqslant0$ et $S_{2n+3}-S_{2n+1}\\geqslant0$ ; $S_{2n}-S_{2n+1}=u_{2n+1}\\to0$."
+  },
+  {
+   "num": "10.14",
+   "titre": "Irrationalité de e",
+   "etoiles": 3,
+   "enonce": "Pour $n\\in\\mathbb{N}^*$, $u_n:=\\displaystyle\\sum_{k=0}^n\\frac{1}{k!}$ et $v_n:=u_n+\\dfrac{1}{n\\times n!}$.",
+   "questions": [
+    {
+     "t": "Montrer que $u$ et $v$ sont adjacentes."
+    },
+    {
+     "t": "Montrer que $\\forall n\\in\\mathbb{N}^*$, $e=u_n+\\displaystyle\\int_0^1\\frac{(1-t)^n}{n!}e^t\\,dt$."
+    },
+    {
+     "t": "En déduire la limite de $u$ et $v$."
+    },
+    {
+     "t": "Montrer que $e$ est irrationnel."
+    }
+   ],
+   "indication": "Intégration par parties pour relier deux restes consécutifs. Pour l'irrationalité : si $e=\\frac pq$, multiplier $u_q<e<v_q$ par $q\\cdot q!$ : un entier strictement entre deux entiers consécutifs."
+  },
+  {
+   "num": "10.15",
+   "titre": "Moyenne arithmético-géométrique",
+   "etoiles": 3,
+   "enonce": "Soient $0<a\\leqslant b$. On pose $u_0=a$, $v_0=b$, $u_{n+1}=\\sqrt{u_nv_n}$ et $v_{n+1}=\\frac{u_n+v_n}{2}$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\forall n$, $0<u_n\\leqslant v_n$."
+    },
+    {
+     "t": "Montrer que $u$ est croissante, $v$ décroissante, et qu'elles convergent vers la même limite."
+    },
+    {
+     "t": "Montrer que $0\\leqslant v_{n+1}-u_{n+1}\\leqslant\\frac{1}{8a}(v_n-u_n)^2$. En déduire une majoration de $v_n-u_n$ en fonction de $v_0-u_0$ et $n$."
+    }
+   ],
+   "indication": "Inégalité arithmético-géométrique $\\sqrt{xy}\\leqslant\\frac{x+y}{2}$ ; écrire $v_{n+1}-u_{n+1}=\\frac12(\\sqrt{v_n}-\\sqrt{u_n})^2$ puis la quantité conjuguée."
+  },
+  {
+   "num": "10.16",
+   "titre": "Une suite homographique",
+   "etoiles": 2,
+   "enonce": "On pose $u_0=0$ et $u_{n+1}=\\dfrac{2u_n+3}{u_n+2}$. Soit $f:x\\mapsto\\frac{2x+3}{x+2}$.",
+   "questions": [
+    {
+     "t": "Montrer que $u$ est bien définie."
+    },
+    {
+     "t": "Montrer que $f$ a exactement deux points fixes $\\alpha<\\beta$."
+    },
+    {
+     "t": "Montrer que $v_n:=\\dfrac{u_n-\\alpha}{u_n-\\beta}$ est bien définie et géométrique."
+    },
+    {
+     "t": "En déduire $u_n$ en fonction de $n$, puis la limite de $u$."
+    }
+   ],
+   "indication": "$\\mathbb{R}_+$ est stable par $f$. Points fixes : $x^2=3$, donc $\\alpha=-\\sqrt3$, $\\beta=\\sqrt3$. En calculant $v_{n+1}$, on trouve la raison $q=\\frac{2-\\alpha}{2-\\beta}=(2+\\sqrt3)^2>1$ ; donc $|v_n|\\to+\\infty$ et $u\\to\\beta=\\sqrt3$."
+  },
+  {
+   "num": "10.17",
+   "titre": "Itération d'une moyenne",
+   "etoiles": 3,
+   "enonce": "Soit $f:[0,1]\\to[0,1]$ telle que $|f(x)-f(y)|\\leqslant|x-y|$. Soit $a\\in[0,1]$, $u_0=a$ et $u_{n+1}=\\dfrac{u_n+f(u_n)}{2}$. Montrer que $u$ est bien définie, converge, et que sa limite est un point fixe de $f$.",
+   "indication": "Montrer que $g:x\\mapsto\\frac{x+f(x)}{2}$ est croissante (comparer $g(x)$ et $g(y)$ pour $x\\leqslant y$) : la suite est alors monotone et bornée."
+  },
+  {
+   "num": "10.18",
+   "titre": "Récurrences u_{n+1} = f(u_n)",
+   "etoiles": 3,
+   "enonce": "Étudier la convergence des suites suivantes.",
+   "questions": [
+    {
+     "t": "$u_0=a\\in\\mathbb{R}$, $u_{n+1}=\\sin(u_n)$."
+    },
+    {
+     "t": "$u_0=3$, $u_{n+1}=\\dfrac{3}{2+u_n}$."
+    },
+    {
+     "t": "$u_0=a\\in\\mathbb{R}$, $u_{n+1}=u_n+u_n^2$."
+    },
+    {
+     "t": "$u_0=a\\in]0,1[$, $u_{n+1}=2u_n(1-u_n)$."
+    }
+   ],
+   "indication": "Chercher des intervalles stables et le signe de $f(x)-x$. Pour 2, $f$ est décroissante : étudier $f\\circ f$ et les suites extraites paires et impaires."
+  },
+  {
+   "num": "10.20",
+   "titre": "Suites u et (−1)ⁿu",
+   "etoiles": 1,
+   "enonce": "Soit $u$ une suite à valeurs dans $\\mathbb{K}$, convergente, telle que $((-1)^nu_n)$ soit aussi convergente. Que dire de $u$ ?",
+   "indication": "Comparer les limites le long des indices pairs ($\\ell$ et $\\ell'$) et impairs ($\\ell$ et $-\\ell'$) : $u\\to0$."
+  },
+  {
+   "num": "10.21",
+   "titre": "Extraire une suite bornée",
+   "etoiles": 3,
+   "enonce": "Soit $u$ à valeurs dans $\\mathbb{K}$ telle que $|u|$ ne tend pas vers $+\\infty$. Montrer que $u$ admet une sous-suite convergente.",
+   "indication": "Nier la définition : il existe $A$ tel que $|u_n|\\leqslant A$ pour une infinité de $n$. Construire une sous-suite bornée puis appliquer Bolzano-Weierstrass."
+  },
+  {
+   "num": "10.22",
+   "titre": "Suites de Cauchy",
+   "etoiles": 3,
+   "enonce": "$u$ est **de Cauchy** si $\\forall\\varepsilon>0,\\ \\exists n_0,\\ \\forall(p,q)\\in\\mathbb{N}^2,\\ p\\geqslant n_0\\Rightarrow|u_{p+q}-u_p|\\leqslant\\varepsilon$.",
+   "questions": [
+    {
+     "t": "Montrer qu'une suite convergente est de Cauchy."
+    },
+    {
+     "t": "Si $u$ est de Cauchy, montrer qu'elle est bornée."
+    },
+    {
+     "t": "Si $u$ est de Cauchy, montrer qu'elle admet une sous-suite convergente, puis qu'elle converge."
+    }
+   ],
+   "indication": "Utiliser la propriété avec $\\varepsilon=1$ pour borner ; puis combiner Bolzano-Weierstrass et l'inégalité triangulaire $|u_n-\\ell|\\leqslant|u_n-u_{\\varphi(m)}|+|u_{\\varphi(m)}-\\ell|$."
+  },
+  {
+   "num": "10.24",
+   "titre": "Une relation sur u_n et u_{2n}",
+   "etoiles": 3,
+   "enonce": "Soient $u$ réelle bornée et $\\ell\\in\\mathbb{R}$ tels que $u_n+\\dfrac{u_{2n}}{2}\\to\\ell$.",
+   "questions": [
+    {
+     "t": "Soit $\\varphi$ une extractrice telle que $u_{\\varphi(n)}\\to\\alpha$. Montrer que $2(\\ell-\\alpha)$ est la limite d'une suite extraite de $u$."
+    },
+    {
+     "t": "Soit $\\beta_0=\\alpha$, $\\beta_{n+1}=2(\\ell-\\beta_n)$. Montrer que chaque $\\beta_n$ est limite d'une suite extraite de $u$, et expliciter $\\beta_n$."
+    },
+    {
+     "t": "En utilisant que $\\beta$ est bornée, déterminer $\\alpha$, puis montrer que $u_n\\to\\frac{2\\ell}{3}$."
+    }
+   ],
+   "indication": "Suivre les valeurs d'adhérence sous la transformation affine $x\\mapsto2(\\ell-x)$ : $\\beta_n-\\frac{2\\ell}3=(-2)^n\\left(\\alpha-\\frac{2\\ell}{3}\\right)$, bornée ssi $\\alpha=\\frac{2\\ell}3$."
+  },
+  {
+   "num": "10.25",
+   "titre": "Séparer des oscillations complexes",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $q\\in\\mathbb{C}$, $|q|=1$, $q\\neq1$. Montrer que $\\dfrac1N\\displaystyle\\sum_{n=0}^{N-1}q^n\\to0$."
+    },
+    {
+     "t": "Soient $z_1,\\dots,z_m$ deux à deux distincts de module $1$ et $a_1,\\dots,a_m\\in\\mathbb{C}$. Si $u_n=\\sum a_kz_k^n\\to0$, montrer que $a_1=\\dots=a_m=0$."
+    }
+   ],
+   "indication": "Multiplier $u_n$ par $\\overline{z_j}^{\\,n}$ puis faire la moyenne des $N$ premiers termes : seule la contribution de $a_j$ survit."
+  },
+  {
+   "num": "10.26",
+   "titre": "Des complexes séparés",
+   "etoiles": 2,
+   "enonce": "Soit $(z_n)$ une suite complexe telle que $\\forall m\\neq n$, $|z_m-z_n|>1$. Montrer que $|z_n|\\to+\\infty$.",
+   "indication": "Un disque de rayon $R$ ne contient qu'un nombre fini de $z_n$ : les disques de rayon $\\frac12$ centrés en ces points sont disjoints et inclus dans le disque de rayon $R+\\frac12$ (comparer les aires)."
+  },
+  {
+   "num": "10.27",
+   "titre": "Récurrences linéaires d'ordre 2",
+   "etoiles": 1,
+   "enonce": "Pour tout $n$, exprimer $u_n$ en fonction de $n$.",
+   "questions": [
+    {
+     "t": "$u_0=0$, $u_1=1$, $u_{n+2}=3u_{n+1}+2u_n$."
+    },
+    {
+     "t": "$u_0=1$, $u_1=2$, $u_{n+2}=4u_{n+1}-4u_n$."
+    },
+    {
+     "t": "$u_0=0$, $u_1=1$, $u_{n+2}=u_{n+1}-u_n$."
+    }
+   ],
+   "indication": "Racines du polynôme caractéristique, puis constantes via $u_0$ et $u_1$. 2 : racine double $2$, $u_n=2^n$. 3 : racines $e^{\\pm i\\pi/3}$, $u_n=\\frac{2}{\\sqrt3}\\sin\\frac{n\\pi}{3}$."
+  },
+  {
+   "num": "10.28",
+   "titre": "Une population de lapins",
+   "etoiles": 2,
+   "enonce": "En janvier (mois 0), un couple de lapins est réuni. Chaque couple adulte donne naissance à un couple chaque mois ; un couple né au mois $n$ donne son premier couple au mois $n+2$ ; aucun ne meurt. $u_n$ est le nombre de couples au mois $n$ ($u_0=1$, $u_1=2$).",
+   "questions": [
+    {
+     "t": "Pour $n\\in\\mathbb{N}^*$, déterminer une relation entre $u_{n+1}$, $u_n$ et $u_{n-1}$."
+    },
+    {
+     "t": "Exprimer $u_n$ en fonction de $n$."
+    }
+   ],
+   "indication": "Les couples qui se reproduisent au mois $n+1$ sont ceux présents au mois $n-1$ : $u_{n+1}=u_n+u_{n-1}$ (Fibonacci), racines $\\frac{1\\pm\\sqrt5}{2}$."
+  },
+  {
+   "num": "10.29",
+   "titre": "Une récurrence majorante",
+   "etoiles": 2,
+   "enonce": "Soit $u$ réelle telle que $u_n\\geqslant0$ et $u_{n+2}\\leqslant\\frac13u_{n+1}+\\frac29u_n$.",
+   "questions": [
+    {
+     "t": "Soit $v$ définie par $v_0=u_0$, $v_1=u_1$, $v_{n+2}=\\frac{v_{n+1}}{3}+\\frac{2v_n}{9}$. Montrer que $0\\leqslant u_n\\leqslant v_n$."
+    },
+    {
+     "t": "Déterminer $v_n$ explicitement, puis la limite de $u$."
+    }
+   ],
+   "indication": "Récurrence double. Polynôme caractéristique $X^2-\\frac13X-\\frac29$, racines $\\frac23$ et $-\\frac13$ : $v\\to0$, donc $u\\to0$."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Généralités",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Suite",
+     "importance": 2,
+     "contenu": "Une suite réelle (complexe) est une application $u:\\mathbb{N}\\to\\mathbb{R}$ ($\\mathbb{C}$), notée $(u_n)_{n\\in\\mathbb{N}}$. Une suite indexée par $n\\geqslant n_0$ se ramène à $\\mathbb{N}$ via $(u_{n_0+n})_n$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Suites arithmétiques et géométriques",
+     "importance": 2,
+     "contenu": "- $u_{n+1}=u_n+r$ ⇒ $u_n=u_0+nr$\n- $u_{n+1}=qu_n$ ⇒ $u_n=u_0q^n$"
+    },
+    {
+     "type": "Méthode",
+     "nom": "Suite arithmético-géométrique",
+     "importance": 1,
+     "contenu": "$u_{n+1}=au_n+b$. Si $a=1$ : $u_n=u_0+nb$. Si $a\\neq1$ : chercher le point fixe $c=\\frac{b}{1-a}$ ; $(u_n-c)$ est géométrique de raison $a$, donc $u_n=a^n(u_0-c)+c$. (À savoir retrouver, pas par cœur.)"
+    },
+    {
+     "type": "Définition",
+     "nom": "À partir d'un certain rang, propriété asymptotique",
+     "importance": 2,
+     "contenu": "$u$ vérifie $P$ APCR s'il existe $n_0$ tel que $(u_n)_{n\\geqslant n_0}$ vérifie $P$. $P$ est asymptotique si elle ne dépend pas d'un nombre fini de termes (convergence, majoration, limite…). Stationnaire : constante APCR."
+    },
+    {
+     "type": "Définition",
+     "nom": "Opérations sur les suites",
+     "importance": 2,
+     "contenu": "$u+v$, $uv$, $\\lambda u$, $\\frac1u$ (si $u$ ne s'annule pas), $\\overline u$, $\\mathrm{Re}\\,u$, $\\mathrm{Im}\\,u$, $|u|$ sont définies terme à terme. Attention : $u\\neq0$ signifie que $u$ n'est pas la suite nulle."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Étudier la monotonie",
+     "importance": 1,
+     "contenu": "- Signe de $u_{n+1}-u_n$.\n- Si $u>0$ : comparer $\\frac{u_{n+1}}{u_n}$ à $1$.\n- Si $u_n=f(n)$ : variations de $f$ (mais $u$ peut être monotone sans que $f$ le soit).\nLes suites à la fois croissantes et décroissantes sont les constantes."
+    },
+    {
+     "type": "Définition",
+     "nom": "Suite majorée, minorée, bornée",
+     "importance": 1,
+     "contenu": "Majorée : $\\exists M,\\ \\forall n,\\ u_n\\leqslant M$. Bornée (réelle ou complexe) : $\\exists M,\\ \\forall n,\\ |u_n|\\leqslant M$. Une suite réelle est bornée ssi majorée et minorée. Bornée APCR ⇒ bornée. Majorée/minorée n'a pas de sens pour une suite complexe."
+    }
+   ]
+  },
+  {
+   "titre": "Limites",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Convergence",
+     "importance": 1,
+     "contenu": "$u_n\\to\\ell$ : $\\forall\\varepsilon>0,\\ \\exists n_0,\\ \\forall n\\geqslant n_0,\\ |u_n-\\ell|\\leqslant\\varepsilon$ (on peut mettre $<\\varepsilon$). La limite est unique. $u\\to\\ell\\iff u-\\ell\\to0\\iff|u-\\ell|\\to0$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Divergence",
+     "importance": 2,
+     "contenu": "$u$ diverge ssi $\\forall\\ell,\\ \\exists\\varepsilon>0,\\ \\forall n_0,\\ \\exists n\\geqslant n_0,\\ |u_n-\\ell|>\\varepsilon$. Une suite d'entiers convergente est stationnaire (d'où la divergence de $((-1)^n)$)."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Convergente ⇒ bornée",
+     "importance": 1,
+     "contenu": "Toute suite convergente est bornée ; réciproque fausse ($(-1)^n$). Donc une suite non bornée diverge."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Signe de la limite",
+     "importance": 2,
+     "contenu": "Si $u\\to\\ell>0$, alors $u_n>0$ APCR (idem $<0$). Si $\\ell=0$, on ne peut rien dire ($\\frac{(-1)^n}{n}$). Si $u\\to\\ell\\neq0$ (complexe), $u$ ne s'annule pas APCR."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Opérations sur les limites finies",
+     "importance": 2,
+     "contenu": "Si $u\\to\\ell_1$ et $v\\to\\ell_2$ : $\\lambda u+\\mu v\\to\\lambda\\ell_1+\\mu\\ell_2$, $uv\\to\\ell_1\\ell_2$, $\\frac1u\\to\\frac{1}{\\ell_1}$ si $\\ell_1\\neq0$ ; $|u|\\to|\\ell_1|$, $\\overline u\\to\\overline{\\ell_1}$. Pour $u$ complexe : $u\\to\\ell\\iff\\mathrm{Re}\\,u\\to\\mathrm{Re}\\,\\ell$ et $\\mathrm{Im}\\,u\\to\\mathrm{Im}\\,\\ell$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Limites infinies",
+     "importance": 2,
+     "contenu": "$u_n\\to+\\infty$ : $\\forall A\\in\\mathbb{R},\\ \\exists n_0,\\ \\forall n\\geqslant n_0,\\ u_n\\geqslant A$. Une suite qui tend vers $\\pm\\infty$ n'est pas bornée, donc diverge. Une suite non majorée ne tend pas forcément vers $+\\infty$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Règles pour les limites infinies",
+     "importance": 2,
+     "contenu": "- $u\\to+\\infty$ et $v$ minorée ⇒ $u+v\\to+\\infty$.\n- $u\\to+\\infty$ et $v\\geqslant m>0$ APCR ⇒ $uv\\to+\\infty$.\n- $u\\to\\pm\\infty$ ⇒ $\\frac1u\\to0$ ; $u\\to0$ avec $u>0$ APCR ⇒ $\\frac1u\\to+\\infty$.\n- Formes indéterminées : $\\infty-\\infty$, $0\\times\\infty$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Passage à la limite dans les inégalités",
+     "importance": 1,
+     "contenu": "Si $u\\to\\ell$ et $u_n\\leqslant M$ APCR, alors $\\ell\\leqslant M$. Les inégalités **strictes deviennent larges** ($\\frac{n-1}{n}<1$ mais limite $1$)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Encadrement et comparaison",
+     "importance": 1,
+     "contenu": "- Gendarmes : $u_n\\leqslant v_n\\leqslant w_n$ et $u,w\\to\\ell$ ⇒ $v\\to\\ell$.\n- $|u_n-\\ell|\\leqslant\\delta_n$ avec $\\delta\\to0$ ⇒ $u\\to\\ell$.\n- $u_n\\leqslant v_n$ : $u\\to+\\infty$ ⇒ $v\\to+\\infty$ ; $v\\to-\\infty$ ⇒ $u\\to-\\infty$.\n- **Bornée × tend vers 0 ⇒ tend vers 0.**"
+    },
+    {
+     "type": "Proposition",
+     "nom": "Limites usuelles",
+     "importance": 1,
+     "contenu": "- $n^k\\to+\\infty$, $\\frac{1}{n^k}\\to0$ ($k\\geqslant1$).\n- $\\omega\\geqslant0$ : $\\omega^n\\to0$ si $\\omega<1$, $1$ si $\\omega=1$, $+\\infty$ si $\\omega>1$.\n- $q\\in\\mathbb{C}$ : $q^n\\to0$ si $|q|<1$ ; diverge si $|q|>1$ ou ($|q|=1$, $q\\neq1$).\n- $\\frac{x^n}{n!}\\to0$ pour tout $x$ (même complexe)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Image d'une suite par une fonction",
+     "importance": 1,
+     "contenu": "Si $f(x)\\xrightarrow[x\\to a]{}\\ell$ et $u_n\\to a$ ($u_n\\in D$), alors $f(u_n)\\to\\ell$. En particulier, si $f$ est continue en $a$, $f(u_n)\\to f(a)$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Théorème de Cesàro",
+     "importance": 2,
+     "contenu": "Si $u_n\\to\\ell$, alors $\\frac1n\\sum_{k=0}^{n-1}u_k\\to\\ell$ (vrai aussi pour $\\ell=\\pm\\infty$ si $u$ est réelle). Ex. : $\\ln\\sqrt[n]{n!}=\\frac1n\\sum_{k=1}^n\\ln k\\to+\\infty$, donc $\\sqrt[n]{n!}\\to+\\infty$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Accroissements de limite positive",
+     "importance": 2,
+     "contenu": "Si $u_{n+1}-u_n\\to\\alpha>0$, alors $u_n\\to+\\infty$."
+    }
+   ]
+  },
+  {
+   "titre": "Suites monotones",
+   "elements": [
+    {
+     "type": "Théorème",
+     "nom": "Limite monotone",
+     "importance": 1,
+     "contenu": "Croissante et majorée ⇒ converge vers $\\sup_nu_n$ ; croissante non majorée ⇒ tend vers $+\\infty$ (idem décroissante). Permet de montrer la convergence **sans connaître la limite**."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Position par rapport à la limite",
+     "importance": 2,
+     "contenu": "Si $u$ croît vers $\\ell$, alors $u_n\\leqslant\\ell$ pour tout $n$ (et $u_n<\\ell$ si $u$ est strictement croissante)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Suites adjacentes",
+     "importance": 1,
+     "contenu": "$u$ croissante, $v$ décroissante, $v-u\\to0$ ⇒ elles convergent vers une même limite $\\ell$, avec $u_n\\leqslant\\ell\\leqslant v_n$ pour tout $n$. Ex. : $\\sum_{k=1}^n\\frac{1}{n+k}$ et $\\sum_{k=n}^{2n}\\frac1k$ ; sommes alternées paires/impaires."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Segments emboîtés",
+     "importance": 2,
+     "contenu": "Si $(I_n)$ est une suite décroissante de segments non vides ($I_{n+1}\\subset I_n$) de diamètre tendant vers $0$, alors $\\bigcap_nI_n$ est un singleton."
+    }
+   ]
+  },
+  {
+   "titre": "Suites extraites",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Extractrice, suite extraite",
+     "importance": 2,
+     "contenu": "$\\varphi:\\mathbb{N}\\to\\mathbb{N}$ strictement croissante ; $(u_{\\varphi(n)})$ est une suite extraite de $u$. On a $\\varphi(n)\\geqslant n$. Ex. : $(u_{2n})$, $(u_{2n+1})$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Limite des suites extraites",
+     "importance": 1,
+     "contenu": "Si $u\\to\\ell$, toute suite extraite tend vers $\\ell$. Pour montrer qu'une suite **n'a pas de limite** : exhiber deux suites extraites de limites différentes."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Indices pairs et impairs",
+     "importance": 1,
+     "contenu": "Si $u_{2n}\\to\\ell$ et $u_{2n+1}\\to\\ell$ (même $\\ell$), alors $u\\to\\ell$. Faux si les limites diffèrent."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Suite non majorée",
+     "importance": 2,
+     "contenu": "D'une suite réelle non majorée, on peut extraire une suite qui tend vers $+\\infty$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Bolzano-Weierstrass",
+     "importance": 1,
+     "contenu": "Toute suite réelle ou complexe **bornée** admet une suite extraite convergente. (Preuve au programme : dichotomie ; autre preuve : lemme des pics, toute suite réelle a une sous-suite monotone.)"
+    }
+   ]
+  },
+  {
+   "titre": "Récurrences",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Intervalle stable",
+     "importance": 2,
+     "contenu": "$I$ est stable par $f$ si $I\\subset D$ et $f(I)\\subset I$. Si $a\\in I$ stable, il existe une unique suite avec $u_0=a$ et $u_{n+1}=f(u_n)$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Limite et point fixe",
+     "importance": 2,
+     "contenu": "Si $u_{n+1}=f(u_n)$, $u\\to\\ell\\in I$ et $f$ continue en $\\ell$, alors $f(\\ell)=\\ell$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Étudier $u_{n+1}=f(u_n)$",
+     "importance": 1,
+     "contenu": "1. Variations de $f$, tracé avec la droite $y=x$, signe de $f(x)-x$.\n2. Conjectures sur le dessin.\n3. Intervalle stable $I$ contenant $u_0$.\n4. $f$ croissante sur $I$ : $u$ monotone (sens donné par $u_1-u_0$, par récurrence).\n5. $f$ décroissante : $u_{2n}$ et $u_{2n+1}$ monotones via $f\\circ f$.\n6. Limite finie dans $I$ ⇒ point fixe ; examiner aussi les bornes de $I$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Récurrence linéaire d'ordre 2 (cas complexe)",
+     "importance": 1,
+     "contenu": "$u_{n+2}=au_{n+1}+bu_n$ ($b\\neq0$), polynôme caractéristique $X^2-aX-b$.\n- Deux racines $r_1\\neq r_2$ : $u_n=\\lambda r_1^n+\\mu r_2^n$.\n- Racine double $r$ : $u_n=(\\lambda+\\mu n)r^n$.\nConstantes fixées par $u_0$ et $u_1$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Récurrence linéaire d'ordre 2 (cas réel)",
+     "importance": 1,
+     "contenu": "$a,b$ réels, suites réelles : racines réelles distinctes ou double, comme ci-dessus avec $\\lambda,\\mu\\in\\mathbb{R}$. Racines $\\rho e^{\\pm i\\theta}$ non réelles : $u_n=\\rho^n(\\lambda\\cos(n\\theta)+\\mu\\sin(n\\theta))$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Pourquoi le polynôme caractéristique",
+     "importance": 2,
+     "contenu": "$(r^n)$ vérifie la récurrence ssi $r^2-ar-b=0$. La preuve pose $u_n=\\lambda_nr^n$ et montre que $(\\lambda_{n+1}-\\lambda_n)$ est géométrique de raison $\\frac{r_2}{r_1}$ (abaissement du degré, comme pour les équations différentielles)."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Définition de $u_n\\to\\ell$ ?",
+   "v": "$\\forall\\varepsilon>0,\\ \\exists n_0,\\ \\forall n\\geqslant n_0,\\ |u_n-\\ell|\\leqslant\\varepsilon$"
+  },
+  {
+   "r": "Définition de $u_n\\to+\\infty$ ?",
+   "v": "$\\forall A,\\ \\exists n_0,\\ \\forall n\\geqslant n_0,\\ u_n\\geqslant A$"
+  },
+  {
+   "r": "Une suite convergente est-elle bornée ? Et réciproquement ?",
+   "v": "Oui ; réciproque fausse ($(-1)^n$)."
+  },
+  {
+   "r": "Théorème de la limite monotone ?",
+   "v": "Croissante majorée ⇒ converge vers $\\sup u_n$ ; croissante non majorée ⇒ $+\\infty$."
+  },
+  {
+   "r": "Définition de suites adjacentes ?",
+   "v": "L'une croissante, l'autre décroissante, et $v-u\\to0$."
+  },
+  {
+   "r": "Conclusion du théorème des suites adjacentes ?",
+   "v": "Même limite $\\ell$, avec $u_n\\leqslant\\ell\\leqslant v_n$."
+  },
+  {
+   "r": "Comment montrer qu'une suite diverge avec les extraites ?",
+   "v": "Trouver deux sous-suites de limites différentes."
+  },
+  {
+   "r": "Si $u_{2n}\\to\\ell$ et $u_{2n+1}\\to\\ell$ ?",
+   "v": "Alors $u_n\\to\\ell$."
+  },
+  {
+   "r": "Théorème de Bolzano-Weierstrass ?",
+   "v": "Toute suite bornée (réelle ou complexe) admet une sous-suite convergente."
+  },
+  {
+   "r": "Bornée × tend vers 0 ?",
+   "v": "Tend vers $0$."
+  },
+  {
+   "r": "Passage à la limite de $u_n<M$ ?",
+   "v": "$\\ell\\leqslant M$ (l'inégalité devient large)."
+  },
+  {
+   "r": "Limite de $q^n$ selon $q\\in\\mathbb{C}$ ?",
+   "v": "$0$ si $|q|<1$ ; $1$ si $q=1$ ; diverge sinon."
+  },
+  {
+   "r": "Méthode pour $u_{n+1}=au_n+b$ ($a\\neq1$) ?",
+   "v": "Point fixe $c=\\frac{b}{1-a}$, puis $u_n-c=a^n(u_0-c)$."
+  },
+  {
+   "r": "$u_{n+1}=f(u_n)$ converge vers $\\ell$, $f$ continue en $\\ell$ : que vérifie $\\ell$ ?",
+   "v": "$f(\\ell)=\\ell$ (point fixe)."
+  },
+  {
+   "r": "$u_{n+1}=f(u_n)$ avec $f$ croissante sur un intervalle stable ?",
+   "v": "$u$ est monotone, de sens donné par le signe de $u_1-u_0$."
+  },
+  {
+   "r": "$u_{n+1}=f(u_n)$ avec $f$ décroissante ?",
+   "v": "Étudier $u_{2n}$ et $u_{2n+1}$, monotones car $f\\circ f$ est croissante."
+  },
+  {
+   "r": "$u_{n+2}=au_{n+1}+bu_n$, racines distinctes $r_1,r_2$ ?",
+   "v": "$u_n=\\lambda r_1^n+\\mu r_2^n$"
+  },
+  {
+   "r": "$u_{n+2}=au_{n+1}+bu_n$, racine double $r$ ?",
+   "v": "$u_n=(\\lambda+\\mu n)r^n$"
+  },
+  {
+   "r": "Cas réel, racines $\\rho e^{\\pm i\\theta}$ ?",
+   "v": "$u_n=\\rho^n(\\lambda\\cos(n\\theta)+\\mu\\sin(n\\theta))$"
+  },
+  {
+   "r": "Théorème de Cesàro ?",
+   "v": "$u_n\\to\\ell$ ⇒ $\\frac1n\\sum_{k=0}^{n-1}u_k\\to\\ell$."
+  }
+ ]
+}

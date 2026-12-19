@@ -1,0 +1,453 @@
+{
+ "id": "maths-04",
+ "matiere": "maths",
+ "ordre": 4,
+ "code": "4",
+ "titre": "Étude de fonctions",
+ "exercices": [
+  {
+   "num": "4.1",
+   "titre": "Vrai ou faux sur la monotonie",
+   "etoiles": 2,
+   "enonce": "Pour chacune des affirmations suivantes, indiquer si elle est vraie ou fausse en justifiant :",
+   "questions": [
+    {
+     "t": "La fonction inverse est décroissante sur $\\mathbb{R}^*$."
+    },
+    {
+     "t": "Le produit de deux fonctions croissantes et positives est croissant."
+    },
+    {
+     "t": "Le produit de deux fonctions croissantes est croissant."
+    }
+   ],
+   "indication": "Examiner les signes et les intervalles de monotonie, puis chercher un contre-exemple lorsque nécessaire (comparer $f(-1)$ et $f(1)$ pour l'inverse)."
+  },
+  {
+   "num": "4.2",
+   "titre": "Bijection homographique",
+   "etoiles": 2,
+   "enonce": "Soit $f:x\\mapsto\\dfrac{3x-1}{x-2}$.",
+   "questions": [
+    {
+     "t": "Déterminer l'ensemble de définition $\\mathscr D$ de $f$."
+    },
+    {
+     "t": "Déterminer l'ensemble $f(\\mathscr D)$."
+    },
+    {
+     "t": "On considère $g:\\mathscr D\\to f(\\mathscr D)$, $x\\mapsto f(x)$. Montrer que $g$ est bijective et déterminer $g^{-1}$."
+    }
+   ],
+   "indication": "Écrire $f(x)=3+\\frac{5}{x-2}$, puis résoudre l'équation $y=f(x)$ d'inconnue $x\\in\\mathscr D$."
+  },
+  {
+   "num": "4.3",
+   "titre": "Fonction définie implicitement",
+   "etoiles": 3,
+   "enonce": "Soit $f:\\mathbb{R}_+\\to\\mathbb{R}_+$ telle que, pour tout $x\\in\\mathbb{R}_+$, $f(x)e^{f(x)}=x$. Montrer que $f$ est strictement croissante.",
+   "indication": "Raisonner par l'absurde : si $x<y$ et $f(x)\\geqslant f(y)$, comparer $f(x)e^{f(x)}$ et $f(y)e^{f(y)}$ (la fonction $t\\mapsto te^t$ est croissante sur $\\mathbb{R}_+$)."
+  },
+  {
+   "num": "4.4",
+   "titre": "Sinus sur les rationnels",
+   "etoiles": 3,
+   "enonce": "On considère $f:\\mathbb{Q}\\to[-1,1]$, $x\\mapsto\\sin(x)$, et on admet que $\\pi\\notin\\mathbb{Q}$. $f$ est-elle injective ? surjective ?",
+   "indication": "Elle est injective et non surjective. Pour l'injectivité, utiliser $\\sin a=\\sin b\\iff a\\equiv b$ ou $a\\equiv\\pi-b\\ [2\\pi]$. Pour la surjectivité, chercher l'antécédent de $1$."
+  },
+  {
+   "num": "4.5",
+   "titre": "Une bijection de ℕ² sur ℕ*",
+   "etoiles": 3,
+   "enonce": "On considère $f:\\mathbb{N}^2\\to\\mathbb{N}^*$, $(a,b)\\mapsto2^a(2b+1)$. Montrer que $f$ est bijective.",
+   "indication": "Utiliser la décomposition unique d'un entier naturel non nul en produit d'une puissance de 2 et d'un entier impair."
+  },
+  {
+   "num": "4.6",
+   "titre": "Limites et nombre dérivé",
+   "etoiles": 1,
+   "enonce": "Soient $a\\in\\mathbb{R}$ et $f,g:\\mathbb{R}\\to\\mathbb{R}$ deux fonctions dérivables en $a$. Calculer les limites suivantes, si elles existent :",
+   "questions": [
+    {
+     "t": "$\\displaystyle\\lim_{h\\to0}\\frac{f(a+h)-f(a-h)}{h}$"
+    },
+    {
+     "t": "$\\displaystyle\\lim_{x\\to a}\\frac{f(x)g(a)-f(a)g(x)}{x-a}$"
+    }
+   ],
+   "indication": "Faire apparaître les taux d'accroissement de $f$ et de $g$ en $a$ (ajouter et retrancher $f(a)$, ou $f(a)g(a)$)."
+  },
+  {
+   "num": "4.7",
+   "titre": "Calculs de dérivées",
+   "etoiles": 2,
+   "enonce": "Calculer la dérivée des fonctions suivantes (sans se préoccuper du domaine de dérivabilité) :",
+   "questions": [
+    {
+     "t": "$f:x\\mapsto\\left(x^3+x+1\\right)^5$"
+    },
+    {
+     "t": "$f:x\\mapsto\\ln(\\ln(x))$"
+    },
+    {
+     "t": "$f:x\\mapsto\\tan^2(x)$"
+    },
+    {
+     "t": "$f:x\\mapsto\\sin(\\cos(x))-\\cos(\\sin(x))$"
+    },
+    {
+     "t": "$f:x\\mapsto\\sqrt{x^2+x+1}$"
+    },
+    {
+     "t": "$f:x\\mapsto\\sqrt{x^2+x-2}$"
+    },
+    {
+     "t": "$f:x\\mapsto e^{\\tan(x)}$"
+    },
+    {
+     "t": "$f:x\\mapsto\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right)$"
+    },
+    {
+     "t": "$f:x\\mapsto\\dfrac{e^{x^2+x}}{x^2-1}$"
+    },
+    {
+     "t": "$f:x\\mapsto\\cos^2(x)\\left(1+\\sin(x^2)\\right)$"
+    },
+    {
+     "t": "$f:x\\mapsto\\exp\\left(\\cos\\left(\\ln(1+x^2)\\right)\\right)$"
+    },
+    {
+     "t": "$f:x\\mapsto\\ln\\left(1+\\cos^2\\left(\\frac1x\\right)\\right)$"
+    }
+   ],
+   "indication": "Utiliser $(g\\circ f)'=f'\\times g'\\circ f$. Quelques résultats : 2. $\\frac{1}{x\\ln x}$ ; 3. $\\frac{2\\tan x}{\\cos^2x}$ ; 8. $\\frac{1}{1-x^2}$ ; 12. $\\frac{\\sin(2/x)}{x^2(1+\\cos^2(1/x))}$."
+  },
+  {
+   "num": "4.8",
+   "titre": "Valeur absolue et dérivabilité",
+   "etoiles": 2,
+   "enonce": "Déterminer le domaine de définition, étudier la dérivabilité et calculer la dérivée de :",
+   "questions": [
+    {
+     "t": "$f:x\\mapsto x|x|$"
+    },
+    {
+     "t": "$g:x\\mapsto|\\ln(x)|$"
+    },
+    {
+     "t": "$h:x\\mapsto\\dfrac{x}{1+|x|}$"
+    }
+   ],
+   "indication": "Séparer les intervalles où l'expression sous la valeur absolue garde un signe constant, puis revenir au taux d'accroissement aux points de raccord ($0$ pour $f$ et $h$, $1$ pour $g$)."
+  },
+  {
+   "num": "4.9",
+   "titre": "Dérivées partielles",
+   "etoiles": 2,
+   "enonce": "Pour une fonction de deux variables $f:(x,y)\\mapsto f(x,y)$, on note $\\frac{\\partial f}{\\partial x}$ la dérivée de $x\\mapsto f(x,y)$ à $y$ fixé (et de même $\\frac{\\partial f}{\\partial y}$).",
+   "questions": [
+    {
+     "t": "Soit $f:(x,y)\\mapsto\\sin(xy^2)$. Calculer $\\frac{\\partial f}{\\partial x}$ et $\\frac{\\partial f}{\\partial y}$."
+    },
+    {
+     "t": "Soit $g:(x,y)\\mapsto\\ln(1-x-y+xy)$. Calculer $\\frac{\\partial g}{\\partial x}$ et $\\frac{\\partial g}{\\partial y}$."
+    }
+   ],
+   "indication": "Fixer une variable et dériver par rapport à l'autre. Pour $g$, remarquer que $1-x-y+xy=(1-x)(1-y)$ et commencer par déterminer où le logarithme est défini."
+  },
+  {
+   "num": "4.10",
+   "titre": "Étude de √((1+x)/(1−x))",
+   "etoiles": 2,
+   "enonce": "Étudier la fonction $f:x\\mapsto\\sqrt{\\dfrac{1+x}{1-x}}$.",
+   "indication": "Domaine $[-1,1[$ ; dérivabilité en $-1$ (tangente verticale) ; limite $+\\infty$ en $1^-$ ; variations par la dérivée du quotient."
+  },
+  {
+   "num": "4.11",
+   "titre": "Étude de ln(x + √(1+x²))",
+   "etoiles": 2,
+   "enonce": "Étudier la fonction $f:x\\mapsto\\ln\\left(x+\\sqrt{1+x^2}\\right)$.",
+   "indication": "Vérifier que $x+\\sqrt{1+x^2}>0$ pour tout réel $x$. Montrer que $f$ est impaire et que $f'(x)=\\frac{1}{\\sqrt{1+x^2}}$."
+  },
+  {
+   "num": "4.12",
+   "titre": "Dérivée d'une réciproque",
+   "etoiles": 3,
+   "enonce": "Soit $f:x\\mapsto x^2+\\ln(x)$.",
+   "questions": [
+    {
+     "t": "Montrer que $f$ induit une bijection de $\\mathbb{R}_+^*$ dans un ensemble à préciser."
+    },
+    {
+     "t": "Montrer que $f^{-1}$ est dérivable et calculer sa dérivée en fonction de $f^{-1}$."
+    }
+   ],
+   "indication": "Étudier variations et limites de $f$ sur $\\mathbb{R}_+^*$, puis appliquer $(f^{-1})'=\\frac{1}{f'\\circ f^{-1}}$ (vérifier que $f'$ ne s'annule pas)."
+  },
+  {
+   "num": "4.13",
+   "titre": "Inégalité des accroissements finis",
+   "etoiles": 2,
+   "enonce": "Montrer que, pour tout $(x,y)\\in[1,+\\infty[^2$, $|\\ln(1+x)-\\ln(1+y)|\\leqslant\\frac12|x-y|$.",
+   "indication": "Appliquer l'inégalité des accroissements finis à $t\\mapsto\\ln(1+t)$ sur $[1,+\\infty[$, où sa dérivée est majorée par $\\frac12$."
+  },
+  {
+   "num": "4.19",
+   "titre": "Minimum d'une fonction convexe",
+   "etoiles": 1,
+   "enonce": "Soit $f:\\mathbb{R}\\to\\mathbb{R}$ convexe et dérivable, et $a\\in\\mathbb{R}$ tel que $f'(a)=0$. Montrer que $f$ possède un minimum global en $a$.",
+   "indication": "Le graphe d'une fonction convexe est au-dessus de ses tangentes : $f(x)\\geqslant f(a)+f'(a)(x-a)$."
+  },
+  {
+   "num": "4.20",
+   "titre": "Composition et convexité",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soient $f$ convexe sur $\\mathbb{R}$ et $g$ convexe et croissante sur $\\mathbb{R}$. Montrer que $g\\circ f$ est convexe."
+    },
+    {
+     "t": "Soit $f$ définie sur $\\mathbb{R}$, à valeurs strictement positives. Montrer que si $\\ln\\circ f$ est convexe, alors $f$ l'est aussi."
+    }
+   ],
+   "indication": "1 : enchaîner la convexité de $f$, la croissance de $g$, puis la convexité de $g$. 2 : écrire $f=\\exp\\circ(\\ln\\circ f)$ et utiliser la question 1."
+  },
+  {
+   "num": "4.21",
+   "titre": "Sous-additivité",
+   "etoiles": 3,
+   "enonce": "Soit $f:\\mathbb{R}_+\\to\\mathbb{R}_+$ dérivable telle que $f'$ est décroissante sur $\\mathbb{R}_+$. Montrer que, pour tout $(x,y)\\in\\mathbb{R}_+^2$, $f(x+y)\\leqslant f(x)+f(y)$.",
+   "indication": "Comparer les accroissements $f(x+y)-f(x)$ et $f(y)-f(0)$ (accroissements finis, ou étude de $x\\mapsto f(x+y)-f(x)$)."
+  },
+  {
+   "num": "4.22",
+   "titre": "Convexe et majorée",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $f$ convexe et majorée sur $\\mathbb{R}$. Montrer que $f$ est constante."
+    },
+    {
+     "t": "Donner un exemple de fonction convexe et majorée sur $]0,+\\infty[$ qui ne soit pas constante."
+    }
+   ],
+   "indication": "1 : comparer des pentes de cordes en faisant tendre l'une des extrémités vers $\\pm\\infty$. 2 : chercher parmi les exponentielles composées avec une fonction affine."
+  },
+  {
+   "num": "4.24",
+   "titre": "Majoration de n!",
+   "etoiles": 2,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Montrer que $n!\\leqslant\\left(\\dfrac{n+1}{2}\\right)^n$.",
+   "indication": "Appliquer l'inégalité arithmético-géométrique aux nombres $1,2,\\dots,n$."
+  },
+  {
+   "num": "4.25",
+   "titre": "abc = 1",
+   "etoiles": 3,
+   "enonce": "Soient $a,b,c>0$ tels que $abc=1$. Montrer que $ab+ac+bc\\geqslant3$.",
+   "indication": "Appliquer l'inégalité arithmético-géométrique à $ab$, $ac$, $bc$."
+  },
+  {
+   "num": "4.26",
+   "titre": "Moyennes harmonique, géométrique, arithmétique",
+   "etoiles": 3,
+   "enonce": "Soient $n\\in\\mathbb{N}^*$ et $x_1,\\dots,x_n>0$. On pose $m=\\frac1n\\sum x_k$, $\\gamma=\\sqrt[n]{\\prod x_k}$ et $h=\\left(\\frac1n\\sum\\frac{1}{x_k}\\right)^{-1}$. Montrer que $h\\leqslant\\gamma\\leqslant m$.",
+   "indication": "Utiliser la concavité de $\\ln$ (Jensen) pour $\\gamma\\leqslant m$, puis appliquer ce résultat aux inverses $\\frac{1}{x_k}$."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Généralités",
+   "elements": [
+    {
+     "type": "Méthode",
+     "nom": "Domaine et réduction du domaine d'étude",
+     "importance": 1,
+     "contenu": "1. Domaine de définition $D$.\n2. Paire ($f(-x)=f(x)$) : axe $(Oy)$ ; impaire ($f(-x)=-f(x)$) : centre $O$ → étude sur $D\\cap\\mathbb{R}_+$.\n3. $f(T-x)=f(x)$ : axe $x=\\frac T2$.\n4. $T$-périodique : étude sur un intervalle de longueur $T$ (ex. $[-\\frac T2,\\frac T2]$ si paire ou impaire)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Périodicité",
+     "importance": 2,
+     "contenu": "$f$ est $T$-périodique si $x\\pm T\\in D$ et $f(x+T)=f(x)$. L'ensemble des périodes est un sous-groupe de $(\\mathbb{R},+)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Majorée, minorée, bornée, extremums",
+     "importance": 2,
+     "contenu": "$f$ majorée : $\\exists M,\\ \\forall x\\in D,\\ f(x)\\leqslant M$. Bornée ⇔ $\\exists M\\geqslant0,\\ \\forall x,\\ |f(x)|\\leqslant M$. Maximum : $\\exists a\\in D,\\ \\forall x,\\ f(x)\\leqslant f(a)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Monotonie",
+     "importance": 2,
+     "contenu": "Croissante : $x\\leqslant y\\Rightarrow f(x)\\leqslant f(y)$ ; strictement : $x<y\\Rightarrow f(x)<f(y)$. Strictement croissante ⇔ $(x\\leqslant y\\iff f(x)\\leqslant f(y))$. Strictement monotone ⇒ injective."
+    }
+   ]
+  },
+  {
+   "titre": "Dérivation",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Dérivabilité en $a$",
+     "importance": 1,
+     "contenu": "$\\frac{f(x)-f(a)}{x-a}$ (taux d'accroissement) a une limite finie $f'(a)$ en $a$ ; de façon équivalente $\\frac{f(a+h)-f(a)}{h}\\to f'(a)$. Tangente : $y=f'(a)(x-a)+f(a)$. Taux $\\to\\pm\\infty$ (et $f$ continue) : tangente verticale. Dérivable ⇒ continue."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Opérations",
+     "importance": 2,
+     "contenu": "$(\\lambda f+\\mu g)'=\\lambda f'+\\mu g'$ ; $(fg)'=f'g+fg'$ ; $\\left(\\frac1f\\right)'=-\\frac{f'}{f^2}$ ; $\\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2}$ (là où $g\\neq0$)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Composée",
+     "importance": 2,
+     "contenu": "$(g\\circ f)'=f'\\times(g'\\circ f)$. Ex. : $(f^n)'=nf'f^{n-1}$, $(\\sqrt f)'=\\frac{f'}{2\\sqrt f}$ ($f>0$)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Dérivée de la réciproque",
+     "importance": 1,
+     "contenu": "$f:I\\to J$ continue strictement monotone est une bijection ; $f^{-1}$ est continue, de même monotonie, de graphe symétrique par rapport à $y=x$. Si $f'(f^{-1}(b))\\neq0$ : $(f^{-1})'(b)=\\frac{1}{f'(f^{-1}(b))}$. Si $f'(a)=0$ : tangente verticale pour $f^{-1}$ en $f(a)$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Égalité des accroissements finis",
+     "importance": 1,
+     "contenu": "$f$ continue sur $[a,b]$, dérivable sur $]a,b[$ : $\\exists c\\in]a,b[,\\ f'(c)=\\frac{f(b)-f(a)}{b-a}$. Ex. : $\\sin x=x\\cos c$ avec $c$ entre $0$ et $x$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Inégalité des accroissements finis",
+     "importance": 1,
+     "contenu": "Si de plus $|f'|\\leqslant M$ sur $]a,b[$ : $|f(b)-f(a)|\\leqslant M|b-a|$. Plus généralement $|f'|\\leqslant k$ sur $I$ ⇒ $|f(y)-f(x)|\\leqslant k|y-x|$. Ex. : $|\\sin x|\\leqslant|x|$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Dérivée et variations",
+     "importance": 1,
+     "contenu": "Sur un **intervalle**, $f$ continue, dérivable à l'intérieur :\n- $f'=0$ ⇔ $f$ constante ($f'=g'$ ⇔ $f=g+C$ ; faux hors d'un intervalle).\n- $f'\\geqslant0$ ⇔ $f$ croissante.\n- Strictement croissante ⇔ $f'\\geqslant0$ et $f'$ nulle sur aucun intervalle non trivial ; en particulier $f'>0$ suffit (ex. $x+\\sin x$)."
+    },
+    {
+     "type": "Formule",
+     "nom": "Dérivées usuelles",
+     "importance": 2,
+     "contenu": "$(x^n)'=nx^{n-1}$ ; $(x^\\alpha)'=\\alpha x^{\\alpha-1}$ sur $\\mathbb{R}_+^*$ ; $(\\sqrt x)'=\\frac{1}{2\\sqrt x}$ ; $(e^x)'=e^x$ ; $(\\ln|x|)'=\\frac1x$ ; $\\sin'=\\cos$ ; $\\cos'=-\\sin$ ; $\\tan'=1+\\tan^2=\\frac{1}{\\cos^2}$."
+    }
+   ]
+  },
+  {
+   "titre": "Fonctions convexes",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Convexité",
+     "importance": 1,
+     "contenu": "$f$ convexe sur $I$ : $\\forall x,y\\in I,\\ \\forall t\\in[0,1],\\ f((1-t)x+ty)\\leqslant(1-t)f(x)+tf(y)$ : graphe sous ses cordes. Concave ⇔ $-f$ convexe. Somme de convexes : convexe. Ex. : $|x|$, $x^2$, $e^x$, $\\frac1x$ sur $\\mathbb{R}_+^*$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Inégalité de Jensen",
+     "importance": 1,
+     "contenu": "$f$ convexe, $t_k\\in[0,1]$, $\\sum t_k=1$ : $f\\left(\\sum t_kx_k\\right)\\leqslant\\sum t_kf(x_k)$. Ex. : appliquée à $-\\ln$ (convexe) avec $t_k=\\frac1n$ : $\\sqrt[n]{x_1\\cdots x_n}\\leqslant\\frac{x_1+\\dots+x_n}{n}$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Pentes croissantes",
+     "importance": 2,
+     "contenu": "$f$ convexe ⇔ pour $x_1<x_2<x_3$ : $\\frac{f(x_2)-f(x_1)}{x_2-x_1}\\leqslant\\frac{f(x_3)-f(x_1)}{x_3-x_1}\\leqslant\\frac{f(x_3)-f(x_2)}{x_3-x_2}$ ⇔ chaque $\\tau_{x_0}:x\\mapsto\\frac{f(x)-f(x_0)}{x-x_0}$ est croissante. Une fonction convexe est dérivable à gauche et à droite (donc continue) à l'intérieur de $I$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Convexité et dérivées",
+     "importance": 1,
+     "contenu": "- $f$ dérivable : convexe ⇔ $f'$ croissante.\n- $f$ deux fois dérivable : convexe ⇔ $f''\\geqslant0$.\n- Convexe ⇒ graphe **au-dessus de ses tangentes** : $f(x_0+h)\\geqslant f(x_0)+hf'(x_0)$ (concave : en dessous)."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Inégalités par convexité",
+     "importance": 1,
+     "contenu": "Tangente : $e^x\\geqslant1+x$ ; $\\ln(1+x)\\leqslant x$ ($x>-1$). Corde d'une concave : $\\frac2\\pi x\\leqslant\\sin x\\leqslant x$ sur $[0,\\frac\\pi2]$."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Définition de « $f$ dérivable en $a$ » ?",
+   "v": "$\\dfrac{f(x)-f(a)}{x-a}$ admet une limite finie quand $x\\to a$ ; c'est $f'(a)$."
+  },
+  {
+   "r": "Équation de la tangente en $a$ ?",
+   "v": "$y=f'(a)(x-a)+f(a)$"
+  },
+  {
+   "r": "Dérivée de $g\\circ f$ ?",
+   "v": "$f'\\times(g'\\circ f)$"
+  },
+  {
+   "r": "Dérivée de $\\frac fg$ ?",
+   "v": "$\\dfrac{f'g-fg'}{g^2}$"
+  },
+  {
+   "r": "Dérivée de $\\sqrt{u}$ et de $\\ln|u|$ ?",
+   "v": "$\\dfrac{u'}{2\\sqrt u}$ et $\\dfrac{u'}{u}$"
+  },
+  {
+   "r": "Dérivée d'une bijection réciproque ?",
+   "v": "$(f^{-1})'=\\dfrac{1}{f'\\circ f^{-1}}$, là où $f'\\circ f^{-1}\\neq0$."
+  },
+  {
+   "r": "Énoncé de l'égalité des accroissements finis ?",
+   "v": "$f$ continue sur $[a,b]$, dérivable sur $]a,b[$ : $\\exists c\\in]a,b[$, $f(b)-f(a)=f'(c)(b-a)$."
+  },
+  {
+   "r": "Énoncé de l'inégalité des accroissements finis ?",
+   "v": "Si $|f'|\\leqslant M$ sur un intervalle $I$, alors $|f(x)-f(y)|\\leqslant M|x-y|$ pour $x,y\\in I$."
+  },
+  {
+   "r": "Pourquoi « $f'=0\\Rightarrow f$ constante » demande un intervalle ?",
+   "v": "Contre-exemple : $f=\\mathbb{1}_{\\mathbb{R}_+}$ sur $\\mathbb{R}^*$ a une dérivée nulle sans être constante."
+  },
+  {
+   "r": "Condition pour que $f$ soit strictement croissante via $f'$ ?",
+   "v": "$f'\\geqslant0$ sur l'intervalle et $f'$ n'est nulle sur aucun intervalle non trivial (par ex. zéros isolés)."
+  },
+  {
+   "r": "Définition d'une fonction convexe ?",
+   "v": "$f((1-t)x+ty)\\leqslant(1-t)f(x)+tf(y)$ pour $x,y\\in I$, $t\\in[0,1]$ (graphe sous ses cordes)."
+  },
+  {
+   "r": "Caractérisation de la convexité pour $f$ deux fois dérivable ?",
+   "v": "$f''\\geqslant0$ (équivalent : $f'$ croissante)."
+  },
+  {
+   "r": "Position d'une fonction convexe par rapport à ses tangentes ?",
+   "v": "Au-dessus : $f(x)\\geqslant f(a)+f'(a)(x-a)$."
+  },
+  {
+   "r": "Inégalité de Jensen ?",
+   "v": "$f$ convexe, $t_k\\geqslant0$, $\\sum t_k=1$ : $f(\\sum t_kx_k)\\leqslant\\sum t_kf(x_k)$."
+  },
+  {
+   "r": "Inégalité des pentes croissantes pour $x_1<x_2<x_3$ ?",
+   "v": "$\\frac{f(x_2)-f(x_1)}{x_2-x_1}\\leqslant\\frac{f(x_3)-f(x_1)}{x_3-x_1}\\leqslant\\frac{f(x_3)-f(x_2)}{x_3-x_2}$"
+  },
+  {
+   "r": "Encadrement de $\\sin$ sur $[0,\\frac\\pi2]$ par convexité ?",
+   "v": "$\\frac2\\pi x\\leqslant\\sin x\\leqslant x$ (concavité de $\\sin$ : sous sa tangente en 0, au-dessus de sa corde)."
+  },
+  {
+   "r": "Inégalité arithmético-géométrique à $n$ termes ?",
+   "v": "$\\sqrt[n]{x_1\\cdots x_n}\\leqslant\\frac{x_1+\\dots+x_n}{n}$ pour $x_k\\geqslant0$."
+  },
+  {
+   "r": "Symétrie du graphe si $f(T-x)=f(x)$ ?",
+   "v": "Axe de symétrie $x=\\frac T2$."
+  }
+ ]
+}

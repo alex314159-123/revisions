@@ -1,0 +1,532 @@
+{
+ "id": "maths-05",
+ "matiere": "maths",
+ "ordre": 5,
+ "code": "5",
+ "titre": "Fonctions usuelles",
+ "exercices": [
+  {
+   "num": "5.1",
+   "titre": "Fonctions exponentielles de base a",
+   "etoiles": 1,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $a>0$. Déterminer la dérivée et les variations de $x\\mapsto a^x$ sur $\\mathbb{R}$, selon la valeur de $a$."
+    },
+    {
+     "t": "Résoudre l'équation $2^x+3^x=5$, d'inconnue $x\\in\\mathbb{R}$."
+    }
+   ],
+   "indication": "Écrire $a^x=\\exp(x\\ln a)$. Pour la seconde question, trouver une solution évidente et utiliser la stricte monotonie de $x\\mapsto2^x+3^x$."
+  },
+  {
+   "num": "5.2",
+   "titre": "Équations avec ln et exp",
+   "etoiles": 1,
+   "enonce": "Résoudre, en précisant le domaine de définition, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\ln(|x|)+\\ln(|x+1|)=0$"
+    },
+    {
+     "t": "$e^x+e^{1-x}=e+1$"
+    }
+   ],
+   "indication": "Regrouper les logarithmes : $|x(x+1)|=1$. Pour la seconde, poser $t=e^x>0$ et obtenir une équation du second degré."
+  },
+  {
+   "num": "5.3",
+   "titre": "Dériver des puissances variables",
+   "etoiles": 1,
+   "enonce": "Déterminer le domaine de définition, puis calculer la dérivée (en écrivant les fonctions sous forme d'exponentielle) :",
+   "questions": [
+    {
+     "t": "$f:x\\mapsto\\left(1+\\frac1x\\right)^x$"
+    },
+    {
+     "t": "$g:x\\mapsto\\ln(x)^{\\sin(x)}$"
+    },
+    {
+     "t": "$h:x\\mapsto\\sin(x)^{\\tan(x)}$"
+    },
+    {
+     "t": "$j:n\\mapsto x^n$, pour $x\\in\\mathbb{R}_+^*$ fixé"
+    }
+   ],
+   "indication": "$u^v=e^{v\\ln u}$, défini si $u>0$. Ex. : $D_f=]-\\infty,-1[\\cup]0,+\\infty[$ et $f'(x)=\\left(1+\\frac1x\\right)^x\\left(\\ln\\left(1+\\frac1x\\right)-\\frac{1}{x+1}\\right)$."
+  },
+  {
+   "num": "5.4",
+   "titre": "x^√x = √x^x",
+   "etoiles": 1,
+   "enonce": "Résoudre l'équation $x^{\\sqrt x}=\\sqrt x^{\\,x}$, d'inconnue $x\\in\\mathbb{R}_+^*$.",
+   "indication": "Passer au logarithme : $\\sqrt x\\ln x=\\frac x2\\ln x$. Solutions : $\\{1,4\\}$."
+  },
+  {
+   "num": "5.5",
+   "titre": "Étude de xˣ",
+   "etoiles": 2,
+   "enonce": "Étudier la fonction $f:\\mathbb{R}_+^*\\to\\mathbb{R}$, $x\\mapsto x^x$.",
+   "indication": "Écrire $x^x=\\exp(x\\ln x)$, étudier le signe de $f'(x)=(1+\\ln x)x^x$ et utiliser $x\\ln x\\to0$ en $0^+$ (prolongement par continuité par 1)."
+  },
+  {
+   "num": "5.6",
+   "titre": "Limites de puissances itérées",
+   "etoiles": 2,
+   "enonce": "Étudier la limite en $0$ des fonctions $x\\mapsto x^{(x^x)}$ et $x\\mapsto(x^x)^x$.",
+   "indication": "Tout écrire avec des exponentielles. Résultats : $x^{(x^x)}\\to0$ et $(x^x)^x\\to1$."
+  },
+  {
+   "num": "5.7",
+   "titre": "Minoration de xˣ(1−x)¹⁻ˣ",
+   "etoiles": 2,
+   "enonce": "En étudiant une fonction bien choisie, montrer que $\\forall x\\in]0,1[$, $x^x(1-x)^{1-x}\\geqslant\\frac12$. Préciser le cas d'égalité.",
+   "indication": "Prendre le logarithme : étudier $\\varphi(x)=x\\ln x+(1-x)\\ln(1-x)$, symétrique par rapport à $\\frac12$."
+  },
+  {
+   "num": "5.8",
+   "titre": "Inégalité de Bernoulli",
+   "etoiles": 2,
+   "enonce": "Soit $\\alpha\\in[0,1]$.",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $x\\in]-1,+\\infty[$, $(1+x)^\\alpha\\leqslant1+\\alpha x$."
+    },
+    {
+     "t": "En déduire que, pour tout $n\\in\\mathbb{N}^*$, $\\displaystyle\\prod_{k=1}^{n}\\left(1+\\frac\\alpha k\\right)\\geqslant(n+1)^\\alpha$."
+    }
+   ],
+   "indication": "Étudier la différence des deux membres (ou la concavité de $x\\mapsto(1+x)^\\alpha$). Puis appliquer avec $x=\\frac1k$ : $\\left(1+\\frac1k\\right)^\\alpha\\leqslant1+\\frac\\alpha k$, et multiplier (produit télescopique)."
+  },
+  {
+   "num": "5.9",
+   "titre": "eˣ = x^α",
+   "etoiles": 3,
+   "enonce": "Soit $\\alpha\\in\\mathbb{R}$. Déterminer, selon $\\alpha$, le nombre de solutions de l'équation $e^x=x^\\alpha$, d'inconnue $x\\in\\mathbb{R}_+^*$.",
+   "indication": "Passer au logarithme : $x=\\alpha\\ln x$. Traiter $x=1$ à part, puis étudier $\\varphi(x)=\\frac{x}{\\ln x}$ et compter les antécédents de $\\alpha$."
+  },
+  {
+   "num": "5.10",
+   "titre": "Arcsin(sin), Arccos(cos), Arctan(tan)",
+   "etoiles": 1,
+   "enonce": "Calculer : $\\mathrm{Arcsin}\\left(\\sin\\frac{31\\pi}{7}\\right)$, $\\mathrm{Arcsin}\\left(\\sin\\left(-\\frac{24\\pi}{5}\\right)\\right)$, $\\mathrm{Arccos}\\left(\\cos\\frac{13\\pi}{3}\\right)$, $\\mathrm{Arccos}\\left(\\cos\\frac{2\\pi}{3}\\right)$, $\\mathrm{Arctan}\\left(\\tan\\frac{7\\pi}{3}\\right)$, $\\mathrm{Arctan}\\left(\\tan\\frac\\pi6\\right)$.",
+   "indication": "Se ramener par périodicité puis symétrie dans $[-\\frac\\pi2,\\frac\\pi2]$ (Arcsin), $[0,\\pi]$ (Arccos), $]-\\frac\\pi2,\\frac\\pi2[$ (Arctan). Résultats : $\\frac{3\\pi}{7}$, $-\\frac\\pi5$, $\\frac\\pi3$, $\\frac{2\\pi}{3}$, $\\frac\\pi3$, $\\frac\\pi6$."
+  },
+  {
+   "num": "5.11",
+   "titre": "Argument et arctangente",
+   "etoiles": 2,
+   "enonce": "Soit $z\\in\\mathbb{C}$ avec $x:=\\mathrm{Re}(z)\\neq0$ ; on pose $y:=\\mathrm{Im}(z)$.",
+   "questions": [
+    {
+     "t": "Soit $\\theta$ un argument de $z$. Montrer que $\\theta\\equiv\\mathrm{Arctan}\\left(\\frac yx\\right)\\ [\\pi]$."
+    },
+    {
+     "t": "Déterminer une CNS (sur $x$) pour que $\\mathrm{Arctan}\\left(\\frac yx\\right)$ soit un argument de $z$."
+    }
+   ],
+   "indication": "$\\tan\\theta=\\frac yx$ et $\\tan$ est $\\pi$-périodique. Pour 2, regarder le signe de $\\cos\\theta$ : CNS $x>0$."
+  },
+  {
+   "num": "5.12",
+   "titre": "Somme d'arcsinus",
+   "etoiles": 3,
+   "enonce": "Montrer que $\\mathrm{Arcsin}\\left(\\frac{5}{13}\\right)+\\mathrm{Arcsin}\\left(\\frac35\\right)=\\mathrm{Arcsin}\\left(\\frac{56}{65}\\right)$.",
+   "indication": "Calculer le sinus du membre de gauche (avec $\\cos(\\mathrm{Arcsin}\\,x)=\\sqrt{1-x^2}$), puis vérifier que ce membre appartient à $[-\\frac\\pi2,\\frac\\pi2]$."
+  },
+  {
+   "num": "5.13",
+   "titre": "Arcsin(x) + Arcsin(√(1−x²))",
+   "etoiles": 3,
+   "enonce": "Résoudre l'équation $\\mathrm{Arcsin}(x)+\\mathrm{Arcsin}\\left(\\sqrt{1-x^2}\\right)=\\frac\\pi2$, d'inconnue $x\\in[-1,1]$.",
+   "indication": "Poser $x=\\sin\\theta$ avec $\\theta\\in[-\\frac\\pi2,\\frac\\pi2]$, donc $\\sqrt{1-x^2}=|\\cos\\theta|=\\cos\\theta$. Solutions : $[0,1]$."
+  },
+  {
+   "num": "5.14",
+   "titre": "Arctan(2x) + Arctan(3x) = π/4",
+   "etoiles": 3,
+   "enonce": "Résoudre l'équation $\\mathrm{Arctan}(2x)+\\mathrm{Arctan}(3x)=\\frac\\pi4$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Analyse-synthèse : appliquer $\\tan$ et la formule d'addition, puis vérifier les candidats dans l'équation initiale (signe)."
+  },
+  {
+   "num": "5.15",
+   "titre": "Somme télescopique d'arctangentes",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Pour tout $x\\in\\mathbb{R}$, calculer $\\mathrm{Arctan}(x+1)-\\mathrm{Arctan}(x)$."
+    },
+    {
+     "t": "En déduire la valeur de $u_n:=\\displaystyle\\sum_{k=0}^{n}\\mathrm{Arctan}\\left(\\frac{1}{1+k+k^2}\\right)$."
+    },
+    {
+     "t": "Montrer que $(u_n)$ converge et calculer sa limite."
+    }
+   ],
+   "indication": "$\\mathrm{Arctan}(x+1)-\\mathrm{Arctan}(x)=\\mathrm{Arctan}\\left(\\frac{1}{1+x+x^2}\\right)$, d'où une somme télescopique."
+  },
+  {
+   "num": "5.16",
+   "titre": "Arcsin(2x√(1−x²))",
+   "etoiles": 3,
+   "enonce": "Étudier l'ensemble de définition et la dérivabilité de $f:x\\mapsto\\mathrm{Arcsin}\\left(2x\\sqrt{1-x^2}\\right)$. Calculer sa dérivée.",
+   "indication": "$D_f=[-1,1]$ ; $f$ dérivable sur $]-1,1[\\setminus\\{\\pm\\frac{\\sqrt2}{2}\\}$ avec $f'(x)=\\frac{2}{\\sqrt{1-x^2}}$ si $|x|<\\frac{\\sqrt2}2$ et $-\\frac{2}{\\sqrt{1-x^2}}$ si $\\frac{\\sqrt2}{2}<|x|<1$. On peut aussi poser $x=\\sin\\theta$."
+  },
+  {
+   "num": "5.17",
+   "titre": "Étude de Arccos(2cos(x/2))",
+   "etoiles": 3,
+   "enonce": "Étudier la fonction $f:x\\mapsto\\mathrm{Arccos}\\left(2\\cos\\left(\\frac x2\\right)\\right)$.",
+   "indication": "Traduire la condition $|2\\cos(x/2)|\\leqslant1$, puis exploiter parité et périodicité pour réduire l'étude. Étudier séparément les bornes des intervalles du domaine."
+  },
+  {
+   "num": "5.18",
+   "titre": "Formule de Machin",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "a) Montrer que $\\dfrac{(5+i)^4}{239+i}=2(1+i)$. b) En déduire $\\dfrac\\pi4=4\\,\\mathrm{Arctan}\\left(\\frac15\\right)-\\mathrm{Arctan}\\left(\\frac{1}{239}\\right)$."
+    },
+    {
+     "t": "a) Soient $1\\leqslant p<q$ entiers. Calculer $\\mathrm{Arctan}\\left(\\frac pq\\right)+\\mathrm{Arctan}\\left(\\frac{q-p}{q+p}\\right)$. b) Retrouver la formule de Machin."
+    }
+   ],
+   "indication": "Utiliser le lien argument/arctangente (exercice 5.11) : $\\mathrm{Arctan}\\frac yx$ est un argument de $x+iy$ si $x>0$."
+  },
+  {
+   "num": "5.21",
+   "titre": "Simplification hyperbolique",
+   "etoiles": 1,
+   "enonce": "Pour tout $x$ convenable, simplifier $\\dfrac{\\mathrm{ch}(\\ln(x))+\\mathrm{sh}(\\ln(x))}{x}$.",
+   "indication": "$\\mathrm{ch}+\\mathrm{sh}=\\exp$."
+  },
+  {
+   "num": "5.22",
+   "titre": "ch(x) = 3",
+   "etoiles": 2,
+   "enonce": "Résoudre l'équation $\\mathrm{ch}(x)=3$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Utiliser la définition de $\\mathrm{ch}$ et obtenir une équation du second degré en $e^x$."
+  },
+  {
+   "num": "5.23",
+   "titre": "Équations hyperboliques",
+   "etoiles": 2,
+   "enonce": "Résoudre, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$4\\,\\mathrm{ch}(x)-3\\,\\mathrm{sh}(x)=4$"
+    },
+    {
+     "t": "$16\\,\\mathrm{sh}(x)\\mathrm{ch}(x)=15$"
+    }
+   ],
+   "indication": "Exprimer avec des exponentielles, puis poser $t=e^x>0$ (ou $t=e^{2x}$)."
+  },
+  {
+   "num": "5.24",
+   "titre": "Somme de ch",
+   "etoiles": 2,
+   "enonce": "Soit $n\\in\\mathbb{N}$. Pour $(a,b)\\in\\mathbb{R}\\times\\mathbb{R}^*$, calculer $\\displaystyle\\sum_{k=0}^{n}\\mathrm{ch}(a+kb)$.",
+   "indication": "Utiliser la définition de $\\mathrm{ch}$ : deux sommes géométriques de raisons $e^b$ et $e^{-b}$."
+  },
+  {
+   "num": "5.25",
+   "titre": "Argsh",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que $\\mathrm{sh}$ est une bijection de $\\mathbb{R}$ sur $\\mathbb{R}$. On note $\\mathrm{Argsh}$ sa réciproque."
+    },
+    {
+     "t": "Montrer que $\\mathrm{Argsh}$ est dérivable et calculer sa dérivée."
+    }
+   ],
+   "indication": "$\\mathrm{sh}'=\\mathrm{ch}>0$. Dérivée d'une réciproque : $\\frac{1}{\\mathrm{ch}(\\mathrm{Argsh}\\,x)}=\\frac{1}{\\sqrt{1+x^2}}$ (car $\\mathrm{ch}^2-\\mathrm{sh}^2=1$). On peut aussi trouver $\\mathrm{Argsh}\\,x=\\ln(x+\\sqrt{1+x^2})$."
+  },
+  {
+   "num": "5.26",
+   "titre": "Produit de ch",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $a\\in\\mathbb{R}$, $\\mathrm{sh}(2a)=2\\,\\mathrm{sh}(a)\\mathrm{ch}(a)$."
+    },
+    {
+     "t": "Soient $x\\in\\mathbb{R}^*$, $n\\in\\mathbb{N}^*$. Exprimer $P_n(x)=\\displaystyle\\prod_{k=1}^{n}\\mathrm{ch}\\left(\\frac{x}{2^k}\\right)$, puis montrer que $P_n(x)\\to\\frac{\\mathrm{sh}(x)}{x}$."
+    }
+   ],
+   "indication": "Multiplier $P_n(x)$ par $\\mathrm{sh}\\left(\\frac{x}{2^n}\\right)$ et appliquer la duplication en cascade, puis utiliser $\\frac{\\mathrm{sh}\\,u}{u}\\to1$ en 0."
+  },
+  {
+   "num": "5.27",
+   "titre": "Arctan(sh) + Arccos(th)",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Pour tout $x\\in\\mathbb{R}$, simplifier $\\mathrm{Arctan}(\\mathrm{sh}(x))+\\mathrm{Arccos}(\\mathrm{th}(x))$."
+    },
+    {
+     "t": "Résoudre l'équation $\\mathrm{th}(x)=\\frac{5}{13}$."
+    },
+    {
+     "t": "En déduire que $\\mathrm{Arctan}\\left(\\frac{5}{12}\\right)+\\mathrm{Arccos}\\left(\\frac{5}{13}\\right)=\\frac\\pi2$."
+    }
+   ],
+   "indication": "Poser $\\theta=\\mathrm{Arctan}(\\mathrm{sh}\\,x)$, calculer son sinus et contrôler les intervalles des angles (ou dériver la somme). Écrire $\\mathrm{th}(x)$ en fonction de $e^{2x}$."
+  },
+  {
+   "num": "5.29",
+   "titre": "Dérivée n-ième de eˣcos x",
+   "etoiles": 3,
+   "enonce": "Pour tout $n\\in\\mathbb{N}$, calculer la dérivée $n$-ième de $x\\mapsto e^x\\cos(x)$.",
+   "indication": "C'est la partie réelle de $x\\mapsto e^{(1+i)x}$, dont la dérivée $n$-ième est $(1+i)^ne^{(1+i)x}$. On trouve $2^{n/2}e^x\\cos\\left(x+\\frac{n\\pi}{4}\\right)$."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Résultats préliminaires",
+   "elements": [
+    {
+     "type": "Théorème",
+     "nom": "Théorème de l'homéomorphisme",
+     "importance": 1,
+     "contenu": "$f:I\\to\\mathbb{R}$ continue strictement monotone induit une bijection de $I$ sur l'intervalle $J=f(I)$, dont les bornes sont les limites de $f$ aux bornes de $I$ (échangées si $f$ décroît) ; une borne de $J$ est atteinte ssi la borne correspondante de $I$ l'est. $f^{-1}$ est continue, de même monotonie."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Limite monotone",
+     "importance": 2,
+     "contenu": "$f$ monotone sur $]a,b[$ a des limites (finies ou non) en $a$ et $b$, et $\\lim_af\\leqslant f(x)\\leqslant\\lim_bf$ si $f$ croît (strict si strictement)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Théorème fondamental de l'analyse",
+     "importance": 2,
+     "contenu": "$f$ continue sur $I$ a des primitives, qui diffèrent d'une constante ; $x\\mapsto\\int_{x_0}^xf(t)\\,dt$ est l'unique primitive nulle en $x_0$."
+    }
+   ]
+  },
+  {
+   "titre": "Logarithme, exponentielle, puissances",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Logarithme népérien",
+     "importance": 2,
+     "contenu": "$\\ln x=\\int_1^x\\frac{dt}{t}$ sur $\\mathbb{R}_+^*$ ; $\\ln'=\\frac1x$ ; bijection strictement croissante sur $\\mathbb{R}$, $\\ln\\to+\\infty$ en $+\\infty$, $\\to-\\infty$ en $0$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Règles du ln et de l'exp",
+     "importance": 1,
+     "contenu": "$\\ln(xy)=\\ln x+\\ln y$, $\\ln\\frac xy=\\ln x-\\ln y$, $\\ln x^n=n\\ln x$ ; $e^{x+y}=e^xe^y$, $e^{-x}=\\frac{1}{e^x}$, $(e^x)^n=e^{nx}$. $\\exp=\\ln^{-1}:\\mathbb{R}\\to\\mathbb{R}_+^*$, $\\exp'=\\exp$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Inégalités classiques",
+     "importance": 1,
+     "contenu": "$\\ln(1+x)\\leqslant x$ pour $x>-1$ ; $e^x\\geqslant1+x$ pour tout $x$ (convexité)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Logarithme en base $a$",
+     "importance": 2,
+     "contenu": "$\\log_a x=\\frac{\\ln x}{\\ln a}$ ($a>0$, $a\\neq1$) ; $\\log_a'(x)=\\frac{1}{x\\ln a}$ ; mêmes règles que $\\ln$, $\\log_a a=1$. Nombre de chiffres de $n$ en base $a$ : $\\lfloor\\log_an\\rfloor+1$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Puissances réelles",
+     "importance": 1,
+     "contenu": "$a^b=e^{b\\ln a}$ pour $a>0$ : **toujours repasser par l'exponentielle** pour étudier $u(x)^{v(x)}$. Règles : $x^\\alpha y^\\alpha=(xy)^\\alpha$, $x^\\alpha x^\\beta=x^{\\alpha+\\beta}$, $(x^\\alpha)^\\beta=x^{\\alpha\\beta}$, $\\ln x^\\alpha=\\alpha\\ln x$. Ex. : $(t^t)'=(\\ln t+1)t^t$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Fonction $x\\mapsto x^\\alpha$",
+     "importance": 2,
+     "contenu": "Sur $\\mathbb{R}_+^*$, dérivée $\\alpha x^{\\alpha-1}$ : croissante si $\\alpha>0$, décroissante si $\\alpha<0$. Pour $\\alpha>0$, prolongeable par $0$ en $0$ ; dérivable en $0$ ssi $\\alpha\\geqslant1$ (tangente verticale si $0<\\alpha<1$)."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Croissances comparées",
+     "importance": 1,
+     "contenu": "Pour $\\alpha,\\beta>0$ : $\\frac{(\\ln x)^\\alpha}{x^\\beta}\\to0$ en $+\\infty$ ; $x^\\alpha|\\ln x|^\\beta\\to0$ en $0$ ; $\\frac{e^{\\alpha x}}{x^\\beta}\\to+\\infty$ en $+\\infty$ ; $e^{\\alpha x}|x|^\\beta\\to0$ en $-\\infty$. « L'exponentielle l'emporte sur la puissance, qui l'emporte sur le log. »"
+    }
+   ]
+  },
+  {
+   "titre": "Fonctions circulaires réciproques",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Arcsin",
+     "importance": 1,
+     "contenu": "$\\mathrm{Arcsin}:[-1,1]\\to[-\\frac\\pi2,\\frac\\pi2]$ ; $\\mathrm{Arcsin}\\,x$ est l'unique angle de $[-\\frac\\pi2,\\frac\\pi2]$ de sinus $x$. Impaire, croissante. $\\sin(\\mathrm{Arcsin}\\,x)=x$ ; $\\mathrm{Arcsin}(\\sin\\theta)=\\theta$ **seulement** si $\\theta\\in[-\\frac\\pi2,\\frac\\pi2]$ ; $\\cos(\\mathrm{Arcsin}\\,x)=\\sqrt{1-x^2}$. Dérivée $\\frac{1}{\\sqrt{1-x^2}}$ sur $]-1,1[$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Arccos",
+     "importance": 1,
+     "contenu": "$\\mathrm{Arccos}:[-1,1]\\to[0,\\pi]$, décroissante. $\\mathrm{Arccos}(\\cos\\theta)=\\theta$ si $\\theta\\in[0,\\pi]$ ; $\\sin(\\mathrm{Arccos}\\,x)=\\sqrt{1-x^2}$. Dérivée $-\\frac{1}{\\sqrt{1-x^2}}$ sur $]-1,1[$. $\\mathrm{Arcsin}\\,x+\\mathrm{Arccos}\\,x=\\frac\\pi2$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Arctan",
+     "importance": 1,
+     "contenu": "$\\mathrm{Arctan}:\\mathbb{R}\\to]-\\frac\\pi2,\\frac\\pi2[$, impaire, croissante, limites $\\pm\\frac\\pi2$. $\\mathrm{Arctan}(\\tan\\theta)=\\theta$ si $\\theta\\in]-\\frac\\pi2,\\frac\\pi2[$. Dérivée $\\frac{1}{1+x^2}$. $\\cos(\\mathrm{Arctan}\\,x)=\\frac{1}{\\sqrt{1+x^2}}$, $\\sin(\\mathrm{Arctan}\\,x)=\\frac{x}{\\sqrt{1+x^2}}$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Valeurs usuelles",
+     "importance": 2,
+     "contenu": "$\\mathrm{Arcsin}$ : $\\frac12\\mapsto\\frac\\pi6$, $\\frac{\\sqrt2}2\\mapsto\\frac\\pi4$, $\\frac{\\sqrt3}2\\mapsto\\frac\\pi3$. $\\mathrm{Arccos}$ : $\\frac12\\mapsto\\frac\\pi3$, $-\\frac12\\mapsto\\frac{2\\pi}3$. $\\mathrm{Arctan}$ : $\\frac1{\\sqrt3}\\mapsto\\frac\\pi6$, $1\\mapsto\\frac\\pi4$, $\\sqrt3\\mapsto\\frac\\pi3$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Calculer $\\mathrm{Arcsin}(\\sin\\theta)$ etc.",
+     "importance": 1,
+     "contenu": "Ramener $\\theta$ dans l'intervalle image : par $2\\pi$-périodicité puis $\\sin(\\pi-\\theta)=\\sin\\theta$ (Arcsin) ; par parité de $\\cos$ (Arccos) ; par $\\pi$-périodicité (Arctan). Ex. : $\\mathrm{Arcsin}(\\sin\\frac{23\\pi}{5})=\\frac{2\\pi}5$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "$\\mathrm{Arctan}\\,x+\\mathrm{Arctan}\\frac1x$",
+     "importance": 1,
+     "contenu": "Vaut $\\frac\\pi2$ si $x>0$, $-\\frac\\pi2$ si $x<0$ (dériver : la dérivée est nulle sur chaque intervalle). Méthode générale pour ce type d'identité."
+    }
+   ]
+  },
+  {
+   "titre": "Fonctions hyperboliques",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "ch et sh",
+     "importance": 1,
+     "contenu": "$\\mathrm{ch}\\,x=\\frac{e^x+e^{-x}}{2}$ (paire), $\\mathrm{sh}\\,x=\\frac{e^x-e^{-x}}{2}$ (impaire). $\\mathrm{ch}^2-\\mathrm{sh}^2=1$, $e^x=\\mathrm{ch}\\,x+\\mathrm{sh}\\,x$. $\\mathrm{ch}'=\\mathrm{sh}$, $\\mathrm{sh}'=\\mathrm{ch}$. $\\mathrm{sh}$ croissante ; $\\mathrm{ch}$ décroissante sur $\\mathbb{R}_-$, croissante sur $\\mathbb{R}_+$, minimum $1$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Trigonométrie hyperbolique",
+     "importance": 2,
+     "contenu": "$\\cos x=\\mathrm{ch}(ix)$, $\\mathrm{ch}\\,x=\\cos(ix)$. $\\mathrm{ch}(a+b)=\\mathrm{ch}\\,a\\,\\mathrm{ch}\\,b+\\mathrm{sh}\\,a\\,\\mathrm{sh}\\,b$, $\\mathrm{sh}(a+b)=\\mathrm{sh}\\,a\\,\\mathrm{ch}\\,b+\\mathrm{ch}\\,a\\,\\mathrm{sh}\\,b$ (vérifier directement avec les exponentielles)."
+    },
+    {
+     "type": "Définition",
+     "nom": "th",
+     "importance": 1,
+     "contenu": "$\\mathrm{th}=\\frac{\\mathrm{sh}}{\\mathrm{ch}}=\\frac{e^{2x}-1}{e^{2x}+1}$, impaire, $\\mathrm{th}'=\\frac{1}{\\mathrm{ch}^2}=1-\\mathrm{th}^2$, croissante de $-1$ à $1$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Comparaisons",
+     "importance": 2,
+     "contenu": "$\\frac{\\mathrm{ch}\\,x}{x}\\to\\pm\\infty$ et $\\frac{\\mathrm{sh}\\,x}{x}\\to+\\infty$ en $\\pm\\infty$."
+    }
+   ]
+  },
+  {
+   "titre": "Fonctions à valeurs complexes",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Dérivée d'une fonction complexe",
+     "importance": 2,
+     "contenu": "$f:I\\to\\mathbb{C}$ dérivable si $\\mathrm{Re}\\,f$ et $\\mathrm{Im}\\,f$ le sont, $f'=(\\mathrm{Re}\\,f)'+i(\\mathrm{Im}\\,f)'$. Mêmes règles (somme, produit, inverse, quotient) que pour les fonctions réelles."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Dérivée de $e^{\\varphi}$",
+     "importance": 1,
+     "contenu": "$\\varphi:I\\to\\mathbb{C}$ dérivable : $(e^{\\varphi(t)})'=\\varphi'(t)e^{\\varphi(t)}$. En particulier $(e^{at})'=ae^{at}$ pour $a\\in\\mathbb{C}$, $(e^{it})'=ie^{it}$."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Définition de $a^b$ pour $a>0$, $b\\in\\mathbb{R}$ ?",
+   "v": "$a^b=e^{b\\ln a}$"
+  },
+  {
+   "r": "Comment dériver $u(x)^{v(x)}$ ?",
+   "v": "Écrire $e^{v\\ln u}$ : dérivée $\\left(v'\\ln u+v\\frac{u'}{u}\\right)u^v$."
+  },
+  {
+   "r": "Croissances comparées en $+\\infty$ ?",
+   "v": "$\\frac{(\\ln x)^\\alpha}{x^\\beta}\\to0$ et $\\frac{e^{\\alpha x}}{x^\\beta}\\to+\\infty$ ($\\alpha,\\beta>0$)."
+  },
+  {
+   "r": "Limite de $x\\ln x$ en $0^+$ ?",
+   "v": "$0$"
+  },
+  {
+   "r": "$\\log_a(x)$ ?",
+   "v": "$\\dfrac{\\ln x}{\\ln a}$"
+  },
+  {
+   "r": "Ensembles de départ et d'arrivée de Arcsin, Arccos, Arctan ?",
+   "v": "$[-1,1]\\to[-\\frac\\pi2,\\frac\\pi2]$ ; $[-1,1]\\to[0,\\pi]$ ; $\\mathbb{R}\\to]-\\frac\\pi2,\\frac\\pi2[$"
+  },
+  {
+   "r": "Dérivées de Arcsin, Arccos, Arctan ?",
+   "v": "$\\frac{1}{\\sqrt{1-x^2}}$, $-\\frac{1}{\\sqrt{1-x^2}}$, $\\frac{1}{1+x^2}$"
+  },
+  {
+   "r": "$\\cos(\\mathrm{Arcsin}\\,x)$ ?",
+   "v": "$\\sqrt{1-x^2}$"
+  },
+  {
+   "r": "$\\cos(\\mathrm{Arctan}\\,x)$ et $\\sin(\\mathrm{Arctan}\\,x)$ ?",
+   "v": "$\\frac{1}{\\sqrt{1+x^2}}$ et $\\frac{x}{\\sqrt{1+x^2}}$"
+  },
+  {
+   "r": "$\\mathrm{Arcsin}\\,x+\\mathrm{Arccos}\\,x=$ ?",
+   "v": "$\\frac\\pi2$"
+  },
+  {
+   "r": "$\\mathrm{Arctan}\\,x+\\mathrm{Arctan}\\frac1x=$ ?",
+   "v": "$\\frac\\pi2$ si $x>0$, $-\\frac\\pi2$ si $x<0$."
+  },
+  {
+   "r": "Comment calculer $\\mathrm{Arcsin}(\\sin\\theta)$ pour $\\theta$ quelconque ?",
+   "v": "Se ramener dans $[-\\frac\\pi2,\\frac{3\\pi}{2}]$ par $2\\pi$-périodicité, puis utiliser $\\sin(\\pi-\\theta)=\\sin\\theta$ pour revenir dans $[-\\frac\\pi2,\\frac\\pi2]$."
+  },
+  {
+   "r": "$\\mathrm{Arctan}(1)$, $\\mathrm{Arctan}(\\sqrt3)$, $\\mathrm{Arcsin}(\\frac12)$, $\\mathrm{Arccos}(-\\frac12)$ ?",
+   "v": "$\\frac\\pi4$, $\\frac\\pi3$, $\\frac\\pi6$, $\\frac{2\\pi}{3}$"
+  },
+  {
+   "r": "Définitions de ch et sh ?",
+   "v": "$\\mathrm{ch}\\,x=\\frac{e^x+e^{-x}}{2}$, $\\mathrm{sh}\\,x=\\frac{e^x-e^{-x}}{2}$"
+  },
+  {
+   "r": "Relation fondamentale entre ch et sh ?",
+   "v": "$\\mathrm{ch}^2-\\mathrm{sh}^2=1$"
+  },
+  {
+   "r": "Dérivées de ch, sh, th ?",
+   "v": "$\\mathrm{sh}$, $\\mathrm{ch}$, $1-\\mathrm{th}^2=\\frac{1}{\\mathrm{ch}^2}$"
+  },
+  {
+   "r": "$\\mathrm{ch}(a+b)$ et $\\mathrm{sh}(a+b)$ ?",
+   "v": "$\\mathrm{ch}a\\,\\mathrm{ch}b+\\mathrm{sh}a\\,\\mathrm{sh}b$ et $\\mathrm{sh}a\\,\\mathrm{ch}b+\\mathrm{ch}a\\,\\mathrm{sh}b$"
+  },
+  {
+   "r": "Expression de Argsh ?",
+   "v": "$\\mathrm{Argsh}\\,x=\\ln\\left(x+\\sqrt{1+x^2}\\right)$, de dérivée $\\frac{1}{\\sqrt{1+x^2}}$."
+  },
+  {
+   "r": "Dérivée de $t\\mapsto e^{\\varphi(t)}$, $\\varphi$ à valeurs complexes ?",
+   "v": "$\\varphi'(t)e^{\\varphi(t)}$"
+  },
+  {
+   "r": "Énoncé du théorème de la bijection ?",
+   "v": "$f$ continue strictement monotone sur un intervalle $I$ : bijection de $I$ sur l'intervalle $f(I)$, réciproque continue de même monotonie."
+  }
+ ]
+}

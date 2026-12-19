@@ -1,0 +1,651 @@
+{
+ "id": "maths-08",
+ "matiere": "maths",
+ "ordre": 8,
+ "code": "8",
+ "titre": "Ensembles et applications",
+ "exercices": [
+  {
+   "num": "8.1",
+   "titre": "Ensembles de parties",
+   "etoiles": 1,
+   "enonce": "Soient $E$ et $F$ deux ensembles.",
+   "questions": [
+    {
+     "t": "Montrer que $\\mathscr P(E)\\subset\\mathscr P(F)\\iff E\\subset F$."
+    },
+    {
+     "t": "Montrer que $\\mathscr P(E\\cap F)=\\mathscr P(E)\\cap\\mathscr P(F)$."
+    }
+   ],
+   "indication": "Utiliser la définition $X\\in\\mathscr P(E)\\iff X\\subset E$ ; dans le sens direct de la question 1, tester la partie $E$ elle-même."
+  },
+  {
+   "num": "8.2",
+   "titre": "Produits cartésiens",
+   "etoiles": 1,
+   "enonce": "Soient $A,B,C,D$ quatre ensembles. Montrer que $(A\\times C)\\cap(B\\times D)=(A\\cap B)\\times(C\\cap D)$.",
+   "indication": "Raisonner sur l'appartenance d'un couple $(x,y)$ au membre de gauche, et utiliser l'égalité des couples."
+  },
+  {
+   "num": "8.3",
+   "titre": "Opérations sur les parties",
+   "etoiles": 2,
+   "enonce": "Soient $A$ et $B$ deux parties d'un ensemble $E$.",
+   "questions": [
+    {
+     "t": "Montrer que $A\\cup B=A\\iff B\\subset A$."
+    },
+    {
+     "t": "Montrer que $A\\cap B=A\\iff A\\subset B$."
+    },
+    {
+     "t": "Montrer que $A\\cap B=A\\cup B\\Longrightarrow A=B$."
+    },
+    {
+     "t": "Montrer que $A\\setminus(A\\setminus B)=A\\cap B$."
+    },
+    {
+     "t": "Déterminer une CNS pour que $\\mathscr P(A\\cup B)=\\mathscr P(A)\\cup\\mathscr P(B)$."
+    }
+   ],
+   "indication": "Traduire les égalités par des appartenances. Pour la dernière, tester la partie $A\\cup B$ (CNS : $A\\subset B$ ou $B\\subset A$)."
+  },
+  {
+   "num": "8.4",
+   "titre": "Séparation de deux parties",
+   "etoiles": 2,
+   "enonce": "Soient $A$ et $B$ deux parties de $E$. Montrer que $$A\\cap B=\\varnothing\\iff\\left[\\exists X\\in\\mathscr P(E),\\ (A\\cap X)\\cup(B\\cap(E\\setminus X))=\\varnothing\\right].$$",
+   "indication": "La réunion est vide ssi chaque terme l'est : $A\\subset E\\setminus X$ et $B\\subset X$. Pour le sens direct, choisir $X=B$."
+  },
+  {
+   "num": "8.5",
+   "titre": "Équations ensemblistes",
+   "etoiles": 3,
+   "enonce": "Soient $E$ non vide et $A,B\\subset E$. Résoudre, d'inconnue $X\\in\\mathscr P(E)$ :",
+   "questions": [
+    {
+     "t": "$A\\cup X=B$"
+    },
+    {
+     "t": "$A\\cap X=B$"
+    }
+   ],
+   "indication": "Analyse-synthèse en distinguant les éléments de $A$ et ceux de son complémentaire. Il faut d'abord $A\\subset B$ (resp. $B\\subset A$) ; alors $X=(B\\setminus A)\\cup C$ avec $C\\subset A$ (resp. $X=B\\cup C$ avec $C\\subset E\\setminus A$)."
+  },
+  {
+   "num": "8.6",
+   "titre": "Image et image réciproque",
+   "etoiles": 1,
+   "enonce": "Soit $f:\\mathbb{R}\\to\\mathbb{R}$, $x\\mapsto xe^x$.",
+   "questions": [
+    {
+     "t": "Calculer $f(\\mathbb{R})$."
+    },
+    {
+     "t": "Calculer $f^{-1}(\\mathbb{R}_+)$."
+    }
+   ],
+   "indication": "Étudier les variations de $f$ (minimum en $-1$) et remarquer que l'exponentielle est strictement positive. $f(\\mathbb{R})=[-\\frac1e,+\\infty[$, $f^{-1}(\\mathbb{R}_+)=\\mathbb{R}_+$."
+  },
+  {
+   "num": "8.7",
+   "titre": "Bijections et intervalles",
+   "etoiles": 2,
+   "enonce": "Dans chaque cas, déterminer si $f$ est bijective et, le cas échéant, calculer sa réciproque.",
+   "questions": [
+    {
+     "t": "$f:[0,2\\pi]\\to[-1,1]$, $\\theta\\mapsto\\cos\\theta$"
+    },
+    {
+     "t": "$f:[\\pi,2\\pi]\\to[-1,1]$, $\\theta\\mapsto\\cos\\theta$"
+    },
+    {
+     "t": "$f:\\mathbb{R}\\to[1,+\\infty[$, $t\\mapsto1+e^{-t}$"
+    },
+    {
+     "t": "$f:\\mathbb{R}\\to]1,+\\infty[$, $t\\mapsto1+e^{-t}$"
+    }
+   ],
+   "indication": "Étudier monotonie et valeurs aux bornes, puis résoudre l'équation donnant un antécédent. Pour 2 : $\\theta=2\\pi-\\mathrm{Arccos}(y)$."
+  },
+  {
+   "num": "8.8",
+   "titre": "Application par morceaux",
+   "etoiles": 2,
+   "enonce": "Pour $a\\in\\mathbb{R}$, soit $f_a:\\mathbb{R}\\to\\mathbb{R}$, $x\\mapsto x+a$ si $x\\geqslant0$, $x-a$ si $x<0$.",
+   "questions": [
+    {
+     "t": "Déterminer les réels $a$ pour lesquels $f_a$ est injective."
+    },
+    {
+     "t": "Déterminer les réels $a$ pour lesquels $f_a$ est surjective."
+    }
+   ],
+   "indication": "Comparer les images des deux demi-droites : $f_a(\\mathbb{R}_+)=[a,+\\infty[$ et $f_a(\\mathbb{R}_-^*)=]-\\infty,-a[$."
+  },
+  {
+   "num": "8.9",
+   "titre": "Homographie réelle",
+   "etoiles": 2,
+   "enonce": "Soit $f:x\\mapsto\\dfrac{3x-1}{x-2}$.",
+   "questions": [
+    {
+     "t": "Déterminer l'ensemble de définition $\\mathscr D$ de $f$."
+    },
+    {
+     "t": "Déterminer $f(\\mathscr D)$."
+    },
+    {
+     "t": "Montrer que $g:\\mathscr D\\to f(\\mathscr D)$, $x\\mapsto f(x)$ est bijective et déterminer $g^{-1}$."
+    }
+   ],
+   "indication": "Résoudre $y=f(x)$ d'inconnue $x\\in\\mathbb{R}\\setminus\\{2\\}$ et vérifier les valeurs interdites ($y=3$ n'a pas d'antécédent)."
+  },
+  {
+   "num": "8.10",
+   "titre": "Fonctions hyperboliques réciproques",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que $\\mathrm{sh}:\\mathbb{R}\\to\\mathbb{R}$ est bijective et calculer sa réciproque."
+    },
+    {
+     "t": "Montrer que $\\mathrm{th}$ induit une bijection de $\\mathbb{R}$ sur un intervalle à préciser et calculer sa réciproque."
+    },
+    {
+     "t": "Montrer que $\\mathrm{ch}$ induit une bijection de $\\mathbb{R}_+$ sur un intervalle à préciser et déterminer sa réciproque."
+    }
+   ],
+   "indication": "Étudier les variations, puis poser $u=e^x>0$ pour résoudre $y=\\mathrm{sh}\\,x$ (etc.). Ex. : $\\mathrm{Argsh}\\,y=\\ln(y+\\sqrt{y^2+1})$, $\\mathrm{Argth}\\,y=\\frac12\\ln\\frac{1+y}{1-y}$."
+  },
+  {
+   "num": "8.11",
+   "titre": "Application polynomiale complexe",
+   "etoiles": 2,
+   "enonce": "Soit $(a,b,c)\\in\\mathbb{C}^3$ avec $a\\neq0$, et $P:\\mathbb{C}\\to\\mathbb{C}$, $z\\mapsto az^2+bz+c$.",
+   "questions": [
+    {
+     "t": "Étudier la surjectivité de $P$."
+    },
+    {
+     "t": "Étudier l'injectivité de $P$."
+    }
+   ],
+   "indication": "Compléter le carré : $P(z)=a\\left(z+\\frac{b}{2a}\\right)^2+\\dots$ et utiliser l'existence de racines carrées dans $\\mathbb{C}$. Surjective, non injective (racines de somme $-\\frac ba$)."
+  },
+  {
+   "num": "8.12",
+   "titre": "Somme et produit",
+   "etoiles": 2,
+   "enonce": "Soit $f:\\mathbb{R}^2\\to\\mathbb{R}^2$, $(x,y)\\mapsto(x+y,xy)$.",
+   "questions": [
+    {
+     "t": "Soit $A=\\{(s,p)\\in\\mathbb{R}^2:s^2-4p=1\\}$. Déterminer $f^{-1}(A)$."
+    },
+    {
+     "t": "Pour $(s,p)\\in\\mathbb{R}^2$, donner une CNS pour que $(s,p)\\in f(\\mathbb{R}^2)$."
+    }
+   ],
+   "indication": "$x$ et $y$ sont les racines de $X^2-sX+p$ ; $s^2-4p=(x-y)^2$. CNS : $s^2-4p\\geqslant0$."
+  },
+  {
+   "num": "8.13",
+   "titre": "Homographie complexe",
+   "etoiles": 3,
+   "enonce": "Soit $f:\\mathbb{C}\\setminus\\{i\\}\\to\\mathbb{C}$, $z\\mapsto\\dfrac{z+i}{z-i}$. Déterminer $f(\\mathbb{U}\\setminus\\{i\\})$ et $f^{-1}(\\mathbb{U})$.",
+   "indication": "$|f(z)|=1\\iff|z+i|=|z-i|\\iff z\\in\\mathbb{R}$. Pour $f(\\mathbb{U}\\setminus\\{i\\})$, montrer l'inclusion dans $i\\mathbb{R}$ puis résoudre $w=f(z)$ pour la réciproque."
+  },
+  {
+   "num": "8.14",
+   "titre": "Composition et propriétés",
+   "etoiles": 2,
+   "enonce": "Soient $f:E\\to F$ et $g:F\\to G$.",
+   "questions": [
+    {
+     "t": "Montrer que si $g\\circ f$ est injective, alors $f$ est injective."
+    },
+    {
+     "t": "Montrer que si $g\\circ f$ est surjective, alors $g$ est surjective."
+    },
+    {
+     "t": "Montrer que si $g\\circ f$ est injective et $f$ surjective, alors $g$ est injective.",
+     "dur": true
+    },
+    {
+     "t": "Montrer que si $g\\circ f$ est surjective et $g$ injective, alors $f$ est surjective.",
+     "dur": true
+    }
+   ],
+   "indication": "Partir de l'égalité de deux images (injectivité) ou d'un élément arbitraire de l'ensemble d'arrivée (surjectivité). Pour 3, écrire $y=f(x)$, $y'=f(x')$."
+  },
+  {
+   "num": "8.15",
+   "titre": "Restrictions et injectivité",
+   "etoiles": 2,
+   "enonce": "Soient $A,B\\subset E$ avec $A\\cup B=E$, $A\\cap B=\\varnothing$, et $f:E\\to F$. Montrer que si $f$ est injective, alors $f_{|A}$ et $f_{|B}$ le sont. La réciproque est-elle vraie ?",
+   "indication": "Réciproque fausse : prendre $E=\\{a,b\\}$, $A=\\{a\\}$, $B=\\{b\\}$ et $f$ constante."
+  },
+  {
+   "num": "8.16",
+   "titre": "Partition en fibres",
+   "etoiles": 2,
+   "enonce": "Soient $E,F$ non vides et $f:E\\to F$. Montrer que $\\left(f^{-1}(\\{y\\})\\right)_{y\\in f(E)}$ est une partition de $E$.",
+   "indication": "Vérifier successivement la non-vacuité (car $y\\in f(E)$), la disjonction des fibres distinctes et leur réunion."
+  },
+  {
+   "num": "8.17",
+   "titre": "Image d'une intersection particulière",
+   "etoiles": 2,
+   "enonce": "Soient $f:E\\to F$, $A\\subset E$ et $B\\subset F$. Montrer que $f\\left(A\\cap f^{-1}(B)\\right)=f(A)\\cap B$.",
+   "indication": "Double inclusion : $y$ est dans le membre de gauche ssi il existe $x\\in A$ tel que $y=f(x)$ et $f(x)\\in B$."
+  },
+  {
+   "num": "8.18",
+   "titre": "Images et intersections",
+   "etoiles": 2,
+   "enonce": "Soient $f:E\\to F$ et $A,B\\subset E$.",
+   "questions": [
+    {
+     "t": "Montrer que $f(A\\cap B)\\subset f(A)\\cap f(B)$."
+    },
+    {
+     "t": "Montrer que l'égalité est vraie si $f$ est injective. Donner un contre-exemple sans cette hypothèse."
+    }
+   ],
+   "indication": "Distinguer les antécédents qui témoignent des deux appartenances. Contre-exemple : $x\\mapsto x^2$ avec $A=\\{-1\\}$, $B=\\{1\\}$."
+  },
+  {
+   "num": "8.19",
+   "titre": "Application induite sur les parties",
+   "etoiles": 3,
+   "enonce": "Soit $f:E\\to F$ et $\\Phi:\\mathscr P(E)\\to\\mathscr P(F)$, $X\\mapsto f(X)$. Montrer que $\\Phi$ est injective (resp. surjective) si et seulement si $f$ l'est.",
+   "indication": "Tester les singletons pour les réciproques ; pour construire un antécédent de $B$ par $\\Phi$, utiliser $f^{-1}(B)$."
+  },
+  {
+   "num": "8.21",
+   "titre": "Caractérisations par les parties",
+   "etoiles": 3,
+   "enonce": "Soit $f:E\\to F$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\forall B\\in\\mathscr P(F)$, $f(f^{-1}(B))=B\\cap f(E)$."
+    },
+    {
+     "t": "Montrer que $f$ est surjective ssi $\\forall B\\in\\mathscr P(F)$, $f(f^{-1}(B))=B$."
+    },
+    {
+     "t": "Montrer que $f$ est injective ssi $\\forall A\\in\\mathscr P(E)$, $f^{-1}(f(A))=A$."
+    },
+    {
+     "t": "Montrer que $f$ est bijective ssi $\\forall A\\in\\mathscr P(E)$, $f(E\\setminus A)=F\\setminus f(A)$."
+    }
+   ],
+   "indication": "Commencer par des appartenances, puis tester l'ensemble entier, la partie vide et les singletons."
+  },
+  {
+   "num": "8.22",
+   "titre": "Un critère d'équivalence",
+   "etoiles": 2,
+   "enonce": "Soit $\\mathscr R$ une relation réflexive sur $E$ vérifiant $\\forall(x,y,z)\\in E^3$, $(x\\mathscr Ry\\wedge y\\mathscr Rz)\\Rightarrow z\\mathscr Rx$. Montrer que $\\mathscr R$ est une relation d'équivalence.",
+   "indication": "Utiliser la réflexivité ($y=y$ ou $z=y$ bien choisis) pour obtenir la symétrie, puis vérifier la transitivité."
+  },
+  {
+   "num": "8.23",
+   "titre": "Classes sur la droite réelle",
+   "etoiles": 2,
+   "enonce": "Sur $\\mathbb{R}$, on pose $x\\mathscr Ry\\iff x^2-y^2=x-y$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\mathscr R$ est une relation d'équivalence."
+    },
+    {
+     "t": "Soit $x\\in\\mathbb{R}$. Déterminer la classe de $x$. Combien a-t-elle d'éléments ?"
+    }
+   ],
+   "indication": "Réécrire : $x^2-x=y^2-y$, c'est-à-dire $g(x)=g(y)$ avec $g(t)=t^2-t$. Factoriser : $(x-y)(x+y-1)=0$, donc la classe de $x$ est $\\{x,1-x\\}$."
+  },
+  {
+   "num": "8.24",
+   "titre": "Équivalence engendrée par des chaînes",
+   "etoiles": 3,
+   "enonce": "Soit $\\mathscr R$ réflexive et symétrique sur $E$. On pose $x\\mathscr Sy$ s'il existe $n\\in\\mathbb{N}^*$ et $(x_0,\\dots,x_n)$ avec $x_0=x$, $x_n=y$ et $x_k\\mathscr Rx_{k+1}$ pour tout $k$. Montrer que $\\mathscr S$ est une relation d'équivalence.",
+   "indication": "Renverser une chaîne pour la symétrie et raccorder deux chaînes pour la transitivité."
+  },
+  {
+   "num": "8.26",
+   "titre": "Un ordre dans le plan",
+   "etoiles": 3,
+   "enonce": "Sur $\\mathbb{R}^2$, on pose $(x,y)\\lhd(x',y')\\iff|x'-x|\\leqslant y'-y$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\lhd$ est une relation d'ordre sur $\\mathbb{R}^2$."
+    },
+    {
+     "t": "Représenter $P_{a,b}=\\{(x,y)\\,|\\,(x,y)\\lhd(a,b)\\}$ et $S_{a,b}=\\{(x,y)\\,|\\,(a,b)\\lhd(x,y)\\}$. Cet ordre est-il total ?"
+    }
+   ],
+   "indication": "Utiliser l'inégalité triangulaire pour la transitivité. $S_{a,b}$ est un cône au-dessus de $(a,b)$ délimité par $y=b\\pm(x-a)$."
+  },
+  {
+   "num": "8.27",
+   "titre": "Croissance et ensembles ordonnés",
+   "etoiles": 3,
+   "enonce": "Soient $(E,\\preccurlyeq)$, $(F,\\preccurlyeq)$, $(G,\\preccurlyeq)$ ordonnés, $f:E\\to F$, $g:F\\to G$.",
+   "questions": [
+    {
+     "t": "Si $f$ et $g$ sont croissantes (resp. strictement croissantes), que dire de $g\\circ f$ ?"
+    },
+    {
+     "t": "Si $f$ est injective et croissante, montrer que $f$ est strictement croissante."
+    },
+    {
+     "t": "Si $f$ est strictement croissante et l'ordre sur $E$ total, montrer que $f$ est injective. Et sans l'hypothèse « total » ?",
+     "dur": true
+    },
+    {
+     "t": "Si $f$ est bijective et croissante, $f^{-1}$ est-elle croissante ?",
+     "dur": true
+    }
+   ],
+   "indication": "Distinguer éléments comparables et incomparables ; tester des ordres différents sur un même petit ensemble (ex. $\\{a,b\\}$ avec l'égalité au départ et un ordre total à l'arrivée)."
+  },
+  {
+   "num": "8.31",
+   "titre": "Argument diagonal de Cantor",
+   "etoiles": 3,
+   "enonce": "Soit $E$ un ensemble. On suppose qu'il existe une bijection $\\varphi:E\\to\\mathscr P(E)$. En considérant $A:=\\{x\\in E\\,|\\,x\\notin\\varphi(x)\\}$, aboutir à une contradiction.",
+   "indication": "$A$ a un antécédent $a$ par $\\varphi$ : discuter selon que $a\\in A$ ou non."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Ensembles",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Ensemble défini par compréhension",
+     "importance": 2,
+     "contenu": "$\\{x\\in E\\,|\\,P(x)\\}$ : éléments de $E$ pour lesquels $P(x)$ est vraie. Ex. : $2\\mathbb{Z}=\\{n\\in\\mathbb{Z}\\,|\\,\\exists k\\in\\mathbb{Z},\\ n=2k\\}$. L'ensemble vide est noté $\\varnothing$."
+    },
+    {
+     "type": "Axiome",
+     "nom": "Extensionalité",
+     "importance": 2,
+     "contenu": "$E=F\\iff\\forall x,\\ (x\\in E\\iff x\\in F)$ : deux ensembles sont égaux ssi ils ont les mêmes éléments. Ainsi $\\{0,1\\}=\\{1,0\\}=\\{0,0,1\\}$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Inclusion, ensemble des parties",
+     "importance": 1,
+     "contenu": "- $E\\subset F$ : $\\forall x,\\ (x\\in E\\Rightarrow x\\in F)$.\n- $\\mathscr P(E)$ : ensemble des parties de $E$ ; $A\\in\\mathscr P(E)\\iff A\\subset E$.\nEx. : $\\mathscr P(\\varnothing)=\\{\\varnothing\\}$, $\\mathscr P(\\{0,1\\})=\\{\\varnothing,\\{0\\},\\{1\\},\\{0,1\\}\\}$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Montrer une inclusion",
+     "importance": 1,
+     "contenu": "Pour $A\\subset B$ : « Soit $x\\in A$. » … « donc $x\\in B$. »"
+    },
+    {
+     "type": "Proposition",
+     "nom": "Double inclusion",
+     "importance": 1,
+     "contenu": "$E=F\\iff(E\\subset F$ et $F\\subset E)$. Méthode standard pour montrer une égalité d'ensembles (ou chaîne d'équivalences sur l'appartenance)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Intersection, réunion, différence",
+     "importance": 1,
+     "contenu": "- $x\\in A\\cap B\\iff x\\in A$ et $x\\in B$\n- $x\\in A\\cup B\\iff x\\in A$ ou $x\\in B$\n- $x\\in A\\setminus B\\iff x\\in A$ et $x\\notin B$\n$A$ et $B$ sont **disjoints** si $A\\cap B=\\varnothing$. Différence symétrique : $A\\Delta B=(A\\cup B)\\setminus(A\\cap B)=(A\\setminus B)\\cup(B\\setminus A)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Complémentaire",
+     "importance": 1,
+     "contenu": "Pour $A\\subset E$ : $\\complement_EA=E\\setminus A=\\overline A=\\{x\\in E\\,|\\,x\\notin A\\}$. On a $A\\setminus B=A\\cap\\overline B$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Lois de Morgan, distributivité",
+     "importance": 1,
+     "contenu": "Pour $A,B,C\\subset E$ :\n- $E\\setminus(A\\cap B)=(E\\setminus A)\\cup(E\\setminus B)$ et $E\\setminus(A\\cup B)=(E\\setminus A)\\cap(E\\setminus B)$\n- $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$ et $A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)$\n- $E\\setminus(E\\setminus A)=A$"
+    },
+    {
+     "type": "Définition",
+     "nom": "Produit cartésien",
+     "importance": 2,
+     "contenu": "$E\\times F=\\{(x,y),\\ x\\in E,\\ y\\in F\\}$ (le couple est défini par $(x,y):=\\{\\{x\\},\\{x,y\\}\\}$, culturel). Par récurrence : $E_1\\times\\dots\\times E_n$, éléments $(x_1,\\dots,x_n)$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Égalité des couples et des n-uplets",
+     "importance": 2,
+     "contenu": "$(x,y)=(x',y')\\iff x=x'$ et $y=y'$ ; $(x_1,\\dots,x_n)=(y_1,\\dots,y_n)\\iff\\forall k,\\ x_k=y_k$."
+    }
+   ]
+  },
+  {
+   "titre": "Applications",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Graphe, fonction, application (culturel)",
+     "importance": 2,
+     "contenu": "Une fonction est un triplet $(E,F,\\Gamma_f)$ où $\\Gamma_f\\subset E\\times F$ est un graphe fonctionnel (au plus une image par $x$). C'est une **application** si $\\mathrm{Dom}(f)=E$. L'ensemble des applications de $E$ dans $F$ est noté $\\mathscr F(E,F)$ ou $F^E$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Égalité de deux applications",
+     "importance": 2,
+     "contenu": "$f=g$ ssi même ensemble de départ, même ensemble d'arrivée et $\\forall x,\\ f(x)=g(x)$. Ex. : $x\\mapsto x^2$ de $\\mathbb{R}$ dans $\\mathbb{R}$ et de $\\mathbb{R}_+$ dans $\\mathbb{R}$ sont distinctes."
+    },
+    {
+     "type": "Définition",
+     "nom": "Antécédent, identité, indicatrice",
+     "importance": 2,
+     "contenu": "- $x$ est un antécédent de $y$ si $f(x)=y$.\n- $\\mathrm{Id}_E:x\\mapsto x$.\n- Indicatrice de $A\\subset E$ : $\\mathbb 1_A(x)=1$ si $x\\in A$, $0$ sinon. On a $\\mathbb 1_{A\\cap B}=\\mathbb 1_A\\mathbb 1_B$, $\\mathbb 1_{A\\cup B}=\\mathbb 1_A+\\mathbb 1_B-\\mathbb 1_A\\mathbb 1_B$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Image directe, image réciproque",
+     "importance": 1,
+     "contenu": "Pour $f:E\\to F$, $A\\subset E$, $B\\subset F$ :\n- $f(A)=\\{f(x),\\ x\\in A\\}$ : $y\\in f(A)\\iff\\exists x\\in A,\\ y=f(x)$\n- $f^{-1}(B)=\\{x\\in E\\,|\\,f(x)\\in B\\}$ : $x\\in f^{-1}(B)\\iff f(x)\\in B$\n$f^{-1}(B)$ a un sens **même si $f$ n'est pas bijective**."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Images et opérations",
+     "importance": 1,
+     "contenu": "- $f^{-1}$ respecte tout : $f^{-1}(\\bigcup B_j)=\\bigcup f^{-1}(B_j)$, $f^{-1}(\\bigcap B_j)=\\bigcap f^{-1}(B_j)$, $f^{-1}(B\\setminus A)=f^{-1}(B)\\setminus f^{-1}(A)$.\n- $f(\\bigcup A_i)=\\bigcup f(A_i)$ mais seulement $f(\\bigcap A_i)\\subset\\bigcap f(A_i)$ (égalité si $f$ injective).\n- $A\\subset f^{-1}(f(A))$ et $f(f^{-1}(B))=B\\cap f(E)\\subset B$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Restriction, prolongement, corestriction",
+     "importance": 2,
+     "contenu": "$f_{|A}:A\\to F$, $x\\mapsto f(x)$ ; $g$ prolonge $f$ si $f$ est une restriction de $g$. Si $f(E)\\subset B$, la corestriction $f^{|B}:E\\to B$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Composition",
+     "importance": 2,
+     "contenu": "$g\\circ f:x\\mapsto g(f(x))$. Associative : $(h\\circ g)\\circ f=h\\circ(g\\circ f)$. En général $f\\circ g\\neq g\\circ f$. $\\mathrm{Id}_F\\circ f=f\\circ\\mathrm{Id}_E=f$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Injection",
+     "importance": 1,
+     "contenu": "$f$ injective : $\\forall(x,x')\\in E^2,\\ f(x)=f(x')\\Rightarrow x=x'$. Tout $y$ a **au plus** un antécédent. Une fonction réelle strictement monotone est injective (réciproque fausse)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Surjection",
+     "importance": 1,
+     "contenu": "$f$ surjective : $\\forall y\\in F,\\ \\exists x\\in E,\\ y=f(x)$, i.e. $f(E)=F$. Tout $y$ a **au moins** un antécédent."
+    },
+    {
+     "type": "Définition",
+     "nom": "Bijection et réciproque",
+     "importance": 1,
+     "contenu": "$f$ bijective : injective et surjective, i.e. $\\forall y\\in F,\\ \\exists!x\\in E,\\ y=f(x)$.\n$f$ est bijective ssi il existe $g:F\\to E$ avec $g\\circ f=\\mathrm{Id}_E$ et $f\\circ g=\\mathrm{Id}_F$ ; $g=f^{-1}$ est unique, bijective, et $(f^{-1})^{-1}=f$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Étudier une bijection concrète",
+     "importance": 1,
+     "contenu": "Fixer $y$ dans l'ensemble d'arrivée et résoudre $y=f(x)$ d'inconnue $x$ : exactement une solution pour tout $y$ ⇔ bijective, et la solution donne $f^{-1}(y)$. Ex. : $u(x,y)=(x+y,2x+3y)$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Composées",
+     "importance": 1,
+     "contenu": "- Composée d'injections (surjections, bijections) : injective (surjective, bijective), et $(g\\circ f)^{-1}=f^{-1}\\circ g^{-1}$.\n- $g\\circ f$ injective ⇒ $f$ injective ; $g\\circ f$ surjective ⇒ $g$ surjective.\n- $g\\circ f=\\mathrm{Id}_E$ ⇒ $f$ injective et $g$ surjective."
+    },
+    {
+     "type": "Définition",
+     "nom": "Familles",
+     "importance": 2,
+     "contenu": "Une famille $(x_i)_{i\\in I}$ d'éléments de $E$ est une application $I\\to E$ ; une suite est une famille indexée par $\\mathbb{N}$. $x\\in\\bigcup_{i}E_i\\iff\\exists i,\\ x\\in E_i$ et $x\\in\\bigcap_iE_i\\iff\\forall i,\\ x\\in E_i$. Conventions : $\\bigcup_{\\varnothing}=\\varnothing$, $\\bigcap_{\\varnothing}=E$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Morgan et distributivité pour les familles",
+     "importance": 2,
+     "contenu": "$E\\setminus\\bigcup A_i=\\bigcap(E\\setminus A_i)$, $E\\setminus\\bigcap A_i=\\bigcup(E\\setminus A_i)$, $\\left(\\bigcup A_i\\right)\\cap B=\\bigcup(A_i\\cap B)$, $\\left(\\bigcap A_i\\right)\\cup B=\\bigcap(A_i\\cup B)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Partition",
+     "importance": 1,
+     "contenu": "$(A_i)_{i\\in I}$ est une partition de $E$ si les $A_i$ sont **non vides**, **deux à deux disjoints** et de **réunion** $E$. Ex. : les fibres $f^{-1}(\\{y\\})$, $y\\in f(E)$."
+    }
+   ]
+  },
+  {
+   "titre": "Relations binaires",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Relation binaire",
+     "importance": 2,
+     "contenu": "Prédicat $\\mathscr R$ sur $E^2$ ; on note $x\\mathscr Ry$. Son graphe est $\\{(x,y)\\,|\\,x\\mathscr Ry\\}$. Ex. : $=$, $\\leqslant$, $\\perp$, divisibilité, $x\\mathscr R_fy\\iff y=f(x)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Propriétés d'une relation",
+     "importance": 1,
+     "contenu": "- Réflexive : $\\forall x,\\ x\\mathscr Rx$\n- Symétrique : $x\\mathscr Ry\\Rightarrow y\\mathscr Rx$\n- Antisymétrique : $(x\\mathscr Ry$ et $y\\mathscr Rx)\\Rightarrow x=y$\n- Transitive : $(x\\mathscr Ry$ et $y\\mathscr Rz)\\Rightarrow x\\mathscr Rz$"
+    },
+    {
+     "type": "Définition",
+     "nom": "Relation d'équivalence",
+     "importance": 1,
+     "contenu": "Réflexive, symétrique, transitive. Ex. : égalité, parallélisme, congruence modulo $n$ sur $\\mathbb{Z}$ ($x\\equiv y\\,[n]\\iff n\\mid y-x$), modulo $a$ sur $\\mathbb{R}$. Réflexe : une relation du type $g(x)=g(y)$ est toujours d'équivalence."
+    },
+    {
+     "type": "Définition",
+     "nom": "Classes d'équivalence, quotient",
+     "importance": 1,
+     "contenu": "Classe de $x$ : $\\overline x=\\{y\\in E\\,|\\,x\\mathscr Ry\\}$ ; tout élément d'une classe en est un représentant. Quotient : $E/\\mathscr R=\\{\\overline x,\\ x\\in E\\}$. Les classes forment une **partition** de $E$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Relation d'ordre",
+     "importance": 1,
+     "contenu": "Réflexive, **antisymétrique**, transitive. Ordre **total** si deux éléments sont toujours comparables, sinon partiel. Ex. : $\\leqslant$ sur $\\mathbb{R}$ (total) ; $\\mid$ sur $\\mathbb{N}$ (partiel, pas un ordre sur $\\mathbb{Z}$) ; $\\subset$ sur $\\mathscr P(E)$ (partiel dès que $E$ a 2 éléments)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Ordre strict, ordre opposé",
+     "importance": 2,
+     "contenu": "$x\\prec y\\iff(x\\preccurlyeq y$ et $x\\neq y)$. L'ordre opposé $x\\succcurlyeq y\\iff y\\preccurlyeq x$ est aussi un ordre."
+    },
+    {
+     "type": "Définition",
+     "nom": "Applications monotones",
+     "importance": 1,
+     "contenu": "$f:(E,\\preccurlyeq)\\to(F,\\leqslant)$ est croissante si $x\\preccurlyeq y\\Rightarrow f(x)\\leqslant f(y)$, strictement croissante si $x\\prec y\\Rightarrow f(x)<f(y)$ ; idem décroissante. Ex. : $X\\mapsto E\\setminus X$ est strictement décroissante sur $(\\mathscr P(E),\\subset)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Ordre ponctuel",
+     "importance": 2,
+     "contenu": "Sur $\\mathscr F(E,F)$ : $f\\preccurlyeq g\\iff\\forall x\\in E,\\ f(x)\\preccurlyeq g(x)$. Ordre partiel en général."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Comment montrer $A\\subset B$ ?",
+   "v": "« Soit $x\\in A$ », puis montrer $x\\in B$."
+  },
+  {
+   "r": "Comment montrer $A=B$ ?",
+   "v": "Double inclusion (ou chaîne d'équivalences sur l'appartenance)."
+  },
+  {
+   "r": "Lois de Morgan pour les complémentaires ?",
+   "v": "$\\overline{A\\cap B}=\\overline A\\cup\\overline B$ et $\\overline{A\\cup B}=\\overline A\\cap\\overline B$"
+  },
+  {
+   "r": "Définition d'une partition de $E$ ?",
+   "v": "Parties non vides, deux à deux disjointes, de réunion $E$."
+  },
+  {
+   "r": "$x\\in f^{-1}(B)\\iff$ ?",
+   "v": "$f(x)\\in B$"
+  },
+  {
+   "r": "$y\\in f(A)\\iff$ ?",
+   "v": "$\\exists x\\in A,\\ y=f(x)$"
+  },
+  {
+   "r": "Comparer $f(A\\cap B)$ et $f(A)\\cap f(B)$.",
+   "v": "$f(A\\cap B)\\subset f(A)\\cap f(B)$ ; égalité si $f$ injective."
+  },
+  {
+   "r": "Comparer $A$ et $f^{-1}(f(A))$.",
+   "v": "$A\\subset f^{-1}(f(A))$, égalité pour tout $A$ ssi $f$ injective."
+  },
+  {
+   "r": "$f(f^{-1}(B))=$ ?",
+   "v": "$B\\cap f(E)$ (donc $=B$ pour tout $B$ ssi $f$ surjective)."
+  },
+  {
+   "r": "Si $g\\circ f$ est injective, que dire ?",
+   "v": "$f$ est injective."
+  },
+  {
+   "r": "Si $g\\circ f$ est surjective, que dire ?",
+   "v": "$g$ est surjective."
+  },
+  {
+   "r": "$(g\\circ f)^{-1}$ pour deux bijections ?",
+   "v": "$f^{-1}\\circ g^{-1}$"
+  },
+  {
+   "r": "Les 3 propriétés d'une relation d'équivalence ?",
+   "v": "Réflexive, symétrique, transitive."
+  },
+  {
+   "r": "Les 3 propriétés d'une relation d'ordre ?",
+   "v": "Réflexive, antisymétrique, transitive."
+  },
+  {
+   "r": "Que forment les classes d'une relation d'équivalence ?",
+   "v": "Une partition de $E$."
+  },
+  {
+   "r": "Ordre total ?",
+   "v": "Deux éléments quelconques sont comparables : $x\\preccurlyeq y$ ou $y\\preccurlyeq x$."
+  },
+  {
+   "r": "Exemple d'ordre partiel non total ?",
+   "v": "L'inclusion sur $\\mathscr P(E)$ (dès que $E$ a 2 éléments), ou la divisibilité sur $\\mathbb{N}$."
+  },
+  {
+   "r": "Théorème de Cantor ?",
+   "v": "Il n'existe pas de surjection de $E$ sur $\\mathscr P(E)$ (considérer $\\{x\\,|\\,x\\notin\\varphi(x)\\}$)."
+  }
+ ]
+}

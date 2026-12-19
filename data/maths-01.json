@@ -1,0 +1,461 @@
+{
+ "id": "maths-01",
+ "matiere": "maths",
+ "ordre": 1,
+ "code": "1",
+ "titre": "Éléments d'algèbre",
+ "exercices": [
+  {
+   "num": "1.1",
+   "titre": "Sommes à simplifier",
+   "etoiles": 1,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Simplifier les sommes suivantes :",
+   "questions": [
+    {
+     "t": "$S_1:=\\displaystyle\\sum_{k=1}^{n}(-2)^k$"
+    },
+    {
+     "t": "$S_2:=\\displaystyle\\sum_{l=1}^{n}\\frac{2^l}{5^{2l+1}}$"
+    },
+    {
+     "t": "$S_3:=\\displaystyle\\sum_{i=1}^{n}(3i+1)$"
+    },
+    {
+     "t": "$S_4:=\\displaystyle\\sum_{p=1}^{n}p\\,(n+1-p)$"
+    }
+   ],
+   "indication": "Identifier les sommes géométriques. Pour les deux autres, utiliser la linéarité puis les formules donnant les sommes des premiers entiers et de leurs carrés."
+  },
+  {
+   "num": "1.2",
+   "titre": "Monotonie d'une suite de sommes",
+   "etoiles": 3,
+   "enonce": "On pose, pour tout entier $n\\in\\mathbb{N}^*$ : $u_n:=\\displaystyle\\sum_{k=n}^{2n}\\frac1k$. Étudier la monotonie de la suite $(u_n)_{n\\geqslant1}$.",
+   "indication": "Écrire $u_{n+1}-u_n$ en faisant apparaître les termes communs aux deux sommes, puis comparer le terme supprimé aux deux termes ajoutés."
+  },
+  {
+   "num": "1.3",
+   "titre": "Sommes avec des factorielles",
+   "etoiles": 3,
+   "enonce": "Soit $n\\in\\mathbb{N}$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\displaystyle\\sum_{k=0}^{n}k\\,k!=(n+1)!-1$."
+    },
+    {
+     "t": "Simplifier $S:=\\displaystyle\\sum_{k=0}^{n}\\frac{k}{(k+1)!}$."
+    }
+   ],
+   "indication": "Dans les deux questions, réécrire le facteur $k$ sous la forme $(k+1)-1$ afin de faire apparaître une somme télescopique."
+  },
+  {
+   "num": "1.4",
+   "titre": "Somme des carrés",
+   "etoiles": 4,
+   "enonce": "Soient $n\\in\\mathbb{N}^*$ et $x_1,\\dots,x_n$ des réels vérifiant $\\displaystyle\\sum_{k=1}^{n}x_k=\\sum_{k=1}^{n}x_k^2=n$. Montrer que $x_1=x_2=\\dots=x_n=1$.",
+   "indication": "Que vaut la somme $\\displaystyle\\sum_{k=1}^{n}(x_k-1)^2$ ?"
+  },
+  {
+   "num": "1.5",
+   "titre": "Sommes doubles",
+   "etoiles": 3,
+   "enonce": "Soient $n\\in\\mathbb{N}^*$ et $x\\in\\mathbb{C}$. Simplifier les sommes suivantes :",
+   "questions": [
+    {
+     "t": "$S_1:=\\displaystyle\\sum_{1\\leqslant i<j\\leqslant n}(i+j)$"
+    },
+    {
+     "t": "$S_2:=\\displaystyle\\sum_{1\\leqslant i\\leqslant j\\leqslant n}ij$"
+    },
+    {
+     "t": "$S_3:=\\displaystyle\\sum_{1\\leqslant i,j\\leqslant n}x^{i+j}$"
+    },
+    {
+     "t": "$S_4:=\\displaystyle\\sum_{1\\leqslant i,j\\leqslant n}\\min(i,j)$"
+    }
+   ],
+   "indication": "Pour $S_1$, compter le nombre d'apparitions de chaque indice. Pour $S_2$, séparer la diagonale des termes hors diagonale. Pour $S_3$, factoriser la somme double. Pour $S_4$, partager le carré d'indices suivant l'ordre de $i$ et $j$."
+  },
+  {
+   "num": "1.6",
+   "titre": "Table de multiplication",
+   "etoiles": 2,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. On construit la table de multiplication des entiers entre $1$ et $n$. On obtient donc un tableau carré comportant $n^2$ entiers naturels. Quelle est la valeur moyenne de ces entiers ?",
+   "indication": "Exprimer d'abord la somme de toutes les cases comme une somme double, puis chercher à la factoriser avant de diviser par le nombre de cases."
+  },
+  {
+   "num": "1.7",
+   "titre": "Produits à simplifier",
+   "etoiles": 3,
+   "enonce": "Soient $n\\in\\mathbb{N}^*$ et $x\\in\\mathbb{C}$. Simplifier les produits suivants :",
+   "questions": [
+    {
+     "t": "$P_1:=\\displaystyle\\prod_{k=1}^{n}(2k)$"
+    },
+    {
+     "t": "$P_2:=\\displaystyle\\prod_{k=1}^{n}(2k+1)$"
+    },
+    {
+     "t": "$P_3:=\\displaystyle\\prod_{1\\leqslant i,j\\leqslant n}x^{i+j}$"
+    },
+    {
+     "t": "$P_4:=\\displaystyle\\prod_{1\\leqslant i,j\\leqslant n}i^j$"
+    }
+   ],
+   "indication": "Extraire les facteurs constants dans $P_1$ et relier $P_2$ au produit de tous les entiers jusqu'à $2n+1$. Pour $P_3$ et $P_4$, regrouper les puissances de même base et calculer l'exposant total."
+  },
+  {
+   "num": "1.8",
+   "titre": "Binôme : termes pairs et impairs",
+   "etoiles": 3,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$.",
+   "questions": [
+    {
+     "t": "Calculer $\\displaystyle\\sum_{k=0}^{n}\\binom{n}{k}$ et $\\displaystyle\\sum_{k=0}^{n}(-1)^k\\binom{n}{k}$."
+    },
+    {
+     "t": "On pose $S_1:=\\displaystyle\\sum_{\\substack{k\\in\\mathbb{N}\\\\2k\\leqslant n}}\\binom{n}{2k}$ et $S_2:=\\displaystyle\\sum_{\\substack{k\\in\\mathbb{N}\\\\2k+1\\leqslant n}}\\binom{n}{2k+1}$. Calculer $S_1+S_2$ et $S_1-S_2$ et en déduire $S_1$ et $S_2$."
+    }
+   ],
+   "indication": "Appliquer la formule du binôme à $(1+t)^n$ pour deux valeurs simples de $t$ permettant respectivement de conserver tous les termes puis de distinguer les indices pairs des indices impairs."
+  },
+  {
+   "num": "1.9",
+   "titre": "Sommes de coefficients binomiaux",
+   "etoiles": 4,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Simplifier $S_1:=\\displaystyle\\sum_{k=0}^{n}k\\binom{n}{k}$, $S_2:=\\displaystyle\\sum_{k=0}^{n}k^2\\binom{n}{k}$ et $S_3:=\\displaystyle\\sum_{k=0}^{n}\\frac{1}{k+1}\\binom{n}{k}$.",
+   "indication": "Transformer les termes pour faire apparaître des coefficients binomiaux d'ordres voisins. Pour $S_2$, commencer par écrire $k^2=k(k-1)+k$ ; pour $S_3$, chercher à absorber le facteur $\\frac{1}{k+1}$ dans un coefficient binomial."
+  },
+  {
+   "num": "1.10",
+   "titre": "Produits de sommes",
+   "etoiles": 5,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$.",
+   "questions": [
+    {
+     "t": "Simplifier $\\displaystyle\\prod_{i=1}^{n}\\sum_{j=0}^{i}2^{j\\cdot i!}$."
+    },
+    {
+     "t": "Soit $x\\in\\mathbb{C}\\setminus\\{1\\}$. Montrer que $\\displaystyle\\prod_{k=0}^{n-1}\\left(1+x^{3^k}+x^{2\\cdot3^k}\\right)=\\frac{x^{3^n}-1}{x-1}$."
+    }
+   ],
+   "indication": "Dans la première question, traiter chaque somme intérieure comme une somme géométrique et observer le lien entre deux factorielles consécutives. Dans la seconde, on pourra raisonner par récurrence."
+  },
+  {
+   "num": "1.11",
+   "titre": "Coefficients binomiaux modulo 3",
+   "etoiles": 5,
+   "enonce": "Soit $n\\in\\mathbb{N}$, $n\\geqslant2$. On pose $S_0:=\\displaystyle\\sum_{3k\\leqslant n}\\binom{n}{3k}$, $S_1:=\\displaystyle\\sum_{3k+1\\leqslant n}\\binom{n}{3k+1}$ et $S_2:=\\displaystyle\\sum_{3k+2\\leqslant n}\\binom{n}{3k+2}$. Simplifier $S_0$, $S_1$ et $S_2$.",
+   "indication": "Introduire $j:=e^{2i\\pi/3}$ pour calculer $S_0+S_1+S_2$, $S_0+jS_1+j^2S_2$ et $S_0+j^2S_1+j^4S_2$."
+  },
+  {
+   "num": "1.12",
+   "titre": "Formule de Vandermonde",
+   "etoiles": 4,
+   "enonce": "Soit $(n,p,q)\\in\\mathbb{N}^3$. En calculant $(1+X)^p(1+X)^q$ de deux manières, montrer que $$\\sum_{k=0}^{n}\\binom{p}{k}\\binom{q}{n-k}=\\binom{p+q}{n}.$$ En déduire la valeur de $\\displaystyle\\sum_{k=0}^{n}\\binom{n}{k}^2$.",
+   "indication": "Dans le produit de polynômes, comparer le coefficient de $X^n$ obtenu avant et après regroupement. Pour la déduction, choisir convenablement $p$ et $q$ et utiliser la symétrie des coefficients binomiaux."
+  },
+  {
+   "num": "1.13",
+   "titre": "Racines cubiques",
+   "etoiles": 4,
+   "enonce": "On pose $$x:=\\left(2+\\frac{10}{\\sqrt{27}}\\right)^{1/3}+\\left(2-\\frac{10}{\\sqrt{27}}\\right)^{1/3}.$$ Montrer que $x^3-2x$ est un entier.",
+   "indication": "Nommer séparément les deux racines cubiques, calculer leur produit, puis développer le cube de leur somme sans chercher à évaluer chacune d'elles."
+  },
+  {
+   "num": "1.14",
+   "titre": "Système 3×3",
+   "etoiles": 2,
+   "enonce": "Résoudre le système linéaire d'inconnue $(x,y,z)\\in\\mathbb{R}^3$ : $$\\begin{cases}x+2y=0\\\\-2x+y+z=2\\\\-x-y+2z=3\\end{cases}$$",
+   "indication": "Écrire la matrice augmentée et utiliser la première équation comme pivot pour éliminer $x$ des deux autres lignes."
+  },
+  {
+   "num": "1.15",
+   "titre": "Système surdéterminé",
+   "etoiles": 2,
+   "enonce": "Résoudre le système linéaire d'inconnue $(x,y)\\in\\mathbb{R}^2$ : $$\\begin{cases}x+y=0\\\\2x+y=1\\\\x+2y=-1\\end{cases}$$",
+   "indication": "Échelonner le système en conservant les trois équations : la dernière ligne obtenue doit être interprétée comme une condition de compatibilité."
+  },
+  {
+   "num": "1.16",
+   "titre": "Système à quatre inconnues",
+   "etoiles": 3,
+   "enonce": "Résoudre le système linéaire d'inconnue $(x,y,z,t)\\in\\mathbb{R}^4$ : $$\\begin{cases}x-2y+z+t=-2\\\\2x-y-z-t=-1\\\\x+y+z-2t=-8\\end{cases}$$",
+   "indication": "Choisir une inconnue comme paramètre, puis résoudre le système obtenu pour les trois autres inconnues. Vérifier enfin que la paramétrisation satisfait les trois équations."
+  },
+  {
+   "num": "1.17",
+   "titre": "Système avec paramètres libres",
+   "etoiles": 1,
+   "enonce": "Résoudre le système linéaire d'inconnue $(x,y,z,t)\\in\\mathbb{R}^4$ : $$\\begin{cases}x+2z+t=0\\\\y-z-2t=1\\end{cases}$$",
+   "indication": "Choisir $z$ et $t$ comme paramètres libres, puis isoler successivement $x$ et $y$."
+  },
+  {
+   "num": "1.18",
+   "titre": "Système à paramètre",
+   "etoiles": 3,
+   "enonce": "Soit $m\\in\\mathbb{R}$. Résoudre le système linéaire d'inconnue $(x,y)\\in\\mathbb{R}^2$ : $$\\begin{cases}mx+y=1\\\\x+my=1\\end{cases}$$",
+   "indication": "Ajouter puis soustraire les deux équations. Séparer les valeurs de $m$ qui empêchent une division avant de traiter le cas général."
+  },
+  {
+   "num": "1.19",
+   "titre": "Intersection droite-plan",
+   "etoiles": 5,
+   "enonce": "On se place dans l'espace muni d'un repère orthonormé direct. On fixe $m\\in\\mathbb{R}$. Déterminer l'intersection de la droite $\\mathcal{D}$ d'équations $\\begin{cases}mx+2y+3z=3\\\\(m-1)x+my+z=1\\end{cases}$ et du plan $\\mathcal{Q}$ d'équation $(m+1)x+my+(m-1)z=m-1$.",
+   "indication": "L'intersection cherchée est l'ensemble des solutions du système formé par les trois équations. Échelonner ce système sans diviser trop tôt par une expression dépendant de $m$, puis distinguer les valeurs exceptionnelles."
+  },
+  {
+   "num": "1.20",
+   "titre": "Système homogène à paramètre",
+   "etoiles": 4,
+   "enonce": "Soit $\\lambda\\in\\mathbb{R}$. Résoudre le système d'inconnue $(x,y,z)\\in\\mathbb{R}^3$ : $$\\begin{cases}(2+\\lambda)x+2y-z=0\\\\2x+(\\lambda-1)y+2z=0\\\\-x+2y+(2+\\lambda)z=0\\end{cases}$$",
+   "indication": "Soustraire la troisième équation à la première et factoriser la relation obtenue. Séparer la valeur de $\\lambda$ qui annule ce facteur ; dans l'autre cas, utiliser la relation entre $x$ et $z$ pour ramener le système à deux inconnues."
+  },
+  {
+   "num": "1.21",
+   "titre": "Système homogène à paramètre (bis)",
+   "etoiles": 5,
+   "enonce": "Soit $\\lambda\\in\\mathbb{R}$. Résoudre le système d'inconnue $(x,y,z)\\in\\mathbb{R}^3$ : $$\\begin{cases}(1+\\lambda)x+y+2z=0\\\\x+(3+\\lambda)y=0\\\\2x+\\lambda z=0\\end{cases}$$",
+   "indication": "Utiliser la deuxième équation pour éliminer $x$, puis éliminer $z$ entre les deux équations restantes. Factoriser le coefficient dépendant de $\\lambda$ obtenu avant de distinguer les valeurs qui l'annulent."
+  },
+  {
+   "num": "1.22",
+   "titre": "Système 4×4 à paramètre",
+   "etoiles": 4,
+   "enonce": "Soit $a\\in\\mathbb{R}$. Résoudre le système d'inconnue $(x,y,z,t)\\in\\mathbb{R}^4$ : $$\\begin{cases}x+y+z+t=0\\\\3x+ay+2z+t=a\\\\2x+2y+z+3t=0\\\\3x+5y-z+4t=5\\end{cases}$$",
+   "indication": "Commencer l'échelonnement avec des pivots indépendants de $a$. Lorsqu'un facteur dépendant de $a$ apparaît, ne pas le diviser avant d'avoir séparé les valeurs qui l'annulent."
+  },
+  {
+   "num": "1.23",
+   "titre": "Système de Vandermonde",
+   "etoiles": 5,
+   "enonce": "Soient $a,b,c$ trois réels deux à deux distincts. On considère le système d'inconnue $(x,y,z)\\in\\mathbb{R}^3$ : $$\\mathcal{S}:\\begin{cases}x+ay+a^2z=a^3\\\\x+by+b^2z=b^3\\\\x+cy+c^2z=c^3\\end{cases}$$",
+   "questions": [
+    {
+     "t": "Soit $(x,y,z)\\in\\mathbb{R}^3$. Montrer que $(x,y,z)$ est solution de $\\mathcal{S}$ si et seulement si $a,b,c$ sont les racines d'un polynôme à déterminer."
+    },
+    {
+     "t": "En déduire, avec peu de calculs, l'ensemble des solutions de $\\mathcal{S}$."
+    }
+   ],
+   "indication": "Ramener chaque équation à zéro et reconnaître l'évaluation, en $a$, $b$ et $c$, d'un même polynôme unitaire de degré 3. Utiliser ensuite le fait que ces trois nombres sont distincts pour factoriser ce polynôme sans résoudre le système par élimination."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Logique et récurrence",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Proposition, équivalence, prédicat",
+     "importance": 2,
+     "contenu": "- Proposition : phrase mathématique vraie ou fausse (tiers exclu).\n- $P\\iff Q$ : vraie ssi $P$ et $Q$ ont même valeur de vérité ; ce n'est **pas** « donc ».\n- Prédicat $P(x)$ : sa valeur de vérité dépend de variables ; prédicat sur $E$ si $x$ parcourt $E$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Principe de récurrence",
+     "importance": 2,
+     "contenu": "Si $E\\subset\\mathbb{N}$ contient $0$ et vérifie $n\\in E\\Rightarrow n+1\\in E$, alors $E=\\mathbb{N}$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Rédiger une récurrence",
+     "importance": 1,
+     "contenu": "1. « Pour tout $n\\in\\mathbb{N}$, notons $P(n)$ : … » (jamais de « $\\forall n$ » dans $P(n)$).\n2. Initialisation au plus petit rang utilisé dans l'hérédité.\n3. Hérédité : « Soit $n\\in\\mathbb{N}$. Supposons $P(n)$ vraie. Montrons $P(n+1)$. » (on ne suppose $P(n)$ que pour **ce** $n$).\n4. Conclusion par le principe de récurrence."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Variantes de récurrence",
+     "importance": 1,
+     "contenu": "- **Double** : $P(0)$, $P(1)$ et $[P(n)$ et $P(n+1)]\\Rightarrow P(n+2)$ (ex. Fibonacci).\n- **Forte** : $P(0)$ et $[\\forall k\\leqslant n,\\ P(k)]\\Rightarrow P(n+1)$ (ex. $u_{n+1}=\\sum_{k\\leqslant n}u_k$).\n- **Finie** : sur $[\\![0,N]\\!]$.\n- On peut initialiser à $n_0$ au lieu de $0$."
+    }
+   ]
+  },
+  {
+   "titre": "Sommes et produits",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Symboles $\\sum$ et $\\prod$",
+     "importance": 2,
+     "contenu": "$\\sum_{i\\in I}z_i$, $\\sum_{k=m}^nz_k$, $\\prod_{i\\in I}z_i$. Somme vide $=0$, produit vide $=1$. L'indice est **muet**. $\\sum_{i=m}^nz=(n-m+1)z$ et $\\prod_{i=m}^nz=z^{n-m+1}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Linéarité, découpage",
+     "importance": 2,
+     "contenu": "- $\\lambda\\sum z_i=\\sum\\lambda z_i$ ; $\\prod(\\lambda z_i)=\\lambda^{|I|}\\prod z_i$.\n- $\\sum(z_i+w_i)=\\sum z_i+\\sum w_i$ ; $\\prod(z_iw_i)=\\prod z_i\\prod w_i$.\n- Relation de Chasles : $I\\cap J=\\varnothing$ ⇒ $\\sum_{I\\cup J}=\\sum_I+\\sum_J$.\n**Attention** : $\\prod(z_i+w_i)\\neq\\prod z_i+\\prod w_i$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Changements d'indice",
+     "importance": 1,
+     "contenu": "- Décalage : $\\sum_{k=m}^nz_k=\\sum_{l=m-p}^{n-p}z_{l+p}$ (poser $l=k-p$, changer les bornes).\n- Renversement : $\\sum_{k=m}^nz_k=\\sum_{l=m}^nz_{m+n-l}$.\nEx. : $\\sum_{k=1}^n\\ln(n+1-k)=\\sum_{k=1}^n\\ln k$. Idem pour $\\prod$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Télescopage",
+     "importance": 1,
+     "contenu": "$\\sum_{k=m}^n(z_{k+1}-z_k)=z_{n+1}-z_m$ et $\\prod_{k=m}^n\\frac{z_{k+1}}{z_k}=\\frac{z_{n+1}}{z_m}$.\nEx. : $\\sum_{k=1}^n\\frac{1}{k(k+1)}=\\sum\\left(\\frac1k-\\frac{1}{k+1}\\right)=1-\\frac{1}{n+1}$ ; $\\prod_{k=1}^n\\left(1+\\frac1k\\right)=n+1$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Factorielle et coefficients binomiaux",
+     "importance": 2,
+     "contenu": "$0!=1$, $(n+1)!=(n+1)\\,n!$. Pour $0\\leqslant k\\leqslant n$ : $\\binom nk=\\frac{n!}{k!(n-k)!}=\\frac{n(n-1)\\cdots(n-k+1)}{k!}$ ; $\\binom nk=0$ si $k\\notin[\\![0,n]\\!]$. C'est un entier : le nombre de parties à $k$ éléments d'un ensemble à $n$ éléments."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Formules sur les binomiaux",
+     "importance": 1,
+     "contenu": "- Symétrie : $\\binom nk=\\binom{n}{n-k}$\n- Formule du pion : $k\\binom nk=n\\binom{n-1}{k-1}$\n- Pascal : $\\binom nk+\\binom{n}{k+1}=\\binom{n+1}{k+1}$"
+    },
+    {
+     "type": "Théorème",
+     "nom": "Binôme de Newton",
+     "importance": 1,
+     "contenu": "$(a+b)^n=\\sum_{k=0}^n\\binom nka^kb^{n-k}$ pour $a,b\\in\\mathbb{C}$. Ex. : $\\sum\\binom nk=2^n$, $\\sum(-1)^k\\binom nk=0$ ($n\\geqslant1$)."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Sommes remarquables",
+     "importance": 1,
+     "contenu": "$\\sum_{k=1}^nk=\\frac{n(n+1)}{2}$, $\\sum_{k=1}^nk^2=\\frac{n(n+1)(2n+1)}{6}$, $\\sum_{k=1}^nk^3=\\left(\\frac{n(n+1)}{2}\\right)^2$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Factorisation de $a^n-b^n$",
+     "importance": 1,
+     "contenu": "$a^n-b^n=(a-b)\\sum_{k=0}^{n-1}a^kb^{n-1-k}$. Ex. : $a^3-b^3=(a-b)(a^2+ab+b^2)$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Somme géométrique",
+     "importance": 1,
+     "contenu": "$\\sum_{k=0}^nq^k=\\frac{1-q^{n+1}}{1-q}$ si $q\\neq1$, $n+1$ si $q=1$. Plus généralement $\\sum_{k=m}^nq^k=q^m\\frac{1-q^{n-m+1}}{1-q}$ (premier terme × $\\frac{1-\\text{raison}^{\\text{nb termes}}}{1-\\text{raison}}$)."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Astuce $(1-z)\\times$ somme",
+     "importance": 2,
+     "contenu": "Pour $\\sum_{k=1}^nkz^k$ : calculer $(1-z)\\sum kz^k$, qui fait apparaître une somme géométrique par décalage d'indice."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Sommes doubles",
+     "importance": 1,
+     "contenu": "- Rectangle : $\\sum_{\\substack{m\\leqslant k\\leqslant n\\\\p\\leqslant l\\leqslant q}}z_{k,l}=\\sum_{k=m}^n\\sum_{l=p}^qz_{k,l}=\\sum_{l=p}^q\\sum_{k=m}^nz_{k,l}$.\n- Triangle : $\\sum_{1\\leqslant k\\leqslant l\\leqslant n}z_{k,l}=\\sum_{k=1}^n\\sum_{l=k}^nz_{k,l}=\\sum_{l=1}^n\\sum_{k=1}^lz_{k,l}$ (strict : $\\sum_{k=1}^{n-1}\\sum_{l=k+1}^n$).\n- $\\left(\\sum a_k\\right)\\left(\\sum b_l\\right)=\\sum_{k,l}a_kb_l$. Ex. : $\\sum_{1\\leqslant i,j\\leqslant n}ij=\\left(\\frac{n(n+1)}{2}\\right)^2$."
+    }
+   ]
+  },
+  {
+   "titre": "Systèmes linéaires",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Système linéaire",
+     "importance": 2,
+     "contenu": "$n$ équations $\\sum_ja_{i,j}x_j=b_i$, $p$ inconnues dans $\\mathbb{K}$. Homogène si tous les $b_i=0$ ; compatible s'il a au moins une solution."
+    },
+    {
+     "type": "Définition",
+     "nom": "Opérations élémentaires",
+     "importance": 2,
+     "contenu": "- Transvection $L_i\\leftarrow L_i+\\lambda L_j$ ($i\\neq j$)\n- Dilatation $L_i\\leftarrow\\lambda L_i$ avec $\\lambda\\neq0$\n- Échange $L_i\\leftrightarrow L_j$\nElles donnent un système **équivalent**."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Pivot de Gauss",
+     "importance": 1,
+     "contenu": "Choisir un pivot non nul (idéalement $1$), éliminer l'inconnue dans les autres lignes par transvections, recommencer sur le sous-système, puis remonter. Une ligne $0=c$ avec $c\\neq0$ : pas de solution ; $0=0$ : une inconnue devient paramètre. Avec paramètre $m$ : **discuter** quand un pivot dépend de $m$ (ne jamais diviser par une quantité qui peut être nulle)."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Formules de Cramer",
+     "importance": 2,
+     "contenu": "$\\begin{cases}ax+by=u\\\\cx+dy=v\\end{cases}$ a une unique solution ssi $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc\\neq0$, et alors $x=\\frac{ud-bv}{ad-bc}$, $y=\\frac{av-cu}{ad-bc}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Droites et plans",
+     "importance": 2,
+     "contenu": "Droite du plan : $ax+by=c$ avec $(a,b)\\neq(0,0)$, de vecteur normal $(a,b)$. Plan de l'espace : $ax+by+cz=d$, vecteur normal $(a,b,c)$. Intersections = résolution de systèmes."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Les 4 étapes d'une récurrence bien rédigée ?",
+   "v": "Hypothèse $P(n)$ (sans « $\\forall n$ »), initialisation, hérédité (on fixe $n$ et on suppose $P(n)$), conclusion."
+  },
+  {
+   "r": "$\\displaystyle\\sum_{k=1}^{n}k$, $\\displaystyle\\sum_{k=1}^{n}k^2$, $\\displaystyle\\sum_{k=1}^{n}k^3$ ?",
+   "v": "$\\dfrac{n(n+1)}{2}$, $\\dfrac{n(n+1)(2n+1)}{6}$, $\\left(\\dfrac{n(n+1)}{2}\\right)^2$"
+  },
+  {
+   "r": "$\\displaystyle\\sum_{k=m}^{n}q^k$ pour $q\\neq1$ ?",
+   "v": "$q^m\\dfrac{1-q^{n-m+1}}{1-q}$ (premier terme × $\\frac{1-q^{\\text{nb termes}}}{1-q}$)"
+  },
+  {
+   "r": "Factoriser $a^n-b^n$.",
+   "v": "$(a-b)\\displaystyle\\sum_{k=0}^{n-1}a^kb^{n-1-k}$"
+  },
+  {
+   "r": "Somme télescopique : $\\displaystyle\\sum_{k=m}^{n}(z_{k+1}-z_k)=$ ?",
+   "v": "$z_{n+1}-z_m$"
+  },
+  {
+   "r": "Simplifier $\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}$.",
+   "v": "$\\frac{1}{k(k+1)}=\\frac1k-\\frac1{k+1}$, donc la somme vaut $1-\\frac{1}{n+1}=\\frac{n}{n+1}$."
+  },
+  {
+   "r": "Formule du binôme de Newton.",
+   "v": "$(a+b)^n=\\displaystyle\\sum_{k=0}^{n}\\binom nk a^kb^{n-k}$"
+  },
+  {
+   "r": "Formule de Pascal ?",
+   "v": "$\\binom nk+\\binom n{k+1}=\\binom{n+1}{k+1}$"
+  },
+  {
+   "r": "Formule d'absorption (« sans nom ») pour $k\\binom nk$ ?",
+   "v": "$k\\binom nk=n\\binom{n-1}{k-1}$"
+  },
+  {
+   "r": "$\\displaystyle\\sum_{k=0}^{n}\\binom nk$ et $\\displaystyle\\sum_{k=0}^{n}(-1)^k\\binom nk$ ($n\\geqslant1$) ?",
+   "v": "$2^n$ et $0$ (binôme avec $(1+1)^n$ et $(1-1)^n$)."
+  },
+  {
+   "r": "Expression de $\\binom nk$ avec des factorielles ?",
+   "v": "$\\dfrac{n!}{k!\\,(n-k)!}$"
+  },
+  {
+   "r": "Changement d'indice « on part de la fin » dans $\\displaystyle\\sum_{k=m}^{n}z_k$ ?",
+   "v": "$\\displaystyle\\sum_{l=m}^{n}z_{m+n-l}$ (poser $l=m+n-k$)."
+  },
+  {
+   "r": "Sommation en triangle : $\\displaystyle\\sum_{1\\leqslant k\\leqslant l\\leqslant n}z_{k,l}=$ ?",
+   "v": "$\\displaystyle\\sum_{k=1}^{n}\\sum_{l=k}^{n}z_{k,l}=\\sum_{l=1}^{n}\\sum_{k=1}^{l}z_{k,l}$"
+  },
+  {
+   "r": "$\\displaystyle\\prod_{k=1}^{n}(2k)=$ ?",
+   "v": "$2^n\\,n!$"
+  },
+  {
+   "r": "Quelles sont les 3 opérations élémentaires sur les lignes d'un système ?",
+   "v": "$L_i\\leftarrow L_i+\\lambda L_j$ ($i\\neq j$), $L_i\\leftarrow\\lambda L_i$ ($\\lambda\\neq0$), $L_i\\leftrightarrow L_j$."
+  },
+  {
+   "r": "Système à paramètre : quel piège éviter ?",
+   "v": "Diviser par une expression du paramètre sans avoir traité séparément les valeurs qui l'annulent."
+  },
+  {
+   "r": "Formules de Cramer pour $\\begin{cases}ax+by=u\\\\cx+dy=v\\end{cases}$ ?",
+   "v": "Si $ad-bc\\neq0$ : $x=\\dfrac{ud-bv}{ad-bc}$, $y=\\dfrac{av-uc}{ad-bc}$."
+  },
+  {
+   "r": "Vecteur normal à la droite $ax+by=c$ ? au plan $ax+by+cz=d$ ?",
+   "v": "$(a,b)$ et $(a,b,c)$."
+  }
+ ]
+}

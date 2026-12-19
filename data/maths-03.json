@@ -1,0 +1,897 @@
+{
+ "id": "maths-03",
+ "matiere": "maths",
+ "ordre": 3,
+ "code": "3",
+ "titre": "Nombres complexes",
+ "exercices": [
+  {
+   "num": "3.1",
+   "titre": "Calculs algébriques",
+   "etoiles": 1,
+   "enonce": "On pose : $$a:=(3+i)(-13-2i)\\quad b:=i(i-3)^3\\quad c:=\\frac{2-3i}{8+5i}\\quad d:=\\frac{2}{i+1}-\\frac{3}{1-i}$$ $$e:=\\frac{1}{1+i}\\quad f:=-\\frac{4}{1+i\\sqrt3}\\quad g:=\\frac{(3+5i)^2}{1-2i}\\quad h:=\\left(\\frac{1+i}{1-2i}\\right)^2+\\frac{3+6i}{3-4i}$$",
+   "questions": [
+    {
+     "t": "Déterminer le conjugué de chaque nombre complexe."
+    },
+    {
+     "t": "Écrire chaque nombre complexe sous forme algébrique."
+    }
+   ],
+   "indication": "Le conjugué d'une somme, d'un produit ou d'un quotient est la somme, le produit ou le quotient des conjugués. Pour la forme algébrique, multiplier par le conjugué du dénominateur. Résultats : $a=-37-19i$, $b=-26-18i$, $c=-\\frac{1}{89}-\\frac{34}{89}i$, $d=-\\frac12-\\frac52i$, $e=\\frac12-\\frac12i$, $f=-1+i\\sqrt3$, $g=-\\frac{76}{5}-\\frac25i$, $h=-\\frac{23}{25}+\\frac{24}{25}i$."
+  },
+  {
+   "num": "3.2",
+   "titre": "Formes algébriques",
+   "etoiles": 2,
+   "enonce": "Déterminer la forme algébrique des nombres complexes suivants :",
+   "questions": [
+    {
+     "t": "$z=\\dfrac{i-1}{1+i}$"
+    },
+    {
+     "t": "$u=\\left(\\dfrac{1+i}{2-i}\\right)^2+\\dfrac{1-7i}{4+3i}$"
+    },
+    {
+     "t": "$v=\\dfrac{2+5i}{1-i}+\\dfrac{2-5i}{1+i}$"
+    },
+    {
+     "t": "$w=\\dfrac{1}{1+\\frac2i}$"
+    }
+   ],
+   "indication": "Rendre les dénominateurs réels avant de développer. Pour $v$, remarquer que les deux termes sont conjugués. Pour $w$, simplifier d'abord le quotient situé au dénominateur."
+  },
+  {
+   "num": "3.3",
+   "titre": "Ensembles de points",
+   "etoiles": 2,
+   "enonce": "Déterminer l'ensemble des nombres complexes $z\\in\\mathbb{C}\\setminus\\{2\\}$ tels que :",
+   "questions": [
+    {
+     "t": "$\\left|\\dfrac{z+1}{z-2}\\right|=\\sqrt2$"
+    },
+    {
+     "t": "$\\mathrm{Re}\\left(\\dfrac{z+1}{z-2}\\right)=1$"
+    }
+   ],
+   "indication": "Écrire $z=x+iy$ avec $(x,y)\\in\\mathbb{R}^2$. Pour la première condition, élever les modules au carré ; pour la seconde, rendre le dénominateur réel. Conserver la condition $z\\neq2$."
+  },
+  {
+   "num": "3.4",
+   "titre": "Un quotient réel",
+   "etoiles": 2,
+   "enonce": "Soit $(u,v)\\in\\mathbb{U}^2$ tel que $uv\\neq-1$. On pose $z:=\\dfrac{u+v}{1+uv}$. Montrer que $z$ est réel.",
+   "indication": "Calculer $\\overline z$ en utilisant $\\overline u=1/u$ et $\\overline v=1/v$, et montrer que $\\overline z=z$."
+  },
+  {
+   "num": "3.5",
+   "titre": "Un quotient imaginaire pur",
+   "etoiles": 2,
+   "enonce": "Soit $z\\in\\mathbb{U}$ tel que $z\\neq1$. Montrer que $\\dfrac{z+1}{z-1}\\in i\\mathbb{R}$.",
+   "indication": "Calculer le conjugué du quotient et le comparer à son opposé, en utilisant $\\overline z=1/z$."
+  },
+  {
+   "num": "3.6",
+   "titre": "Égalité de modules",
+   "etoiles": 2,
+   "enonce": "Soit $(a,b)\\in(\\mathbb{C}^*)^2$. Montrer que $$\\left|\\frac{a}{|a|^2}-\\frac{b}{|b|^2}\\right|=\\frac{|a-b|}{|a|\\,|b|}.$$",
+   "indication": "Utiliser $\\frac{a}{|a|^2}=\\frac{1}{\\overline a}$, puis réduire au même dénominateur."
+  },
+  {
+   "num": "3.7",
+   "titre": "Modules sur le cercle unité",
+   "etoiles": 3,
+   "enonce": "Soit $(u,v,w)\\in\\mathbb{U}^3$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\left|\\frac1u+\\frac1v+\\frac1w\\right|=|u+v+w|$."
+    },
+    {
+     "t": "En déduire que $|uv+uw+vw|=|u+v+w|$."
+    }
+   ],
+   "indication": "Remplacer les inverses par les conjugués. Pour la seconde question, faire apparaître le facteur $uvw$."
+  },
+  {
+   "num": "3.8",
+   "titre": "Équation avec conjugué",
+   "etoiles": 3,
+   "enonce": "Résoudre l'équation $\\overline z(z-1)=z^2(\\overline z-1)$, d'inconnue $z\\in\\mathbb{C}$.",
+   "indication": "Écrire $z=x+iy$, puis identifier parties réelle et imaginaire. Factoriser les relations obtenues et distinguer les cas."
+  },
+  {
+   "num": "3.12",
+   "titre": "Puissances",
+   "etoiles": 2,
+   "enonce": "Soient $\\theta\\in\\mathbb{R}$ et $n\\in\\mathbb{N}$. On pose $x:=1+i\\tan(\\theta)$ si $\\theta\\not\\equiv\\frac\\pi2\\ [\\pi]$ et $y:=1-\\cos(\\theta)+i\\sin(\\theta)$. Calculer $x^n$ et $y^n$ sous forme algébrique.",
+   "indication": "Écrire $x=\\frac{e^{i\\theta}}{\\cos\\theta}$ et factoriser $y$ par l'angle moitié, puis appliquer la formule de Moivre."
+  },
+  {
+   "num": "3.13",
+   "titre": "Formes trigonométriques",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Mettre sous forme trigonométrique : $z_1=3+\\sqrt3i$, $z_2=4+4i$, $z_3=2i$, $z_4=-5$."
+    },
+    {
+     "t": "Mettre $\\dfrac{1-i}{1-i\\sqrt3}$ sous forme trigonométrique. En déduire $\\cos\\left(\\frac{\\pi}{12}\\right)$ et $\\sin\\left(\\frac{\\pi}{12}\\right)$."
+    }
+   ],
+   "indication": "Calculer les modules, puis reconnaître des angles usuels. Pour la dernière question, comparer les formes algébrique et trigonométrique du quotient."
+  },
+  {
+   "num": "3.14",
+   "titre": "Grandes puissances",
+   "etoiles": 2,
+   "enonce": "Mettre sous forme algébrique :",
+   "questions": [
+    {
+     "t": "$z_1=\\left(\\sqrt3-i\\right)^7$"
+    },
+    {
+     "t": "$z_2=\\left(1+i\\sqrt3\\right)^{1000}$"
+    }
+   ],
+   "indication": "Mettre les bases sous forme trigonométrique, appliquer la formule de Moivre et réduire les angles modulo $2\\pi$."
+  },
+  {
+   "num": "3.15",
+   "titre": "(1+i)ⁿ réel",
+   "etoiles": 2,
+   "enonce": "Déterminer tous les entiers naturels $n$ tels que $(1+i)^n$ soit réel.",
+   "indication": "Écrire $1+i=\\sqrt2e^{i\\pi/4}$ : un complexe non nul est réel ssi l'un de ses arguments est $\\equiv0\\ [\\pi]$."
+  },
+  {
+   "num": "3.16",
+   "titre": "Modules et arguments",
+   "etoiles": 2,
+   "enonce": "Soient $z$ de module 1 et $\\theta$ un argument de $z$. On pose $a:=iz$, $b:=1-i\\overline z$ et $c:=1+z+z^2$. Calculer le module de $a$, $b$, $c$ et, pour ceux qui sont non nuls, un argument.",
+   "indication": "Écrire $z=e^{i\\theta}$ et factoriser les sommes d'exponentielles (angle moitié). Examiner le signe des facteurs réels avant de déterminer un argument."
+  },
+  {
+   "num": "3.17",
+   "titre": "Caractérisation des réels",
+   "etoiles": 2,
+   "enonce": "Soit $z\\in\\mathbb{C}$. Montrer que $|z-i|=|z+i|$ si et seulement si $z\\in\\mathbb{R}$.",
+   "indication": "Comparer les carrés des deux modules en utilisant la forme algébrique de $z$."
+  },
+  {
+   "num": "3.18",
+   "titre": "Module et argument d'un quotient",
+   "etoiles": 3,
+   "enonce": "Soit $\\theta\\in]-\\pi,0[\\cup]0,\\pi[$. Calculer le module et un argument de $\\dfrac{1+\\cos(\\theta)+i\\sin(\\theta)}{1-\\cos(\\theta)-i\\sin(\\theta)}$.",
+   "indication": "Écrire numérateur et dénominateur avec $e^{\\pm i\\theta}$ et factoriser par l'angle moitié. Examiner le signe du facteur réel obtenu avant de choisir un argument."
+  },
+  {
+   "num": "3.19",
+   "titre": "Équations en forme exponentielle",
+   "etoiles": 3,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $z\\in\\mathbb{C}$ :",
+   "questions": [
+    {
+     "t": "$\\overline z=jz^2$"
+    },
+    {
+     "t": "$z^3=-16\\overline z^7$"
+    }
+   ],
+   "indication": "Traiter séparément $z=0$, puis écrire $z=\\rho e^{i\\theta}$ avec $\\rho>0$ et comparer modules et arguments."
+  },
+  {
+   "num": "3.20",
+   "titre": "Re(z³) = Im(z³)",
+   "etoiles": 3,
+   "enonce": "Résoudre l'équation $\\mathrm{Re}(z^3)=\\mathrm{Im}(z^3)$, d'inconnue $z\\in\\mathbb{C}$, puis décrire géométriquement l'ensemble des solutions.",
+   "indication": "Traiter $z=0$, puis écrire $z=\\rho e^{i\\theta}$ : la condition porte sur $\\cos(3\\theta)$ et $\\sin(3\\theta)$."
+  },
+  {
+   "num": "3.21",
+   "titre": "z³ ∈ ]−∞, 8]",
+   "etoiles": 3,
+   "enonce": "Déterminer l'ensemble des $z\\in\\mathbb{C}$ tels que $z^3\\in]-\\infty,8]$, puis décrire géométriquement cet ensemble.",
+   "indication": "Traiter $z=0$, puis imposer que $z^3$ soit réel à l'aide d'un argument. Distinguer ensuite les deux signes possibles de $z^3$."
+  },
+  {
+   "num": "3.23",
+   "titre": "Linéarisation",
+   "etoiles": 2,
+   "enonce": "Linéariser les fonctions suivantes, définies sur $\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$x\\mapsto\\sin^3(x)$"
+    },
+    {
+     "t": "$x\\mapsto\\sin^3(2x)\\cos(3x)$"
+    }
+   ],
+   "indication": "Utiliser les formules d'Euler, développer avec le binôme, puis regrouper les exponentielles opposées. Pour la seconde, partir de la première puis transformer les produits."
+  },
+  {
+   "num": "3.24",
+   "titre": "cos(5x) et cos(π/5)",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Linéariser $x\\mapsto\\cos^3(x)\\sin^2(x)$ et $x\\mapsto\\cos^5(x)$."
+    },
+    {
+     "t": "Exprimer $x\\mapsto\\cos(5x)$ en fonction de $\\cos$."
+    },
+    {
+     "t": "En déduire une expression de $\\cos^2\\left(\\frac{\\pi}{10}\\right)$, puis de $\\cos\\left(\\frac\\pi5\\right)$."
+    },
+    {
+     "t": "Soit $x\\notin\\pi\\mathbb{Z}$. Exprimer $\\dfrac{\\sin(5x)}{\\sin(x)}$ en fonction de $\\cos(x)$."
+    }
+   ],
+   "indication": "Résultats : $\\cos^5x=\\frac{1}{16}(10\\cos x+5\\cos3x+\\cos5x)$ ; $\\cos5x=16\\cos^5x-20\\cos^3x+5\\cos x$ (Moivre + binôme, partie réelle) ; appliquer en $x=\\frac\\pi{10}$ puis duplication ; $\\frac{\\sin5x}{\\sin x}=16\\cos^4x-12\\cos^2x+1$."
+  },
+  {
+   "num": "3.25",
+   "titre": "Majoration d'une somme géométrique",
+   "etoiles": 3,
+   "enonce": "Soient $z\\in\\mathbb{C}$ tel que $|z|\\neq1$ et $n\\in\\mathbb{N}^*$. Montrer que $\\left|\\dfrac{1-z^n}{1-z}\\right|\\leqslant\\dfrac{1-|z|^n}{1-|z|}$.",
+   "indication": "Reconnaître des sommes géométriques des deux côtés, puis appliquer l'inégalité triangulaire."
+  },
+  {
+   "num": "3.26",
+   "titre": "Somme de cosinus",
+   "etoiles": 3,
+   "enonce": "Soient $n\\in\\mathbb{N}$ et $(\\alpha,\\beta)\\in\\mathbb{R}^2$. Calculer $\\displaystyle\\sum_{k=1}^{n}\\cos(k\\alpha+\\beta)$.",
+   "indication": "Prendre la partie réelle de $e^{i\\beta}\\sum e^{ik\\alpha}$. Traiter à part le cas où la raison vaut 1, puis factoriser par l'angle moitié."
+  },
+  {
+   "num": "3.27",
+   "titre": "Somme de modules",
+   "etoiles": 3,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Calculer $\\displaystyle\\sum_{k=0}^{n-1}\\left|e^{\\frac{2ik\\pi}{n}}-1\\right|$.",
+   "indication": "Factoriser par l'angle moitié : $|e^{i\\theta}-1|=2|\\sin\\frac\\theta2|$. On trouve $2\\,\\mathrm{cotan}\\left(\\frac{\\pi}{2n}\\right)$."
+  },
+  {
+   "num": "3.28",
+   "titre": "Sommes binomiales trigonométriques",
+   "etoiles": 3,
+   "enonce": "Soient $x\\in\\mathbb{R}$ et $n\\in\\mathbb{N}^*$.",
+   "questions": [
+    {
+     "t": "Simplifier $C_n(x):=\\displaystyle\\sum_{k=0}^{n}\\binom nk\\cos(kx)$, $S_n(x):=\\displaystyle\\sum_{k=0}^{n}\\binom nk\\sin(kx)$ et $D_n(x):=\\displaystyle\\sum_{k=0}^{n}(-1)^k2^{-k}\\cos(kx)$."
+    },
+    {
+     "t": "On pose $\\omega:=e^{2i\\pi/n}$. Simplifier $\\displaystyle\\sum_{k=0}^{n-1}(-1)^k\\omega^k$."
+    }
+   ],
+   "indication": "$C_n+iS_n=(1+e^{ix})^n$, puis angle moitié : $C_n=2^n\\cos^n\\frac x2\\cos\\frac{nx}{2}$. $D_n$ est la partie réelle d'une somme géométrique de raison $-\\frac{e^{ix}}{2}$."
+  },
+  {
+   "num": "3.30",
+   "titre": "Équation exp(z) = √3 − i",
+   "etoiles": 1,
+   "enonce": "Résoudre l'équation $\\exp(z)=\\sqrt3-i$, d'inconnue $z\\in\\mathbb{C}$.",
+   "indication": "Appliquer le cours : les solutions de $e^z=a$ sont $\\ln|a|+i\\,\\mathrm{Arg}(a)+2ik\\pi$."
+  },
+  {
+   "num": "3.31",
+   "titre": "Équations exponentielles",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $z\\in\\mathbb{C}$ :",
+   "questions": [
+    {
+     "t": "$e^z=i$"
+    },
+    {
+     "t": "$e^{i\\pi z}=1-i$"
+    },
+    {
+     "t": "$e^z=\\sqrt3+3i$"
+    },
+    {
+     "t": "$e^z=0$"
+    }
+   ],
+   "indication": "Utiliser modules et arguments des seconds membres non nuls. Pour la deuxième, résoudre d'abord en $i\\pi z$ ; pour la dernière, regarder le module d'une exponentielle."
+  },
+  {
+   "num": "3.32",
+   "titre": "eᶻ + e⁻ᶻ = 2i",
+   "etoiles": 3,
+   "enonce": "Résoudre l'équation $e^z+e^{-z}=2i$, d'inconnue $z\\in\\mathbb{C}$.",
+   "indication": "Poser $u=e^z$ (avec $u\\neq0$), résoudre l'équation du second degré obtenue, puis revenir à $z$."
+  },
+  {
+   "num": "3.33",
+   "titre": "Identité du parallélogramme",
+   "etoiles": 1,
+   "enonce": "Soit $(z,w)\\in\\mathbb{C}^2$.",
+   "questions": [
+    {
+     "t": "Montrer que $|z+w|^2+|z-w|^2=2\\left(|z|^2+|w|^2\\right)$."
+    },
+    {
+     "t": "En déduire que $|z|+|w|\\leqslant|z+w|+|z-w|$."
+    }
+   ],
+   "indication": "Écrire chaque module au carré sous la forme $u\\overline u$ et développer. Pour 2, comparer les carrés en utilisant $(|z|-|w|)^2\\geqslant0$."
+  },
+  {
+   "num": "3.34",
+   "titre": "Inégalité de modules",
+   "etoiles": 2,
+   "enonce": "Soit $(a,b)\\in\\mathbb{C}^2$. Établir que $|a-b|^2\\leqslant\\left(1+|a|^2\\right)\\left(1+|b|^2\\right)$.",
+   "indication": "Développer la différence entre le membre de droite et celui de gauche et l'écrire comme le carré d'un module."
+  },
+  {
+   "num": "3.35",
+   "titre": "Inégalité sur le cercle unité",
+   "etoiles": 2,
+   "enonce": "Soit $(a,b,c,d)\\in\\mathbb{U}^4$. Montrer que $|ab-cd|\\leqslant|a-c|+|b-d|$.",
+   "indication": "Ajouter et retrancher $bc$, puis appliquer l'inégalité triangulaire en utilisant $|b|=|c|=1$."
+  },
+  {
+   "num": "3.36",
+   "titre": "Inégalité dans le disque unité",
+   "etoiles": 3,
+   "enonce": "Soit $(a,b)\\in(\\mathbb{C}^*)^2$ tel que $|a|<1$ et $|b|<1$. Montrer que $|a-b|<|1-\\overline ab|$.",
+   "indication": "Comparer les carrés des deux modules et factoriser leur différence en $(1-|a|^2)(1-|b|^2)$."
+  },
+  {
+   "num": "3.37",
+   "titre": "Majoration et cas d'égalité",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $z\\in\\mathbb{C}$ tel que $|z|\\leqslant1$. Montrer que $|z^3+2iz|\\leqslant3$."
+    },
+    {
+     "t": "Déterminer les nombres complexes pour lesquels il y a égalité."
+    }
+   ],
+   "indication": "Factoriser par $z$ et appliquer l'inégalité triangulaire. Pour l'égalité, examiner tous les cas d'égalité des majorations utilisées."
+  },
+  {
+   "num": "3.38",
+   "titre": "Encadrement d'une distance",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $z\\in\\mathbb{C}$ tel que $|z-(1+i)|\\leqslant1$. Montrer que $\\sqrt{10}-1\\leqslant|z-4|\\leqslant\\sqrt{10}+1$."
+    },
+    {
+     "t": "Interpréter géométriquement cette double inégalité."
+    }
+   ],
+   "indication": "Écrire $z-4=(z-(1+i))+(-3+i)$ et appliquer les inégalités triangulaires, puis interpréter les modules comme des distances."
+  },
+  {
+   "num": "3.39",
+   "titre": "Racines carrées",
+   "etoiles": 1,
+   "enonce": "Calculer les racines carrées de $2+3i$ et $-5+6i$.",
+   "indication": "Poser $w=x+iy$ et utiliser $x^2-y^2=a$, $x^2+y^2=|z|$, $2xy=b$ (signe de $xy$). Résultat : $\\pm\\left(\\sqrt{\\frac{\\sqrt{13}+2}{2}}+i\\sqrt{\\frac{\\sqrt{13}-2}{2}}\\right)$ et $\\pm\\left(\\sqrt{\\frac{\\sqrt{61}-5}{2}}+i\\sqrt{\\frac{\\sqrt{61}+5}{2}}\\right)$."
+  },
+  {
+   "num": "3.40",
+   "titre": "Équations du second degré",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $z\\in\\mathbb{C}$ :",
+   "questions": [
+    {
+     "t": "$2z^2-(1+5i)z-2(1-i)=0$"
+    },
+    {
+     "t": "$z^2-2iz-1+2i=0$"
+    },
+    {
+     "t": "$z^2-az+a^2=0$, où $a\\in\\mathbb{C}$"
+    }
+   ],
+   "indication": "Calculer $\\Delta$ puis une racine carrée $\\delta$ de $\\Delta$. Résultats : $\\left\\{\\frac{1+i}{2},2i\\right\\}$ ; $\\{1,-1+2i\\}$ ; $\\left\\{\\frac a2(1+i\\sqrt3),\\frac a2(1-i\\sqrt3)\\right\\}$."
+  },
+  {
+   "num": "3.41",
+   "titre": "Équations polynomiales",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations suivantes :",
+   "questions": [
+    {
+     "t": "$z^4-2z^2-2=0$, d'inconnue $z\\in\\mathbb{C}$"
+    },
+    {
+     "t": "$2z^3+2z^2+5z-9=0$, d'inconnue $z\\in\\mathbb{C}$"
+    },
+    {
+     "t": "$6+8i-2(2+i)x+x^2=0$, d'inconnue $x\\in\\mathbb{C}$"
+    },
+    {
+     "t": "$ix^2+(4i-3)x+i-5=0$, d'inconnue $x\\in\\mathbb{C}$"
+    }
+   ],
+   "indication": "1 : poser $Z=z^2$. 2 : chercher une racine évidente puis factoriser. Résultats : $\\{\\pm\\sqrt{1+\\sqrt3},\\pm i\\sqrt{\\sqrt3-1}\\}$ ; $\\{1,\\frac{-2\\pm i\\sqrt{14}}{2}\\}$ ; $\\{3-i,1+3i\\}$ ; $\\{-1-i,-3-2i\\}$."
+  },
+  {
+   "num": "3.42",
+   "titre": "Somme et produit",
+   "etoiles": 2,
+   "enonce": "Résoudre les systèmes suivants :",
+   "questions": [
+    {
+     "t": "$\\begin{cases}x+y=2\\\\xy=3\\end{cases}$, d'inconnue $(x,y)\\in\\mathbb{C}^2$"
+    },
+    {
+     "t": "$\\begin{cases}x+y=2\\\\x^2+y^2=3\\end{cases}$, d'inconnue $(x,y)\\in\\mathbb{C}^2$"
+    },
+    {
+     "t": "$\\begin{cases}x+y=2\\\\\\frac1x+\\frac1y=1\\end{cases}$, d'inconnue $(x,y)\\in(\\mathbb{C}^*)^2$"
+    },
+    {
+     "t": "$\\begin{cases}x+y=3i\\\\xy=-1-3i\\end{cases}$, d'inconnue $(x,y)\\in\\mathbb{C}^2$"
+    }
+   ],
+   "indication": "$x$ et $y$ sont les racines de $X^2-sX+p$ où $s=x+y$ et $p=xy$. Ramener chaque système à la donnée de $s$ et $p$."
+  },
+  {
+   "num": "3.43",
+   "titre": "Second degré à paramètre",
+   "etoiles": 3,
+   "enonce": "Soit $a\\in\\mathbb{C}$. Résoudre l'équation $2(1+i)z^2+2(a+i)z+ia(1-i)=0$, d'inconnue $z\\in\\mathbb{C}$.",
+   "indication": "Calculer le discriminant et reconnaître un carré. Résultat : $\\left\\{-\\frac{1+i}{2},-\\frac{a(1-i)}{2}\\right\\}$ (confondues ssi $a=i$)."
+  },
+  {
+   "num": "3.45",
+   "titre": "Racines cinquièmes",
+   "etoiles": 2,
+   "enonce": "Calculer les racines cinquièmes de $j$ et de $\\dfrac{2\\sqrt2}{1-i}$.",
+   "indication": "Écrire chaque nombre sous forme exponentielle puis appliquer le cours : les racines $n$-ièmes de $\\rho e^{i\\theta}$ sont $\\sqrt[n]\\rho\\,e^{i(\\frac\\theta n+\\frac{2k\\pi}{n})}$."
+  },
+  {
+   "num": "3.46",
+   "titre": "Équations zⁿ = a",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $z\\in\\mathbb{C}$ :",
+   "questions": [
+    {
+     "t": "$(z+i)^3=8i$"
+    },
+    {
+     "t": "$(z+2)^4=4\\sqrt2(1+i)$"
+    },
+    {
+     "t": "$z^6-1=i$"
+    }
+   ],
+   "indication": "Poser $Z=z+i$ (resp. $z+2$), mettre le second membre sous forme exponentielle et chercher ses racines $n$-ièmes."
+  },
+  {
+   "num": "3.47",
+   "titre": "Équations avec un entier n",
+   "etoiles": 3,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Résoudre, d'inconnue $z\\in\\mathbb{C}$ :",
+   "questions": [
+    {
+     "t": "$(z+1)^n=(z-1)^n$"
+    },
+    {
+     "t": "$z^n+1=0$"
+    },
+    {
+     "t": "$z^n=\\overline z$"
+    }
+   ],
+   "indication": "1 : se ramener à $\\left(\\frac{z+1}{z-1}\\right)^n=1$ puis angle moitié ; solutions $-i\\,\\mathrm{cotan}\\frac{k\\pi}{n}$, $k\\in[\\![1,n-1]\\!]$. 3 : passer aux modules, puis multiplier par $z$."
+  },
+  {
+   "num": "3.48",
+   "titre": "Racines septièmes",
+   "etoiles": 3,
+   "enonce": "On pose $u:=e^{2i\\pi/7}$, $A:=u+u^2+u^4$ et $B:=u^3+u^5+u^6$.",
+   "questions": [
+    {
+     "t": "Calculer $A+B$ et $AB$."
+    },
+    {
+     "t": "En déduire $A$ et $B$."
+    }
+   ],
+   "indication": "Utiliser $1+u+\\dots+u^6=0$ et réduire les exposants modulo 7. $A$ et $B$ sont racines d'un trinôme ; examiner le signe de leurs parties imaginaires pour les distinguer."
+  },
+  {
+   "num": "3.49",
+   "titre": "Cercle unité et racines de l'unité",
+   "etoiles": 3,
+   "enonce": "Est-il vrai que tout nombre complexe de module 1 est une racine $n$-ième de l'unité, pour un certain entier $n\\geqslant1$ ?",
+   "indication": "Considérer $a:=e^{i\\pi\\sqrt2}$."
+  },
+  {
+   "num": "3.50",
+   "titre": "Équations diverses",
+   "etoiles": 3,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $z\\in\\mathbb{C}$ :",
+   "questions": [
+    {
+     "t": "$32(z-1)^5-(z+1)^5=0$"
+    },
+    {
+     "t": "$z^2-\\overline z+2=0$"
+    }
+   ],
+   "indication": "1 : se ramener à une racine cinquième de l'unité (attention au dénominateur). 2 : forme algébrique, puis égaler parties réelle et imaginaire."
+  },
+  {
+   "num": "3.55",
+   "titre": "Alignement de z, z², z⁴",
+   "etoiles": 3,
+   "enonce": "Déterminer l'ensemble des points d'affixe $z$ tels que les points d'affixes $z$, $z^2$ et $z^4$ soient alignés.",
+   "indication": "Traiter les cas où des points sont égaux, puis utiliser le critère $\\frac{z^4-z}{z^2-z}\\in\\mathbb{R}$, à factoriser avant de passer à la forme algébrique."
+  },
+  {
+   "num": "3.59",
+   "titre": "Sommets d'un carré",
+   "etoiles": 2,
+   "enonce": "Deux sommets opposés d'un carré ont pour affixes $a$ et $b$. Déterminer les affixes des deux autres sommets.",
+   "indication": "Déterminer le centre du carré, puis utiliser la rotation de ce centre et d'angle $\\pm\\frac\\pi2$."
+  },
+  {
+   "num": "3.60",
+   "titre": "Alignement et angle droit",
+   "etoiles": 3,
+   "enonce": "Déterminer une CNS sur $z\\in\\mathbb{C}$ pour que :",
+   "questions": [
+    {
+     "t": "$1$, $z$ et $z^2$ soient les affixes de trois points alignés ;"
+    },
+    {
+     "t": "$1+i$, $z+i$ et $1+iz$ soient les affixes de trois points alignés ;"
+    },
+    {
+     "t": "$z$, $z^2$ et $z^3$ soient les affixes des sommets d'un triangle rectangle en $z^2$."
+    }
+   ],
+   "indication": "Écrire les affixes des vecteurs issus d'un même sommet et utiliser un quotient réel (alignement) ou imaginaire pur (orthogonalité). Traiter les points confondus avant toute division."
+  },
+  {
+   "num": "3.61",
+   "titre": "Alignement de j, z, jz",
+   "etoiles": 3,
+   "enonce": "Soit $z\\in\\mathbb{C}$. Montrer que les points d'affixes $j$, $z$ et $jz$ sont alignés si et seulement si $z$ appartient au cercle de centre $-j^2$ et de rayon 1.",
+   "indication": "Traiter le cas où deux points sont confondus, traduire l'alignement par un quotient réel, l'égaler à son conjugué et utiliser $1+j+j^2=0$."
+  },
+  {
+   "num": "3.62",
+   "titre": "Alignement de z, z², 1/z",
+   "etoiles": 3,
+   "enonce": "Déterminer les $z\\in\\mathbb{C}\\setminus\\{0,1\\}$ tels que les points d'affixes $z$, $z^2$ et $\\frac1z$ soient alignés.",
+   "indication": "Examiner d'abord les cas où des points sont confondus, simplifier le quotient du critère d'alignement, puis passer à la forme algébrique."
+  },
+  {
+   "num": "3.63",
+   "titre": "Similitudes directes",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Caractériser géométriquement : a) $f:z\\mapsto(1+i\\sqrt3)z-i\\sqrt3$ ; b) $f:z\\mapsto(1+i\\tan\\alpha)z+2(1-i)$, où $\\alpha\\in\\left[0,\\frac\\pi2\\right[$."
+    },
+    {
+     "t": "Soient $t$ la translation de vecteur d'affixe $-1$ et $r$ la rotation de centre $O$ et d'angle $\\frac\\pi2$. Caractériser $f=t\\circ r\\circ t$ et $g=r\\circ t\\circ r$."
+    }
+   ],
+   "indication": "Écrire chaque transformation $z\\mapsto az+b$. Si $a\\neq1$, chercher le point fixe $\\frac{b}{1-a}$, puis lire le rapport $|a|$ et l'angle $\\arg a$."
+  },
+  {
+   "num": "3.64",
+   "titre": "Triangle équilatéral direct",
+   "etoiles": 3,
+   "enonce": "Soient $A$, $B$, $C$ d'affixes $a$, $b$, $c$. Montrer que $ABC$ est équilatéral direct si et seulement si $a+bj+cj^2=0$.",
+   "indication": "Utiliser $1+j+j^2=0$ pour faire apparaître $b-a$ et $c-a$, puis reconnaître une rotation d'angle $\\frac\\pi3$."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Logique",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Négation, ou, et",
+     "importance": 2,
+     "contenu": "$\\neg P$ vraie ssi $P$ fausse. « $P$ ou $Q$ » est **inclusif** (vrai si les deux sont vrais). « $P$ et $Q$ » vrai ssi les deux le sont."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Tiers exclu, Morgan, distributivité",
+     "importance": 2,
+     "contenu": "- $P$ ou $\\neg P$ (base du raisonnement par l'absurde, ex. $\\sqrt2\\notin\\mathbb{Q}$).\n- $\\neg(P$ ou $Q)\\iff(\\neg P$ et $\\neg Q)$ ; $\\neg(P$ et $Q)\\iff(\\neg P$ ou $\\neg Q)$.\n- $P$ et $(Q$ ou $R)\\iff(P$ et $Q)$ ou $(P$ et $R)$, et l'inverse.\nEx. : $\\neg(2\\leqslant x<5)\\iff x<2$ ou $x\\geqslant5$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Implication",
+     "importance": 2,
+     "contenu": "$(P\\Rightarrow Q)\\iff(\\neg P$ ou $Q)$ ; fausse seulement si $P$ vraie et $Q$ fausse. $P$ est une condition **suffisante** pour $Q$, $Q$ une condition **nécessaire** pour $P$. On n'inverse pas le sens des implications."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Manipuler l'implication",
+     "importance": 1,
+     "contenu": "- $\\neg(P\\Rightarrow Q)\\iff(P$ et $\\neg Q)$.\n- Contraposée : $(P\\Rightarrow Q)\\iff(\\neg Q\\Rightarrow\\neg P)$ (ex. $n^2$ pair ⇒ $n$ pair).\n- $(P$ ou $Q)\\iff(\\neg P\\Rightarrow Q)$ : pour montrer un « ou », supposer l'un faux.\n- Double implication : $(P\\Rightarrow Q$ et $Q\\Rightarrow P)\\iff(P\\iff Q)$.\n- Modus ponens : $P$ et $(P\\Rightarrow Q)$ donnent $Q$ ; pour appliquer un théorème, vérifier ses hypothèses."
+    }
+   ]
+  },
+  {
+   "titre": "Applications et structures",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Injection, surjection, bijection",
+     "importance": 1,
+     "contenu": "- Injective : $f(x)=f(x')\\Rightarrow x=x'$ (au plus un antécédent).\n- Surjective : $\\forall y,\\ \\exists x,\\ y=f(x)$, i.e. $f(E)=F$ (au moins un).\n- Bijective : exactement un antécédent ; ssi il existe $g$ avec $g\\circ f=\\mathrm{Id}_E$ et $f\\circ g=\\mathrm{Id}_F$ ($g=f^{-1}$).\nLes composées conservent ces propriétés. $g\\circ f=\\mathrm{Id}$ ⇒ $f$ injective, $g$ surjective."
+    },
+    {
+     "type": "Définition",
+     "nom": "Loi de composition interne",
+     "importance": 2,
+     "contenu": "Application $E\\times E\\to E$. Associative, commutative, distributive sur une autre loi ; élément neutre (unique) ; symétrique de $x$ (unique si la loi est associative)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Groupe, sous-groupe, morphisme",
+     "importance": 2,
+     "contenu": "Groupe : loi associative, neutre, tout élément symétrisable (abélien si commutatif). $H$ sous-groupe : $H\\subset G$, $e\\in H$, $\\forall x,y\\in H,\\ xy^{-1}\\in H$. Pour montrer qu'un ensemble est un groupe : en faire un sous-groupe d'un groupe connu. Morphisme : $f(x\\star y)=f(x)*f(y)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Corps, sous-corps",
+     "importance": 2,
+     "contenu": "$(\\mathbb{K},+,\\times)$ : $(\\mathbb{K},+)$ groupe commutatif, $\\times$ commutative, associative, neutre $1\\neq0$, tout non nul inversible, distributivité. $\\mathbb{Q}$, $\\mathbb{R}$, $\\mathbb{C}$ sont des corps, pas $\\mathbb{Z}$."
+    }
+   ]
+  },
+  {
+   "titre": "Le corps ℂ",
+   "elements": [
+    {
+     "type": "Théorème",
+     "nom": "Forme algébrique",
+     "importance": 2,
+     "contenu": "Tout $z\\in\\mathbb{C}$ s'écrit de façon unique $x+iy$ ($x=\\mathrm{Re}\\,z$, $y=\\mathrm{Im}\\,z$ réels), avec $i^2=-1$. $\\mathrm{Re}$ et $\\mathrm{Im}$ sont $\\mathbb{R}$-linéaires ; $\\mathrm{Re}(zw)=\\mathrm{Re}\\,z\\,\\mathrm{Re}\\,w-\\mathrm{Im}\\,z\\,\\mathrm{Im}\\,w$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Conjugué",
+     "importance": 2,
+     "contenu": "$\\overline z=x-iy$. $\\mathrm{Re}\\,z=\\frac{z+\\overline z}{2}$, $\\mathrm{Im}\\,z=\\frac{z-\\overline z}{2i}$. $z\\in\\mathbb{R}\\iff\\overline z=z$ ; $z\\in i\\mathbb{R}\\iff\\overline z=-z$. Le conjugué d'une somme, d'un produit, d'un quotient est la somme, le produit, le quotient des conjugués."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Module",
+     "importance": 2,
+     "contenu": "$|z|=\\sqrt{z\\overline z}$, $z\\overline z=|z|^2$. $|zw|=|z||w|$, $\\left|\\frac zw\\right|=\\frac{|z|}{|w|}$, $|\\mathrm{Re}\\,z|\\leqslant|z|$. $\\frac1z=\\frac{\\overline z}{|z|^2}$, et $\\frac1z=\\overline z\\iff|z|=1$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Inégalité triangulaire",
+     "importance": 1,
+     "contenu": "$\\big||z|-|w|\\big|\\leqslant|z\\pm w|\\leqslant|z|+|w|$. Égalité dans $|z+w|=|z|+|w|$ ssi $w=0$ ou $z=\\lambda w$ avec $\\lambda\\geqslant0$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Cercle unité $\\mathbb{U}$",
+     "importance": 2,
+     "contenu": "$\\mathbb{U}=\\{z\\,|\\,|z|=1\\}$ est un groupe pour $\\times$. Tout $z\\in\\mathbb{U}$ s'écrit $e^{i\\theta}$, et $e^{i\\theta}=e^{i\\varphi}\\iff\\theta\\equiv\\varphi\\,[2\\pi]$. $\\theta\\mapsto e^{i\\theta}$ est un morphisme surjectif $2\\pi$-périodique de $(\\mathbb{R},+)$ dans $(\\mathbb{U},\\times)$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Euler et Moivre",
+     "importance": 1,
+     "contenu": "$e^{i\\theta}=\\cos\\theta+i\\sin\\theta$ ; $\\cos\\theta=\\frac{e^{i\\theta}+e^{-i\\theta}}{2}$, $\\sin\\theta=\\frac{e^{i\\theta}-e^{-i\\theta}}{2i}$ ; $(e^{i\\theta})^n=e^{in\\theta}$, i.e. $(\\cos\\theta+i\\sin\\theta)^n=\\cos n\\theta+i\\sin n\\theta$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Argument",
+     "importance": 1,
+     "contenu": "Pour $z\\neq0$ : $\\theta$ est un argument si $z=|z|e^{i\\theta}$ ; ils sont tous congrus modulo $2\\pi$. $\\mathrm{Arg}(z)\\in]-\\pi,\\pi]$ : argument principal. Attention : $z=\\rho e^{i\\theta}$ avec $\\rho<0$ ne donne pas un argument $\\theta$. Arguments de $zw$, $\\frac1z$, $\\frac zw$, $z^n$ : $\\theta+\\varphi$, $-\\theta$, $\\theta-\\varphi$, $n\\theta$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Angle moitié",
+     "importance": 1,
+     "contenu": "$1+e^{it}=e^{it/2}\\cdot2\\cos\\frac t2$, $1-e^{it}=-2i\\sin\\frac t2\\,e^{it/2}$ ; $e^{ip}+e^{iq}=2\\cos\\frac{p-q}{2}e^{i\\frac{p+q}{2}}$. Sert pour modules, arguments, sommes $\\sum\\cos(kt)$, et $a\\cos t+b\\sin t=A\\cos(t-\\varphi)$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Linéariser $\\cos^mx\\sin^nx$",
+     "importance": 1,
+     "contenu": "Écrire $\\cos$ et $\\sin$ avec Euler, développer avec le binôme, regrouper $e^{ikx}+e^{-ikx}=2\\cos kx$. Utile pour les primitives. Ex. : $\\sin^3x=\\frac{3\\sin x-\\sin3x}{4}$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Exprimer $\\cos nx$, $\\sin nx$",
+     "importance": 1,
+     "contenu": "Moivre + binôme : $\\cos nx+i\\sin nx=(\\cos x+i\\sin x)^n=\\sum\\binom nk\\cos^{n-k}x\\,(i\\sin x)^k$, puis prendre partie réelle et imaginaire ; remplacer $\\sin^2$ par $1-\\cos^2$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Exponentielle complexe",
+     "importance": 1,
+     "contenu": "$e^z=e^{\\mathrm{Re}\\,z}e^{i\\,\\mathrm{Im}\\,z}$ ; $|e^z|=e^{\\mathrm{Re}\\,z}$ et $\\mathrm{Im}\\,z$ en est un argument. $e^{z+w}=e^ze^w$ ; $e^z=e^w\\iff z-w\\in2i\\pi\\mathbb{Z}$. Solutions de $e^z=a$ ($a\\neq0$) : $\\ln|a|+i\\,\\mathrm{Arg}\\,a+2ik\\pi$."
+    }
+   ]
+  },
+  {
+   "titre": "Polynômes et équations",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Fonction polynomiale, degré, racine",
+     "importance": 2,
+     "contenu": "$P=\\sum_{k=0}^da_kX^k$ avec $a_d\\neq0$ : $\\deg P=d$ ($\\deg0=-\\infty$). $\\deg(P+Q)\\leqslant\\max$, $\\deg(PQ)=\\deg P+\\deg Q$. $a$ est racine si $P(a)=0$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Division euclidienne de polynômes",
+     "importance": 2,
+     "contenu": "Pour $B\\neq0$ : unique $(Q,R)$ avec $A=BQ+R$ et $\\deg R<\\deg B$. Pour le reste de $X^n$ par $(X-1)(X-2)$ : $R=aX+b$, puis évaluer en $1$ et $2$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Racine et factorisation",
+     "importance": 2,
+     "contenu": "Si $P(a)=0$, $P=(X-a)Q$. Un polynôme non nul de degré $d$ a au plus $d$ racines ; un polynôme ayant une infinité de racines est nul (rigidité)."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Racines carrées de $a+ib$",
+     "importance": 1,
+     "contenu": "Chercher $w=x+iy$ avec $w^2=z$ : $x^2-y^2=a$, $x^2+y^2=|z|$, $2xy=b$. D'où $x^2$ et $y^2$, puis le signe de $xy$ est celui de $b$. Ne pas écrire $\\sqrt z$ pour $z\\in\\mathbb{C}$. Ex. : racines de $3+4i$ : $\\pm(2+i)$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Trinôme du second degré",
+     "importance": 1,
+     "contenu": "$aX^2+bX+c$, $\\Delta=b^2-4ac$, $\\delta$ racine carrée de $\\Delta$ : racines $\\frac{-b\\pm\\delta}{2a}$ et $P=a(X-z_1)(X-z_2)$. Racine double $-\\frac b{2a}$ si $\\Delta=0$. Somme $z_1+z_2=-\\frac ba$, produit $z_1z_2=\\frac ca$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Racines $n$-ièmes de l'unité",
+     "importance": 1,
+     "contenu": "$\\mathbb{U}_n=\\{e^{2ik\\pi/n},\\ k\\in[\\![0,n-1]\\!]\\}=\\{\\omega^k\\}$ avec $\\omega=e^{2i\\pi/n}$ : $n$ éléments, groupe pour $\\times$. Si $\\omega\\neq1$ est dans $\\mathbb{U}_n$ : $1+\\omega+\\dots+\\omega^{n-1}=0$ ; la somme des racines $n$-ièmes vaut $0$ ($n\\geqslant2$)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Racines $n$-ièmes de $a\\neq0$",
+     "importance": 1,
+     "contenu": "$z^n=a$ a $n$ solutions : $z_0\\omega$, $\\omega\\in\\mathbb{U}_n$, pour $z_0$ une solution. Si $a=\\rho e^{i\\theta}$ : $\\sqrt[n]\\rho\\,e^{i\\left(\\frac\\theta n+\\frac{2k\\pi}{n}\\right)}$, $k\\in[\\![0,n-1]\\!]$."
+    }
+   ]
+  },
+  {
+   "titre": "Géométrie",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Affixe",
+     "importance": 2,
+     "contenu": "Le point $(x,y)$ a pour affixe $x+iy$ ; $\\overrightarrow{AB}$ a pour affixe $b-a$. Bijection plan ↔ $\\mathbb{C}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Distances et angles",
+     "importance": 2,
+     "contenu": "$AB=|b-a|$ ; $|z-a|=r$ : cercle ; $|z-a|<r$ : disque ouvert. Une mesure de $(\\vec u,\\vec v)$ est un argument de $\\frac vu$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Alignement, orthogonalité",
+     "importance": 1,
+     "contenu": "$A,B,C$ distincts alignés ⇔ $\\frac{c-a}{b-a}\\in\\mathbb{R}$. $\\vec u\\perp\\vec v$ ⇔ $\\frac vu\\in i\\mathbb{R}$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Similitudes directes",
+     "importance": 2,
+     "contenu": "$z\\mapsto az+b$ ($a\\neq0$). $a=1$ : translation. $a$ réel $\\neq1$ : homothétie. $|a|=1$, $a\\neq1$ : rotation d'angle $\\arg a$. Si $a\\neq1$, point fixe $\\omega=\\frac{b}{1-a}$ et $s$ = homothétie de rapport $|a|$ ∘ rotation d'angle $\\arg a$, de centre $\\omega$. $z\\mapsto\\overline z$ : symétrie d'axe réel."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Négation de $P\\Rightarrow Q$ ?",
+   "v": "$P$ et $\\neg Q$."
+  },
+  {
+   "r": "Contraposée de $P\\Rightarrow Q$ ?",
+   "v": "$\\neg Q\\Rightarrow\\neg P$ (équivalente à $P\\Rightarrow Q$)."
+  },
+  {
+   "r": "Définition de $f$ injective ?",
+   "v": "$\\forall(x,x')\\in E^2,\\ f(x)=f(x')\\Rightarrow x=x'$"
+  },
+  {
+   "r": "Caractérisation d'une bijection par une application $g$ ?",
+   "v": "Il existe $g:F\\to E$ telle que $g\\circ f=\\mathrm{Id}_E$ et $f\\circ g=\\mathrm{Id}_F$ ; alors $g=f^{-1}$."
+  },
+  {
+   "r": "Caractérisation d'un sous-groupe $H$ de $G$ ?",
+   "v": "$H\\subset G$, $e\\in H$, et $\\forall x,y\\in H,\\ xy^{-1}\\in H$."
+  },
+  {
+   "r": "$\\mathrm{Re}(z)$ et $\\mathrm{Im}(z)$ avec $z$ et $\\overline z$ ?",
+   "v": "$\\mathrm{Re}z=\\frac{z+\\overline z}{2}$, $\\mathrm{Im}z=\\frac{z-\\overline z}{2i}$"
+  },
+  {
+   "r": "Si $|z|=1$, que vaut $\\overline z$ ?",
+   "v": "$\\overline z=\\dfrac1z$"
+  },
+  {
+   "r": "$\\dfrac1z$ avec le conjugué ?",
+   "v": "$\\dfrac{\\overline z}{|z|^2}$"
+  },
+  {
+   "r": "Cas d'égalité de $|z+w|\\leqslant|z|+|w|$ ?",
+   "v": "$w=0$ ou $z=\\lambda w$ avec $\\lambda\\in\\mathbb{R}_+$ (positivement liés)."
+  },
+  {
+   "r": "Factoriser $1+e^{it}$ et $1-e^{it}$.",
+   "v": "$1+e^{it}=2\\cos\\frac t2e^{it/2}$ ; $1-e^{it}=-2i\\sin\\frac t2e^{it/2}$"
+  },
+  {
+   "r": "Factoriser $e^{ip}+e^{iq}$.",
+   "v": "$2\\cos\\left(\\frac{p-q}{2}\\right)e^{i\\frac{p+q}{2}}$"
+  },
+  {
+   "r": "Formules d'Euler ?",
+   "v": "$\\cos\\theta=\\frac{e^{i\\theta}+e^{-i\\theta}}{2}$, $\\sin\\theta=\\frac{e^{i\\theta}-e^{-i\\theta}}{2i}$"
+  },
+  {
+   "r": "Formule de Moivre ?",
+   "v": "$(\\cos\\theta+i\\sin\\theta)^n=\\cos(n\\theta)+i\\sin(n\\theta)$"
+  },
+  {
+   "r": "Solutions de $e^z=a$ ($a\\neq0$) ?",
+   "v": "$z=\\ln|a|+i\\,\\mathrm{Arg}(a)+2ik\\pi$, $k\\in\\mathbb{Z}$"
+  },
+  {
+   "r": "$|e^z|$ et un argument de $e^z$ ?",
+   "v": "$|e^z|=e^{\\mathrm{Re}z}$, un argument est $\\mathrm{Im}z$."
+  },
+  {
+   "r": "Système pour les racines carrées $x+iy$ de $a+ib$ ?",
+   "v": "$x^2-y^2=a$, $x^2+y^2=\\sqrt{a^2+b^2}$, $2xy=b$ (signe de $xy$)."
+  },
+  {
+   "r": "Somme et produit des racines de $aX^2+bX+c$ ?",
+   "v": "$z_1+z_2=-\\frac ba$, $z_1z_2=\\frac ca$"
+  },
+  {
+   "r": "Racines $n$-ièmes de l'unité ? Leur somme ($n\\geqslant2$) ?",
+   "v": "$e^{2ik\\pi/n}$, $k\\in[\\![0,n-1]\\!]$ ; somme nulle."
+  },
+  {
+   "r": "Racines $n$-ièmes de $\\rho e^{i\\theta}$ ?",
+   "v": "$\\rho^{1/n}e^{i(\\frac\\theta n+\\frac{2k\\pi}{n})}$, $k\\in[\\![0,n-1]\\!]$"
+  },
+  {
+   "r": "Valeur de $j$ et relations clés ?",
+   "v": "$j=e^{2i\\pi/3}=-\\frac12+i\\frac{\\sqrt3}{2}$ ; $j^3=1$, $1+j+j^2=0$, $\\overline j=j^2$."
+  },
+  {
+   "r": "Critère d'alignement de $A,B,C$ (affixes $a,b,c$) ?",
+   "v": "$\\frac{c-a}{b-a}\\in\\mathbb{R}$ (points distincts)."
+  },
+  {
+   "r": "Critère d'orthogonalité de $\\vec u,\\vec v$ ?",
+   "v": "$\\frac vu\\in i\\mathbb{R}$ ($u\\neq0$)."
+  },
+  {
+   "r": "Point fixe et nature de $z\\mapsto az+b$ avec $a\\neq1$ ?",
+   "v": "$\\omega=\\frac{b}{1-a}$ ; rotation d'angle $\\arg a$ composée avec homothétie de rapport $|a|$, de centre $\\omega$."
+  },
+  {
+   "r": "Comment exprimer $\\cos(nx)$ en fonction de $\\cos x$ ?",
+   "v": "Partie réelle de $(\\cos x+i\\sin x)^n$ (Moivre), développée par le binôme, puis $\\sin^2=1-\\cos^2$."
+  }
+ ]
+}

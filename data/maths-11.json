@@ -1,0 +1,531 @@
+{
+ "id": "maths-11",
+ "matiere": "maths",
+ "ordre": 11,
+ "code": "11",
+ "titre": "Arithmétique",
+ "exercices": [
+  {
+   "num": "11.1",
+   "titre": "Algorithme d'Euclide",
+   "etoiles": 1,
+   "enonce": "Calculer :",
+   "questions": [
+    {
+     "t": "$237\\wedge121$"
+    },
+    {
+     "t": "$(-168)\\wedge238$"
+    },
+    {
+     "t": "$176\\wedge(-341)$"
+    },
+    {
+     "t": "$144\\wedge89$"
+    },
+    {
+     "t": "$(-610)\\wedge(-377)$"
+    },
+    {
+     "t": "$1597\\wedge987$"
+    }
+   ],
+   "indication": "Appliquer l'algorithme d'Euclide aux valeurs absolues ; le dernier reste non nul est le pgcd. Réponses : 1, 14, 11, 1, 1, 1 (les trois derniers sont des nombres de Fibonacci consécutifs)."
+  },
+  {
+   "num": "11.2",
+   "titre": "PGCD paramétrés",
+   "etoiles": 2,
+   "enonce": "Soit $(n,p)\\in(\\mathbb{N}^*)^2$. Calculer :",
+   "questions": [
+    {
+     "t": "$(15n^2+8n+6)\\wedge(30n^2+21n+13)$"
+    },
+    {
+     "t": "$(n^6-1)\\wedge(n^4-1)$"
+    },
+    {
+     "t": "$(n+p)\\wedge(n\\wedge p)$"
+    },
+    {
+     "t": "$(n+p)\\vee(n\\wedge p)$"
+    }
+   ],
+   "indication": "Remplacer un entier par sa différence avec un multiple de l'autre ($a\\wedge b=(a-kb)\\wedge b$). 1 : on se ramène à $(5n+1)\\wedge5=1$. 2 : $n^2-1$. 3, 4 : $n\\wedge p$ divise $n$ et $p$ donc $n+p$."
+  },
+  {
+   "num": "11.3",
+   "titre": "Produit des diviseurs",
+   "etoiles": 2,
+   "enonce": "Soit $n\\geqslant2$. On note $N$ le nombre de diviseurs strictement positifs de $n$ et $P$ leur produit. Déterminer une relation entre $n$, $N$ et $P$.",
+   "indication": "Apparier $d$ et $\\frac nd$ (ou utiliser les exposants de la décomposition) : $P^2=n^N$."
+  },
+  {
+   "num": "11.5",
+   "titre": "Restes de grandes puissances",
+   "etoiles": 1,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer le reste de la division euclidienne de $3^{2017}$ par $5$."
+    },
+    {
+     "t": "Calculer le reste de la division euclidienne de $87^{833}$ par $17$."
+    }
+   ],
+   "indication": "Chercher une puissance de la base congrue à $\\pm1$ : $3^4\\equiv1\\,[5]$ (reste $3$) ; $87\\equiv2\\,[17]$ et $2^4\\equiv-1$, $2^8\\equiv1\\,[17]$ (reste $2$)."
+  },
+  {
+   "num": "11.6",
+   "titre": "Critères de divisibilité",
+   "etoiles": 1,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer qu'un entier naturel est divisible par $3$ (resp. $9$) ssi la somme de ses chiffres en base 10 l'est."
+    },
+    {
+     "t": "Montrer qu'un entier naturel est divisible par $5$ (resp. $2$) ssi son chiffre des unités l'est."
+    }
+   ],
+   "indication": "Écrire $n=\\sum a_k10^k$ ; $10\\equiv1\\,[9]$ et $10\\equiv0\\,[10]$."
+  },
+  {
+   "num": "11.7",
+   "titre": "Congruences linéaires",
+   "etoiles": 1,
+   "enonce": "Résoudre, d'inconnue $x\\in\\mathbb{Z}$ :",
+   "questions": [
+    {
+     "t": "$3x\\equiv5\\,[17]$"
+    },
+    {
+     "t": "$4x\\equiv6\\,[12]$"
+    },
+    {
+     "t": "$4x\\equiv3\\,[46]$"
+    }
+   ],
+   "indication": "Vérifier si $a\\wedge m$ divise $c$. 1 : $6$ est inverse de $3$ modulo $17$, donc $x\\equiv13\\,[17]$. 2 et 3 : pas de solution ($4$ ne divise pas $6$, $2$ ne divise pas $3$)."
+  },
+  {
+   "num": "11.8",
+   "titre": "n⁷ ≡ n [42]",
+   "etoiles": 2,
+   "enonce": "Montrer que $\\forall n\\in\\mathbb{Z}$, $n^7\\equiv n\\,[42]$.",
+   "indication": "$42=2\\times3\\times7$ : étudier $n^7-n$ modulo $2$, $3$ (tableau ou Fermat) et $7$ (Fermat), puis utiliser que ces nombres sont premiers entre eux deux à deux."
+  },
+  {
+   "num": "11.9",
+   "titre": "p² ≡ 1 [24]",
+   "etoiles": 2,
+   "enonce": "Soit $p$ premier, $p\\geqslant5$. Montrer que $p^2\\equiv1\\,[24]$.",
+   "indication": "$p^2-1=(p-1)(p+1)$ : produit de deux pairs consécutifs (divisible par $8$), et l'un de $p-1,p,p+1$ est multiple de $3$."
+  },
+  {
+   "num": "11.10",
+   "titre": "Somme de deux carrés modulo 7",
+   "etoiles": 2,
+   "enonce": "Soit $(a,b)\\in\\mathbb{Z}^2$ tel que $7\\mid a^2+b^2$. Montrer que $7\\mid a$ et $7\\mid b$.",
+   "indication": "Les carrés modulo $7$ sont $0,1,2,4$ ; la seule somme de deux carrés nulle modulo $7$ est $0+0$."
+  },
+  {
+   "num": "11.11",
+   "titre": "Équation du second degré modulo 13",
+   "etoiles": 3,
+   "enonce": "Résoudre $n^2+n+7\\equiv0\\,[13]$ d'inconnue $n\\in\\mathbb{Z}$.",
+   "indication": "Dans le corps $\\mathbb{Z}/13\\mathbb{Z}$, $2$ est inversible : $4(n^2+n+7)=(2n+1)^2+27$, donc $(2n+1)^2\\equiv-27\\equiv12\\,[13]$. Chercher les racines carrées de $12$ modulo $13$ ($5^2=25\\equiv12$)."
+  },
+  {
+   "num": "11.12",
+   "titre": "Somme de parties entières",
+   "etoiles": 3,
+   "enonce": "Soit $(p,q)\\in(\\mathbb{N}^*)^2$ avec $p\\wedge q=1$. Montrer que $\\displaystyle\\sum_{k=1}^{q-1}\\left\\lfloor\\frac{kp}{q}\\right\\rfloor=\\frac{(p-1)(q-1)}{2}$.",
+   "indication": "Les restes de $p,2p,\\dots,(q-1)p$ modulo $q$ sont exactement $1,\\dots,q-1$ (Gauss). Écrire $kp=q\\lfloor\\frac{kp}{q}\\rfloor+r_k$ et sommer."
+  },
+  {
+   "num": "11.13",
+   "titre": "Équations diophantiennes",
+   "etoiles": 2,
+   "enonce": "Résoudre, d'inconnue $(x,y)\\in\\mathbb{Z}^2$ :",
+   "questions": [
+    {
+     "t": "$95x+71y=1$"
+    },
+    {
+     "t": "$24x-15y=3$"
+    }
+   ],
+   "indication": "Solution particulière par Bézout (remonter Euclide), puis lemme de Gauss. 1 : $(3,-4)$, solutions $(3+71k,-4-95k)$. 2 : diviser par $3$, $8x-5y=1$, solutions $(2+5k,3+8k)$."
+  },
+  {
+   "num": "11.14",
+   "titre": "Le trésor des pirates",
+   "etoiles": 2,
+   "enonce": "17 pirates veulent se partager un trésor de pièces et donner le reste au cuisinier : il recevrait 3 pièces. Six pirates sont tués ; un nouveau partage lui donnerait 4 pièces. Quelle fortune minimale peut espérer le cuisinier s'il empoisonne les pirates restants ?",
+   "indication": "$n\\equiv3\\,[17]$ et $n\\equiv4\\,[11]$. Écrire $n=17a+3$, d'où $6a\\equiv1\\,[11]$, $a\\equiv2$ : $n=37+187k$. Minimum : 37 pièces."
+  },
+  {
+   "num": "11.15",
+   "titre": "Équation ax + by = c",
+   "etoiles": 3,
+   "enonce": "Soit $(a,b,c)\\in\\mathbb{Z}^3$. Résoudre $ax+by=c$ d'inconnue $(x,y)\\in\\mathbb{Z}^2$.",
+   "indication": "Traiter $a=b=0$. Sinon, $d=a\\wedge b$ : pas de solution si $d\\nmid c$ ; sinon solution particulière $\\frac cd(u,v)$ avec $au+bv=d$, et solutions $\\left(x_0+k\\frac bd,\\ y_0-k\\frac ad\\right)$."
+  },
+  {
+   "num": "11.16",
+   "titre": "Produit d'entiers consécutifs",
+   "etoiles": 2,
+   "enonce": "Soit $k\\in\\mathbb{N}^*$. Montrer que le produit de $k$ entiers naturels non nuls consécutifs est divisible par $k!$.",
+   "indication": "$(n+1)(n+2)\\cdots(n+k)=k!\\binom{n+k}{k}$ et un coefficient binomial est entier."
+  },
+  {
+   "num": "11.17",
+   "titre": "Valuation d'une factorielle",
+   "etoiles": 3,
+   "enonce": "Soient $n\\in\\mathbb{N}$ et $p$ premier.",
+   "questions": [
+    {
+     "t": "Montrer que $v_p(n!)=\\displaystyle\\sum_{j\\geqslant1}\\left\\lfloor\\frac{n}{p^j}\\right\\rfloor$."
+    },
+    {
+     "t": "En déduire $v_2(100!)$."
+    }
+   ],
+   "indication": "Compter les facteurs de $n!$ divisibles par $p$ ($\\lfloor n/p\\rfloor$), puis par $p^2$, etc. $v_2(100!)=50+25+12+6+3+1=97$."
+  },
+  {
+   "num": "11.20",
+   "titre": "Entiers consécutifs non premiers",
+   "etoiles": 2,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$. Montrer qu'il existe $n$ entiers naturels consécutifs non premiers.",
+   "indication": "Considérer $(n+1)!+2,\\ (n+1)!+3,\\ \\dots,\\ (n+1)!+(n+1)$ : $(n+1)!+k$ est divisible par $k$."
+  },
+  {
+   "num": "11.21",
+   "titre": "Premiers congrus à 3 modulo 4",
+   "etoiles": 3,
+   "enonce": "Montrer qu'il existe une infinité de nombres premiers congrus à $3$ modulo $4$.",
+   "indication": "Par l'absurde, soit $p$ le plus grand ; poser $N=4\\cdot p!-1\\equiv3\\,[4]$. Un produit de premiers $\\equiv1\\,[4]$ est $\\equiv1\\,[4]$, donc $N$ a un diviseur premier $\\equiv3\\,[4]$, forcément $>p$."
+  },
+  {
+   "num": "11.22",
+   "titre": "Nombres de Fermat",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Soit $a\\geqslant2$, $n\\geqslant1$. Montrer que si $a^n+1$ est premier, alors $a$ est pair et $n$ est une puissance de $2$."
+    },
+    {
+     "t": "Pour $n\\in\\mathbb{N}$, $F_n:=2^{2^n}+1$. Calculer $F_0,\\dots,F_3$. Que remarque-t-on ?"
+    },
+    {
+     "t": "Montrer que si $n\\neq m$, $F_n\\wedge F_m=1$."
+    }
+   ],
+   "indication": "Si $d$ est impair, $b+1\\mid b^d+1$. $F_0,\\dots,F_3=3,5,17,257$ (premiers). Pour 3 : $F_m-2=\\prod_{k<m}F_k$ (pour $m>n$), donc un diviseur commun divise $2$."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Anneaux et idéaux",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Sous-anneau, inversible",
+     "importance": 2,
+     "contenu": "$x\\in A$ est inversible s'il existe $y$ avec $xy=yx=1_A$. $B\\subset A$ est un sous-anneau si $1_A\\in B$ et $B$ est stable par différence et par produit ; c'est alors un anneau."
+    },
+    {
+     "type": "Définition",
+     "nom": "Morphisme d'anneaux",
+     "importance": 2,
+     "contenu": "$f(x+y)=f(x)+f(y)$, $f(xy)=f(x)f(y)$, $f(1_A)=1_{A'}$. Bijectif : isomorphisme d'anneaux."
+    },
+    {
+     "type": "Définition",
+     "nom": "Idéal",
+     "importance": 2,
+     "contenu": "$I\\subset A$ non vide, stable par différence et absorbant ($a\\in A$, $x\\in I$ ⇒ $ax,xa\\in I$). $I+J$ et $I\\cap J$ sont des idéaux ; $I\\cup J$ en général non. (Historique : les idéaux remplacent les « facteurs » quand la factorisation n'est plus unique, ex. $6=2\\times3=(1+i\\sqrt5)(1-i\\sqrt5)$.)"
+    },
+    {
+     "type": "Théorème",
+     "nom": "Idéaux de $\\mathbb{Z}$",
+     "importance": 2,
+     "contenu": "Les idéaux de $\\mathbb{Z}$ (= ses sous-groupes) sont exactement les $n\\mathbb{Z}$, $n\\in\\mathbb{N}$, avec $n$ unique."
+    }
+   ]
+  },
+  {
+   "titre": "Divisibilité, congruences, division euclidienne",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Divisibilité",
+     "importance": 1,
+     "contenu": "$a\\mid b\\iff\\exists q\\in\\mathbb{Z},\\ b=aq\\iff b\\in a\\mathbb{Z}$.\n- $a\\mathbb{Z}\\subset b\\mathbb{Z}\\iff b\\mid a$ ; $a\\mathbb{Z}=b\\mathbb{Z}\\iff a=\\pm b$.\n- Le signe ne compte pas ; tout entier divise $0$, $0$ ne divise que $0$.\n- $a\\mid b$ et $b\\neq0$ ⇒ $|a|\\leqslant|b|$.\n- $a\\mid b$ et $b\\mid a$ ⇒ $a=\\pm b$ ; $\\mid$ est un ordre sur $\\mathbb{N}$ (min $1$, max $0$).\n- Si $a\\mid b$ : $a\\mid b+c\\iff a\\mid c$, et $a\\mid bc$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Congruence modulo $n$",
+     "importance": 2,
+     "contenu": "$a\\equiv b\\,[n]\\iff n\\mid a-b$. Relation d'équivalence ; classe $\\overline a=a+n\\mathbb{Z}$ ; ensemble des classes $\\mathbb{Z}/n\\mathbb{Z}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Compatibilité avec les opérations",
+     "importance": 1,
+     "contenu": "Si $a\\equiv a'$ et $b\\equiv b'\\,[n]$ : $a\\pm b\\equiv a'\\pm b'$, $ab\\equiv a'b'$, $a^k\\equiv a'^k\\,[n]$. Aussi $ac\\equiv bc\\,[nc]$, et $a\\equiv b\\,[nc]$ ⇒ $a\\equiv b\\,[n]$. **On ne simplifie pas** en général : $2\\cdot21\\equiv2\\cdot12\\,[6]$ mais $21\\not\\equiv12\\,[6]$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "L'anneau $\\mathbb{Z}/n\\mathbb{Z}$",
+     "importance": 2,
+     "contenu": "$\\overline a+\\overline b=\\overline{a+b}$ et $\\overline a\\,\\overline b=\\overline{ab}$ ne dépendent pas des représentants ; $(\\mathbb{Z}/n\\mathbb{Z},+,\\times)$ est un anneau commutatif à $n$ éléments $\\overline0,\\dots,\\overline{n-1}$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Division euclidienne",
+     "importance": 1,
+     "contenu": "Pour $b\\neq0$ : il existe un unique $(q,r)$ avec $a=bq+r$ et $0\\leqslant r<|b|$. Si $b>0$ : $q=\\lfloor a/b\\rfloor$. On a $a\\equiv r\\,[b]$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Reste d'une grande puissance",
+     "importance": 1,
+     "contenu": "Réduire la base modulo $n$, chercher un exposant $k$ avec $a^k\\equiv\\pm1\\,[n]$ (Fermat : $k=p-1$ si $n=p$ premier), puis diviser l'exposant par $k$. Ex. : $2^{1000}$ modulo $13$ : $2^{12}\\equiv1$, $1000=12\\times83+4$, reste $3$."
+    }
+   ]
+  },
+  {
+   "titre": "PGCD, Bézout, Gauss",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "PGCD",
+     "importance": 2,
+     "contenu": "$a\\wedge b$ : plus grand diviseur commun positif pour l'ordre $\\mid$ ; c'est l'unique générateur positif de $a\\mathbb{Z}+b\\mathbb{Z}$. Si $a$ ou $b\\neq0$, c'est aussi le plus grand pour l'ordre usuel. $a\\wedge b=|a|\\wedge|b|$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Caractérisation",
+     "importance": 1,
+     "contenu": "$(d\\mid a$ et $d\\mid b)\\iff d\\mid a\\wedge b$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Règles de calcul",
+     "importance": 1,
+     "contenu": "$a\\wedge a=|a|$, $0\\wedge a=|a|$, $1\\wedge a=1$, $a\\wedge b=b\\wedge a$, $(ac)\\wedge(bc)=|c|(a\\wedge b)$, $a\\wedge b=(a+cb)\\wedge b$, associativité."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Algorithme d'Euclide et couple de Bézout",
+     "importance": 1,
+     "contenu": "Si $r$ est le reste de $a$ par $b$ : $a\\wedge b=b\\wedge r$. On enchaîne les divisions ; le **dernier reste non nul** est le pgcd. Pour un couple de Bézout, remonter les divisions en écrivant $r_{n+1}=r_{n-1}-q_nr_n$. Ex. : $19\\wedge25$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Égalité de Bézout",
+     "importance": 1,
+     "contenu": "Il existe $(u,v)\\in\\mathbb{Z}^2$ avec $au+bv=a\\wedge b$ (non unique ; pas de réciproque en général).\n$a\\wedge b=1\\iff\\exists(u,v),\\ au+bv=1$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Premiers entre eux, forme irréductible",
+     "importance": 2,
+     "contenu": "$a\\wedge b=1$ : premiers entre eux. Avec $d=a\\wedge b$ : $a=da'$, $b=db'$ et $a'\\wedge b'=1$. Tout rationnel s'écrit de façon unique $\\frac pq$ avec $p\\wedge q=1$, $q\\geqslant1$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Inverse modulo $n$",
+     "importance": 1,
+     "contenu": "$a$ est inversible modulo $b$ ($\\exists u,\\ au\\equiv1\\,[b]$, i.e. $\\overline a$ inversible dans $\\mathbb{Z}/b\\mathbb{Z}$) ssi $a\\wedge b=1$. Le produit de deux inversibles est inversible."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Lemme de Gauss",
+     "importance": 1,
+     "contenu": "Si $a\\mid bc$ et $a\\wedge b=1$, alors $a\\mid c$. En congruences : si $bx\\equiv by\\,[a]$ et $a\\wedge b=1$, alors $x\\equiv y\\,[a]$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Conséquences de Gauss",
+     "importance": 1,
+     "contenu": "- $a\\mid c$, $b\\mid c$ et $a\\wedge b=1$ ⇒ $ab\\mid c$.\n- $a\\wedge b=1$ et $a\\wedge c=1$ ⇒ $a\\wedge bc=1$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Résoudre $ax\\equiv c\\,[m]$",
+     "importance": 1,
+     "contenu": "Poser $d=a\\wedge m$.\n- $d\\nmid c$ : aucune solution.\n- $d\\mid c$ : avec $au+mv=d$, $x_0=\\frac cdu$ est solution ; les solutions sont $x_0+\\frac mdt$, $t\\in\\mathbb{Z}$ ($d$ classes modulo $m$)."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Résoudre $ax+by=c$",
+     "importance": 1,
+     "contenu": "Avec $d=a\\wedge b$ : pas de solution si $d\\nmid c$. Sinon, solution particulière $(x_0,y_0)$ par Bézout, puis Gauss sur $a(x-x_0)=-b(y-y_0)$ : solutions $\\left(x_0+k\\frac bd,\\ y_0-k\\frac ad\\right)$."
+    },
+    {
+     "type": "Définition",
+     "nom": "PGCD de plusieurs entiers",
+     "importance": 2,
+     "contenu": "$a_1\\wedge\\dots\\wedge a_n$ (calcul de proche en proche) ; $c\\mid d\\iff\\forall i,\\ c\\mid a_i$ ; $a_1\\mathbb{Z}+\\dots+a_n\\mathbb{Z}=d\\mathbb{Z}$. Premiers entre eux **dans leur ensemble** ($d=1$) n'implique pas deux à deux : $6,10,15$."
+    }
+   ]
+  },
+  {
+   "titre": "PPCM",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "PPCM",
+     "importance": 2,
+     "contenu": "$a\\vee b$ : plus petit multiple commun positif (pour $\\mid$), générateur positif de $a\\mathbb{Z}\\cap b\\mathbb{Z}$ ; $0$ si $a$ ou $b$ est nul. $(a\\mid m$ et $b\\mid m)\\iff a\\vee b\\mid m$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Lien PGCD / PPCM",
+     "importance": 1,
+     "contenu": "$(a\\wedge b)(a\\vee b)=|ab|$. En particulier, si $a\\wedge b=1$, $a\\vee b=|ab|$. Ex. : $124\\wedge32=4$ et $124\\vee32=992$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Règles de calcul",
+     "importance": 2,
+     "contenu": "$a\\vee a=|a|$, $0\\vee a=0$, $1\\vee a=|a|$, commutatif, associatif, $(ac)\\vee(bc)=|c|(a\\vee b)$. Pour plusieurs entiers : $M=a_1\\vee\\dots\\vee a_n$ et $M\\mid m\\iff\\forall i,\\ a_i\\mid m$."
+    }
+   ]
+  },
+  {
+   "titre": "Nombres premiers",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Nombre premier",
+     "importance": 2,
+     "contenu": "$p\\geqslant2$ dont les seuls diviseurs positifs sont $1$ et $p$ ($1$ n'est pas premier). Critère : si aucun $d\\in[\\![2,\\sqrt n]\\!]$ ne divise $n$, $n$ est premier. Crible d'Ératosthène pour lister les premiers $\\leqslant N$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Propriétés de base",
+     "importance": 1,
+     "contenu": "- $a\\wedge p=1$ si $p\\nmid a$, $p$ sinon.\n- $\\mathbb{Z}/p\\mathbb{Z}$ est un **corps**.\n- **Lemme d'Euclide** : $p\\mid ab$ ⇒ $p\\mid a$ ou $p\\mid b$.\n- Deux premiers distincts sont premiers entre eux.\n- Tout $n\\geqslant2$ a un diviseur premier."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Infinité des nombres premiers",
+     "importance": 2,
+     "contenu": "$\\mathscr P$ est infini : un diviseur premier de $p_1\\cdots p_k+1$ n'est aucun des $p_i$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Petit théorème de Fermat",
+     "importance": 1,
+     "contenu": "$p$ premier, $a\\in\\mathbb{Z}$ : $a^p\\equiv a\\,[p]$, et si $p\\nmid a$, $a^{p-1}\\equiv1\\,[p]$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Valuation $p$-adique",
+     "importance": 1,
+     "contenu": "$v_p(n)=\\max\\{k\\,|\\,p^k\\mid n\\}$ pour $n\\neq0$, $v_p(0)=+\\infty$. $v_p(mn)=v_p(m)+v_p(n)$ et $v_p(m+n)\\geqslant\\min(v_p(m),v_p(n))$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Décomposition en facteurs premiers",
+     "importance": 1,
+     "contenu": "Tout $n\\geqslant2$ s'écrit $n=p_1^{\\alpha_1}\\cdots p_k^{\\alpha_k}$ (premiers distincts, $\\alpha_i\\geqslant1$), de façon unique à l'ordre près : $n=\\prod_pp^{v_p(n)}$. Diviseurs positifs : $p_1^{\\beta_1}\\cdots p_k^{\\beta_k}$ avec $0\\leqslant\\beta_i\\leqslant\\alpha_i$, donc $\\prod(\\alpha_i+1)$ diviseurs."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Divisibilité, PGCD, PPCM par les valuations",
+     "importance": 2,
+     "contenu": "$a\\mid b\\iff\\forall p,\\ v_p(a)\\leqslant v_p(b)$ ; $v_p(a\\wedge b)=\\min(v_p(a),v_p(b))$ et $v_p(a\\vee b)=\\max(v_p(a),v_p(b))$. Peu efficace en pratique : factoriser est bien plus dur qu'Euclide."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Définition de $a\\equiv b\\,[n]$ ?",
+   "v": "$n\\mid a-b$"
+  },
+  {
+   "r": "Peut-on simplifier $ka\\equiv kb\\,[n]$ en $a\\equiv b\\,[n]$ ?",
+   "v": "Seulement si $k\\wedge n=1$."
+  },
+  {
+   "r": "Division euclidienne de $a$ par $b\\neq0$ ?",
+   "v": "$\\exists!(q,r)$, $a=bq+r$ et $0\\leqslant r<|b|$."
+  },
+  {
+   "r": "Clé de l'algorithme d'Euclide ?",
+   "v": "Si $r$ est le reste de $a$ par $b$ : $a\\wedge b=b\\wedge r$."
+  },
+  {
+   "r": "Théorème de Bézout (version premiers entre eux) ?",
+   "v": "$a\\wedge b=1\\iff\\exists(u,v)\\in\\mathbb{Z}^2,\\ au+bv=1$."
+  },
+  {
+   "r": "Lemme de Gauss ?",
+   "v": "$a\\mid bc$ et $a\\wedge b=1$ ⇒ $a\\mid c$."
+  },
+  {
+   "r": "$a\\mid c$, $b\\mid c$ : quand a-t-on $ab\\mid c$ ?",
+   "v": "Quand $a\\wedge b=1$."
+  },
+  {
+   "r": "Lien pgcd / ppcm ?",
+   "v": "$(a\\wedge b)(a\\vee b)=|ab|$"
+  },
+  {
+   "r": "Quand $a$ est-il inversible modulo $n$ ?",
+   "v": "Ssi $a\\wedge n=1$."
+  },
+  {
+   "r": "Nombre de solutions de $ax\\equiv c\\,[m]$ si $d=a\\wedge m$ divise $c$ ?",
+   "v": "$d$ classes modulo $m$ (une classe modulo $m/d$)."
+  },
+  {
+   "r": "Petit théorème de Fermat ?",
+   "v": "$a^p\\equiv a\\,[p]$ ; si $p\\nmid a$, $a^{p-1}\\equiv1\\,[p]$."
+  },
+  {
+   "r": "$p$ premier divise $ab$ : que dire ?",
+   "v": "$p\\mid a$ ou $p\\mid b$ (lemme d'Euclide)."
+  },
+  {
+   "r": "Pourquoi y a-t-il une infinité de premiers ?",
+   "v": "Un diviseur premier de $p_1\\cdots p_k+1$ n'est aucun des $p_i$."
+  },
+  {
+   "r": "Critère des petits diviseurs ?",
+   "v": "Si aucun $d\\in[\\![2,\\sqrt n]\\!]$ ne divise $n$, alors $n$ est premier."
+  },
+  {
+   "r": "$v_p(a\\wedge b)$ et $v_p(a\\vee b)$ ?",
+   "v": "$\\min(v_p(a),v_p(b))$ et $\\max(v_p(a),v_p(b))$."
+  },
+  {
+   "r": "Nombre de diviseurs positifs de $p_1^{\\alpha_1}\\cdots p_k^{\\alpha_k}$ ?",
+   "v": "$(\\alpha_1+1)\\cdots(\\alpha_k+1)$"
+  },
+  {
+   "r": "Formule de Legendre ?",
+   "v": "$v_p(n!)=\\sum_{j\\geqslant1}\\lfloor n/p^j\\rfloor$"
+  },
+  {
+   "r": "Carrés modulo 7 ?",
+   "v": "$0,1,2,4$"
+  },
+  {
+   "r": "Structure de $\\mathbb{Z}/p\\mathbb{Z}$, $p$ premier ?",
+   "v": "Un corps (tout élément non nul est inversible)."
+  },
+  {
+   "r": "Théorème chinois ($a\\wedge b=1$) ?",
+   "v": "$\\mathbb{Z}/ab\\mathbb{Z}\\simeq\\mathbb{Z}/a\\mathbb{Z}\\times\\mathbb{Z}/b\\mathbb{Z}$ via $\\overline x\\mapsto(\\overline x_a,\\overline x_b)$."
+  }
+ ]
+}

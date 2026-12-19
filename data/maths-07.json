@@ -1,0 +1,273 @@
+{
+ "id": "maths-07",
+ "matiere": "maths",
+ "ordre": 7,
+ "code": "7",
+ "titre": "Équations différentielles",
+ "exercices": [
+  {
+   "num": "7.1",
+   "titre": "Équations du premier ordre",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations différentielles suivantes sur un intervalle $I$ à préciser.",
+   "questions": [
+    {
+     "t": "$\\forall t\\in I,\\ ty'(t)+y(t)=\\cos(t)$, d'inconnue $y:I\\to\\mathbb{R}$."
+    },
+    {
+     "t": "$\\forall t\\in]-1,1[,\\ (1-t^2)y'(t)-y(t)=1+t$, d'inconnue $y:]-1,1[\\to\\mathbb{R}$."
+    },
+    {
+     "t": "$\\forall t\\in I,\\ t(t+1)y'(t)+y(t)=\\mathrm{Arctan}(t)$, d'inconnue $y:I\\to\\mathbb{R}$."
+    },
+    {
+     "t": "$\\forall t\\in I,\\ \\sin(t)y'(t)=\\cos(t)y(t)+2t\\sin^2(t)$, d'inconnue $y:I\\to\\mathbb{R}$."
+    }
+   ],
+   "indication": "Se placer sur un intervalle où le coefficient de $y'$ ne s'annule pas, mettre sous forme résolue, résoudre l'équation homogène ($\\lambda e^{-A}$), puis faire varier la constante. Pour 1, remarquer que $ty'+y=(ty)'$."
+  },
+  {
+   "num": "7.2",
+   "titre": "Problème de Cauchy du premier ordre",
+   "etoiles": 2,
+   "enonce": "Résoudre sur $\\mathbb{R}$ le problème de Cauchy $\\forall t\\in\\mathbb{R},\\ y'(t)+3y(t)=\\sin(t)$, $y(0)=0$.",
+   "indication": "Chercher une solution particulière sous la forme $a\\sin t+b\\cos t$ (ou partie imaginaire de $\\lambda e^{it}$), puis ajuster la constante de la solution homogène $\\lambda e^{-3t}$."
+  },
+  {
+   "num": "7.3",
+   "titre": "Inégalité différentielle",
+   "etoiles": 2,
+   "enonce": "Soient $a:\\mathbb{R}_+\\to\\mathbb{R}$ continue et $f:\\mathbb{R}_+\\to\\mathbb{R}$ dérivable telles que $f(0)\\geqslant0$ et $\\forall x\\in\\mathbb{R}_+,\\ f'(x)+a(x)f(x)\\geqslant0$. Montrer que $f\\geqslant0$ sur $\\mathbb{R}_+$.",
+   "indication": "Soit $A$ une primitive de $a$. Étudier les variations de $g=fe^{A}$ : $g'=(f'+af)e^A\\geqslant0$."
+  },
+  {
+   "num": "7.4",
+   "titre": "Une suite de fonctions",
+   "etoiles": 3,
+   "enonce": "Soit $\\alpha\\in\\mathbb{R}$. On pose $f_0(t):=t^\\alpha$ sur $\\mathbb{R}_+^*$ et, pour $n\\in\\mathbb{N}$, $f_{n+1}$ est l'unique solution du problème de Cauchy $\\forall t>0,\\ ty'(t)-\\alpha y(t)=f_n(t)$, $y(1)=0$. Calculer $f_n$ pour tout $n\\in\\mathbb{N}$.",
+   "indication": "Calculer $f_1$ et $f_2$, conjecturer $f_n(t)=\\frac{(\\ln t)^n}{n!}t^\\alpha$, puis étudier la dérivée de $t\\mapsto t^{-\\alpha}f_{n+1}(t)$ pour une récurrence."
+  },
+  {
+   "num": "7.8",
+   "titre": "Coefficient non continu",
+   "etoiles": 3,
+   "enonce": "Soit $H(t)=0$ si $t\\leqslant0$ et $H(t)=1$ si $t>0$. On considère $\\forall t\\in]-1,1[,\\ y'(t)+H(t)y(t)=0$.",
+   "questions": [
+    {
+     "t": "Résoudre cette équation différentielle."
+    },
+    {
+     "t": "Les problèmes de Cauchy associés ont-ils toujours une unique solution ?"
+    }
+   ],
+   "indication": "Résoudre de chaque côté de 0, puis raccorder en 0 (continuité et dérivées à gauche et à droite)."
+  },
+  {
+   "num": "7.11",
+   "titre": "Second ordre à coefficients constants",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations différentielles suivantes, d'inconnue $y:I\\to\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$y''+y'-6y=8t-30t^2$"
+    },
+    {
+     "t": "$y''+3y'+2y=e^{-t}$"
+    },
+    {
+     "t": "$y''-4y'+4y=\\cos(2t)$"
+    },
+    {
+     "t": "$y''+y'+y=\\exp\\left(-\\frac t2\\right)\\cos\\left(\\frac{\\sqrt3}{2}t\\right)$"
+    }
+   ],
+   "indication": "Polynôme caractéristique pour l'homogène, puis solution particulière de la forme du second membre en tenant compte des résonances : 2. $-1$ est racine simple → $\\lambda te^{-t}$ ; 4. $-\\frac12+i\\frac{\\sqrt3}{2}$ est racine → complexifier et chercher $\\lambda te^{rt}$."
+  },
+  {
+   "num": "7.12",
+   "titre": "Problème de Cauchy du second ordre",
+   "etoiles": 3,
+   "enonce": "Résoudre sur $\\mathbb{R}$ : $y''+y'-2y=10\\sin(t)$, $y(0)=0$, $y'(0)=1$.",
+   "indication": "Chercher une solution particulière sinusoïdale $a\\cos t+b\\sin t$, puis déterminer les deux constantes de la solution homogène $\\lambda e^t+\\mu e^{-2t}$."
+  },
+  {
+   "num": "7.13",
+   "titre": "Équation à paramètre",
+   "etoiles": 3,
+   "enonce": "Soit $a\\in\\mathbb{R}$. Résoudre $\\forall t\\in\\mathbb{R},\\ y''(t)-(1+a)y'(t)+ay(t)=e^t$, en distinguant les valeurs de $a$.",
+   "indication": "$X^2-(1+a)X+a=(X-1)(X-a)$. Selon que $a\\neq1$ (racine simple 1) ou $a=1$ (racine double), chercher $\\lambda te^t$ ou $\\lambda t^2e^t$."
+  },
+  {
+   "num": "7.15",
+   "titre": "Système différentiel",
+   "etoiles": 3,
+   "enonce": "Résoudre : $\\forall t\\in I$, $\\begin{cases}x'=x+y\\\\y'=3x-y\\end{cases}$ avec $x(0)=2$, $y(0)=-2$.",
+   "indication": "Dériver la première équation et y reporter la seconde pour obtenir une équation scalaire d'ordre deux en $x$ : $x''-4x=0$. Utiliser ensuite les conditions initiales ($x'(0)=x(0)+y(0)$)."
+  },
+  {
+   "num": "7.18",
+   "titre": "Équation intégrale",
+   "etoiles": 3,
+   "enonce": "Déterminer toutes les fonctions continues $f:\\mathbb{R}\\to\\mathbb{R}$ telles que $\\forall x\\in\\mathbb{R}$, $f(x)=x^2+\\displaystyle\\int_0^xtf(x-t)\\,dt$.",
+   "indication": "Poser $u=x-t$ dans l'intégrale pour obtenir $x\\int_0^xf-\\int_0^xuf(u)\\,du$, puis dériver deux fois : on obtient un problème de Cauchy du second ordre vérifié par $f$."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Premier ordre",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Équation linéaire d'ordre 1",
+     "importance": 2,
+     "contenu": "$a(t)y'+b(t)y=c(t)$ sur $I$. Résolue si $a=1$, homogène si $c=0$. Solutions de l'homogène : stables par combinaison linéaire (sous-espace vectoriel). Si $a$ ne s'annule pas sur $I$, on divise par $a$ ; sinon on travaille sur chaque intervalle où $a\\neq0$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Équation homogène $y'+a(t)y=0$",
+     "importance": 1,
+     "contenu": "$a$ continue, $A$ une primitive : solutions $t\\mapsto\\lambda e^{-A(t)}$, $\\lambda\\in\\mathbb{K}$. Une solution est nulle partout ou ne s'annule jamais. Cas constant : $y'+\\omega y=0\\iff y=\\lambda e^{-\\omega t}$. Ex. : $(1+t^2)y'+ty=0$ : $y=\\frac{\\lambda}{\\sqrt{1+t^2}}$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Structure des solutions",
+     "importance": 1,
+     "contenu": "Solutions de $y'+a(t)y=b(t)$ = **solution particulière** $+$ solutions de l'homogène : $\\Phi_0(t)+\\lambda e^{-A(t)}$. Principe de superposition : si $b=b_1+b_2$, ajouter des solutions particulières pour $b_1$ et $b_2$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Variation de la constante",
+     "importance": 1,
+     "contenu": "Chercher $y=\\lambda(t)e^{-A(t)}$ : on obtient $\\lambda'(t)=b(t)e^{A(t)}$, il suffit d'en trouver une primitive. Toujours possible si $b$ continue. Ex. : $y'+\\frac1ty=\\frac{\\ln t}{t}$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Deviner une solution particulière",
+     "importance": 2,
+     "contenu": "Second membre $e^{\\alpha t}$ : essayer $ke^{\\alpha t}$ ; polynôme : essayer un polynôme ; $\\cos t$ : passer en complexe avec $e^{it}$ puis prendre la partie réelle."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Problème de Cauchy (ordre 1)",
+     "importance": 1,
+     "contenu": "$a,b$ continues sur $I$, $t_0\\in I$ : unique solution de $y'+a(t)y=b(t)$ avec $y(t_0)=y_0$. Deux solutions égales en un point sont égales partout (courbes intégrales disjointes). Pour une équation non résolue, il peut y avoir 0 ou plusieurs solutions."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Plan de résolution",
+     "importance": 1,
+     "contenu": "1. Nature de l'équation (résolue ? homogène ?).\n2. Intervalles où l'on peut diviser par $a$.\n3. Résoudre l'homogène.\n4. Solution particulière (devinée ou variation de la constante).\n5. Ajuster la constante (Cauchy), recoller si demandé."
+    }
+   ]
+  },
+  {
+   "titre": "Second ordre à coefficients constants",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Équation $ay''+by'+cy=f$",
+     "importance": 2,
+     "contenu": "$a,b,c\\in\\mathbb{K}$, $a\\neq0$ ; solution = fonction deux fois dérivable vérifiant l'équation. Polynôme caractéristique $P=aX^2+bX+c$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Homogène, cas complexe",
+     "importance": 1,
+     "contenu": "Deux racines distinctes $r_1,r_2$ : $\\lambda e^{r_1t}+\\mu e^{r_2t}$. Racine double $r$ : $(\\lambda t+\\mu)e^{rt}$ ($\\lambda,\\mu\\in\\mathbb{C}$)."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Homogène, cas réel",
+     "importance": 1,
+     "contenu": "- $\\Delta>0$ : $\\lambda e^{r_1t}+\\mu e^{r_2t}$ (si $r_2=-r_1$ : aussi $\\lambda\\,\\mathrm{ch}(rt)+\\mu\\,\\mathrm{sh}(rt)$).\n- $\\Delta=0$ : $(\\lambda t+\\mu)e^{rt}$.\n- $\\Delta<0$, racines $\\rho\\pm i\\omega$ : $e^{\\rho t}(\\lambda\\cos\\omega t+\\mu\\sin\\omega t)=Ae^{\\rho t}\\cos(\\omega t+\\varphi)$.\nEx. : $y''+y=0$ : $\\lambda\\cos t+\\mu\\sin t$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Solution générale",
+     "importance": 2,
+     "contenu": "$\\varphi$ solution ⇔ $\\varphi-\\varphi_0$ solution de l'homogène ($\\varphi_0$ solution particulière). Principe de superposition pour $f=f_1+f_2$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Second membre polynomial",
+     "importance": 2,
+     "contenu": "$f=Q$ polynôme : chercher $t^mR(t)$, $\\deg R\\leqslant\\deg Q$, avec $m=0$ si $P(0)\\neq0$, $m=1$ si $P(0)=0\\neq P'(0)$, $m=2$ sinon ; identifier les coefficients."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Second membre $e^{\\alpha t}$",
+     "importance": 1,
+     "contenu": "Chercher $\\lambda e^{\\alpha t}$ si $P(\\alpha)\\neq0$ ; $\\lambda te^{\\alpha t}$ si $\\alpha$ racine simple ; $\\lambda t^2e^{\\alpha t}$ si racine double. Pour $\\cos(\\omega t)$ ou $\\sin(\\omega t)$ : résoudre avec $e^{i\\omega t}$ puis prendre $\\mathrm{Re}$ ou $\\mathrm{Im}$. $\\mathrm{ch}\\,t$, $\\cos^2t$ : linéariser puis superposer."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Problème de Cauchy (ordre 2)",
+     "importance": 1,
+     "contenu": "$f$ continue : unique solution de $y''+ay'+by=f$ avec $y(t_0)=y_0$ et $y'(t_0)=v_0$. On trouve $\\lambda,\\mu$ avec ces deux conditions."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Solutions de $y'+a(t)y=0$ ?",
+   "v": "$t\\mapsto\\lambda e^{-A(t)}$, $A$ primitive de $a$, $\\lambda\\in\\mathbb{K}$."
+  },
+  {
+   "r": "Structure de l'ensemble des solutions de $y'+ay=b$ ?",
+   "v": "Une solution particulière + l'ensemble des solutions homogènes (droite affine)."
+  },
+  {
+   "r": "Principe de la variation de la constante ?",
+   "v": "Chercher $y=\\lambda(t)e^{-A(t)}$ ; on trouve $\\lambda'=be^{A}$."
+  },
+  {
+   "r": "Théorème de Cauchy pour $y'+ay=b$ ?",
+   "v": "$a,b$ continues sur $I$, $t_0\\in I$ : unique solution avec $y(t_0)=y_0$."
+  },
+  {
+   "r": "Une solution de $y'+ay=0$ s'annulant en un point est… ?",
+   "v": "Identiquement nulle."
+  },
+  {
+   "r": "Solutions de $ay''+by'+cy=0$ si $P$ a deux racines distinctes $r_1,r_2$ ?",
+   "v": "$\\lambda e^{r_1t}+\\mu e^{r_2t}$"
+  },
+  {
+   "r": "… si $P$ a une racine double $r$ ?",
+   "v": "$(\\lambda t+\\mu)e^{rt}$"
+  },
+  {
+   "r": "… cas réel avec racines $\\rho\\pm i\\omega$ ?",
+   "v": "$e^{\\rho t}(\\lambda\\cos\\omega t+\\mu\\sin\\omega t)$, $\\lambda,\\mu\\in\\mathbb{R}$"
+  },
+  {
+   "r": "Forme d'une solution particulière pour un second membre $e^{\\alpha t}$ ?",
+   "v": "$\\lambda e^{\\alpha t}$, $\\lambda te^{\\alpha t}$ ou $\\lambda t^2e^{\\alpha t}$ selon que $\\alpha$ n'est pas racine, racine simple, racine double de $P$."
+  },
+  {
+   "r": "Comment traiter un second membre $\\cos(\\omega t)$ ?",
+   "v": "Résoudre avec $e^{i\\omega t}$ puis prendre la partie réelle de la solution particulière."
+  },
+  {
+   "r": "Solutions de $y''+\\omega^2y=0$ ($\\omega>0$) ?",
+   "v": "$\\lambda\\cos\\omega t+\\mu\\sin\\omega t$"
+  },
+  {
+   "r": "Solutions de $y''-\\omega^2y=0$ ($\\omega>0$) ?",
+   "v": "$\\lambda\\,\\mathrm{ch}(\\omega t)+\\mu\\,\\mathrm{sh}(\\omega t)$ (ou $\\lambda e^{\\omega t}+\\mu e^{-\\omega t}$)."
+  },
+  {
+   "r": "Données d'un problème de Cauchy d'ordre 2 ?",
+   "v": "$y(t_0)=y_0$ et $y'(t_0)=v_0$ : solution unique."
+  },
+  {
+   "r": "Principe de superposition ?",
+   "v": "Si le second membre est $f_1+f_2$, une solution particulière est la somme de solutions particulières pour $f_1$ et pour $f_2$."
+  },
+  {
+   "r": "Changement de variable pour $t^2y''+aty'+by=0$ sur $\\mathbb{R}_+^*$ ?",
+   "v": "$t=e^u$, $z(u)=y(e^u)$ : équation à coefficients constants."
+  }
+ ]
+}

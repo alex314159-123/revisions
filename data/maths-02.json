@@ -1,0 +1,1001 @@
+{
+ "id": "maths-02",
+ "matiere": "maths",
+ "ordre": 2,
+ "code": "2",
+ "titre": "Inégalités et trigonométrie",
+ "exercices": [
+  {
+   "num": "2.1",
+   "titre": "Équation fonctionnelle (analyse-synthèse)",
+   "etoiles": 2,
+   "enonce": "On cherche l'ensemble des fonctions $f:\\mathbb{R}\\to\\mathbb{R}$ telles que, pour tout $(x,y)\\in\\mathbb{R}^2$, $$f(x)f(y)-f(xy)=x+y.$$",
+   "questions": [
+    {
+     "t": "**Analyse.** Soit $f$ une solution. Montrer que $f(0)=1$."
+    },
+    {
+     "t": "En déduire que, pour tout $x\\in\\mathbb{R}$, $f(x)=x+1$."
+    },
+    {
+     "t": "**Synthèse.** Conclure."
+    }
+   ],
+   "indication": "Exploiter successivement les couples $(0,0)$ puis $(x,0)$ avant de vérifier le candidat obtenu."
+  },
+  {
+   "num": "2.2",
+   "titre": "Équations fonctionnelles",
+   "etoiles": 3,
+   "enonce": "Déterminer toutes les fonctions $f:\\mathbb{R}\\to\\mathbb{R}$ qui vérifient l'une des propriétés suivantes :",
+   "questions": [
+    {
+     "t": "pour tout $x\\in\\mathbb{R}$, $f(x)+xf(1-x)=1+x$ ;"
+    },
+    {
+     "t": "pour tout $(x,y)\\in\\mathbb{R}^2$, $f(y-f(x))=2-x-y$."
+    }
+   ],
+   "indication": "Dans la première question, confronter les relations associées à $x$ et $1-x$ ; dans la seconde, effectuer le changement de variable $t=y-f(x)$."
+  },
+  {
+   "num": "2.3",
+   "titre": "Inégalité avec paramètre",
+   "etoiles": 1,
+   "enonce": "Soient $(x,y)\\in\\mathbb{R}^2$ et $\\lambda>0$. Montrer que $2xy\\leqslant\\dfrac{x^2}{\\lambda}+\\lambda y^2$.",
+   "indication": "Calculer $\\left(\\frac{x}{\\sqrt\\lambda}-y\\sqrt\\lambda\\right)^2$."
+  },
+  {
+   "num": "2.4",
+   "titre": "Inéquations rationnelles",
+   "etoiles": 2,
+   "enonce": "Résoudre les inéquations suivantes, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\dfrac{x}{x+1}\\leqslant\\dfrac{x+2}{x+3}$"
+    },
+    {
+     "t": "$\\dfrac{x+5}{x^2-1}\\geqslant1$"
+    }
+   ],
+   "indication": "Tout ramener dans un même membre puis dresser un tableau de signes."
+  },
+  {
+   "num": "2.5",
+   "titre": "Majoration d'une somme",
+   "etoiles": 2,
+   "enonce": "Montrer que, pour tout $x\\in]0,1[$, $x(1-x)\\leqslant\\frac14$. En déduire que, pour tout $n\\in\\mathbb{N}$, $\\displaystyle\\sum_{k=0}^{n}x^k(1-x)^k\\leqslant\\frac43$.",
+   "indication": "Compléter le carré, puis majorer une somme géométrique."
+  },
+  {
+   "num": "2.6",
+   "titre": "Inégalités avec des racines",
+   "etoiles": 2,
+   "enonce": "Soit $(x,y)\\in\\mathbb{R}_+^2$.",
+   "questions": [
+    {
+     "t": "Montrer que $\\sqrt{x+y}\\leqslant\\sqrt x+\\sqrt y$."
+    },
+    {
+     "t": "En déduire que, si $x\\geqslant y$, alors $\\sqrt x-\\sqrt y\\leqslant\\sqrt{x-y}$."
+    },
+    {
+     "t": "En déduire que $\\left|\\sqrt x-\\sqrt y\\right|\\leqslant\\sqrt{|x-y|}$."
+    }
+   ],
+   "indication": "Élever au carré, puis distinguer l'ordre de $x$ et $y$."
+  },
+  {
+   "num": "2.7",
+   "titre": "Inéquation avec valeurs absolues",
+   "etoiles": 2,
+   "enonce": "Résoudre l'inéquation $|2x-4|<|x-1|$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Élever au carré (les deux membres sont positifs)."
+  },
+  {
+   "num": "2.8",
+   "titre": "Encadrement de l'exponentielle",
+   "etoiles": 2,
+   "enonce": "Montrer que, pour tout $x\\in[0,1]$, $x\\leqslant e^x-1\\leqslant xe^x$.",
+   "indication": "Étudier les variations de deux différences simples."
+  },
+  {
+   "num": "2.9",
+   "titre": "Concavité du logarithme",
+   "etoiles": 2,
+   "enonce": "Montrer que pour tout $(x,y)\\in(\\mathbb{R}_+^*)^2$, $$\\frac12\\big(\\ln(x)+\\ln(y)\\big)\\leqslant\\ln\\left(\\frac{x+y}{2}\\right).$$",
+   "indication": "Exploiter l'inégalité arithmético-géométrique $\\sqrt{xy}\\leqslant\\frac{x+y}{2}$."
+  },
+  {
+   "num": "2.10",
+   "titre": "Encadrement de ln(1+x)",
+   "etoiles": 2,
+   "enonce": "Montrer que, pour tout $x\\in\\mathbb{R}_+$, $$x-\\frac{x^2}{2}\\leqslant\\ln(1+x)\\leqslant x.$$",
+   "indication": "Étudier les variations de $x\\mapsto\\ln(1+x)-x$ et $x\\mapsto\\ln(1+x)-x+\\frac{x^2}{2}$."
+  },
+  {
+   "num": "2.11",
+   "titre": "Inégalités de type Bernoulli",
+   "etoiles": 3,
+   "enonce": "Soit $x\\in[0,1]$. Montrer que, pour tout $n\\in\\mathbb{N}$, $(1-x)^n\\geqslant1-nx$ et $(1-x)^n\\leqslant\\dfrac{1}{1+nx}$.",
+   "indication": "Raisonner par récurrence en utilisant $0\\leqslant1-x\\leqslant1$."
+  },
+  {
+   "num": "2.12",
+   "titre": "Encadrement d'une suite récurrente",
+   "etoiles": 3,
+   "enonce": "On définit $(u_n)$ par $u_0=u_1=1$ et, pour tout $n\\in\\mathbb{N}$, $u_{n+2}=(n+1)(u_{n+1}+u_n)$. Montrer que, pour tout $n\\in\\mathbb{N}^*$, $(n-1)!\\leqslant u_n\\leqslant n!$.",
+   "indication": "Mener simultanément les deux inégalités par récurrence (double)."
+  },
+  {
+   "num": "2.13",
+   "titre": "Récurrence forte",
+   "etoiles": 3,
+   "enonce": "On définit $(u_n)$ par $u_0=1$ et, pour tout $n\\in\\mathbb{N}$, $u_{n+1}=u_0+\\dots+u_n$. Montrer que, pour tout $n\\in\\mathbb{N}$, $u_n\\leqslant n!$.",
+   "indication": "Comparer les relations obtenues à deux rangs consécutifs avant de raisonner par récurrence."
+  },
+  {
+   "num": "2.14",
+   "titre": "Somme de 1/√k",
+   "etoiles": 3,
+   "enonce": "Montrer que, pour tout $n\\in\\mathbb{N}^*$, $1+\\frac{1}{\\sqrt2}+\\dots+\\frac{1}{\\sqrt n}<2\\sqrt n$.",
+   "indication": "Comparer $1/\\sqrt k$ à une différence faisant intervenir $\\sqrt k$ et $\\sqrt{k-1}$."
+  },
+  {
+   "num": "2.15",
+   "titre": "Encadrement de Σ√k",
+   "etoiles": 3,
+   "enonce": "Montrer que, pour tout $n\\in\\mathbb{N}^*$, $$\\frac{(2n+1)\\sqrt n}{3}\\leqslant\\sum_{k=1}^{n}\\sqrt k\\leqslant\\frac{(2n+2)\\sqrt n}{3}.$$",
+   "indication": "Raisonner par récurrence et comparer les accroissements des trois expressions."
+  },
+  {
+   "num": "2.16",
+   "titre": "Inéquations avec racines",
+   "etoiles": 3,
+   "enonce": "Résoudre les inéquations suivantes, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\sqrt{2x-x^2}\\leqslant x-1$"
+    },
+    {
+     "t": "$x+\\sqrt{x+1}<5$"
+    },
+    {
+     "t": "$\\sqrt{x^2-3x+2}<x-3$"
+    }
+   ],
+   "indication": "Déterminer d'abord le domaine et le signe des deux membres avant d'élever au carré."
+  },
+  {
+   "num": "2.17",
+   "titre": "Inéquation à paramètre",
+   "etoiles": 3,
+   "enonce": "Soit $m\\in\\mathbb{R}$. Résoudre, en fonction de $m$, l'inéquation $\\sqrt{1+x^2}-x\\leqslant m$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Discuter d'abord le signe de $m+x$, puis élever au carré lorsque cela est permis."
+  },
+  {
+   "num": "2.18",
+   "titre": "Inégalité arithmético-géométrique",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $(x,y)\\in\\mathbb{R}_+^2$, $\\sqrt{xy}\\leqslant\\frac{x+y}{2}$."
+    },
+    {
+     "t": "En déduire que, pour tout $(x,y)\\in(\\mathbb{R}_+^*)^2$, $\\dfrac{x}{x^4+y^2}+\\dfrac{y}{x^2+y^4}\\leqslant\\dfrac{1}{xy}$."
+    }
+   ],
+   "indication": "Appliquer la première inégalité aux termes qui apparaissent dans les dénominateurs."
+  },
+  {
+   "num": "2.19",
+   "titre": "Somme des inverses",
+   "etoiles": 3,
+   "enonce": "Soit $(a,b,c)\\in(\\mathbb{R}_+^*)^3$ et posons $s=a+b+c$.",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $(x,y)\\in(\\mathbb{R}_+^*)^2$, $\\frac xy+\\frac yx\\geqslant2$."
+    },
+    {
+     "t": "En déduire : $\\frac1a+\\frac1b+\\frac1c\\geqslant6-s$ et $\\frac1a+\\frac1b+\\frac1c\\geqslant\\frac9s$."
+    }
+   ],
+   "indication": "Choisir judicieusement les couples auxquels appliquer la première inégalité."
+  },
+  {
+   "num": "2.20",
+   "titre": "Inégalité sur des quotients",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $(x,y)\\in\\mathbb{R}^2$, $4xy\\leqslant(x+y)^2$."
+    },
+    {
+     "t": "En déduire que, pour tout $(x,y,z)\\in(\\mathbb{R}_+^*)^3$, $\\dfrac{xy}{x+y}+\\dfrac{xz}{x+z}+\\dfrac{yz}{y+z}\\leqslant\\dfrac{x+y+z}{2}$."
+    }
+   ],
+   "indication": "Appliquer la première inégalité à chaque quotient."
+  },
+  {
+   "num": "2.21",
+   "titre": "Inéquations avec valeurs absolues",
+   "etoiles": 3,
+   "enonce": "Résoudre les inéquations suivantes, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$|x-1|\\leqslant|2x+1|+1$"
+    },
+    {
+     "t": "$x+\\frac1x\\leqslant|x+4|+3$"
+    },
+    {
+     "t": "$x^2-4|x|+3>0$"
+    },
+    {
+     "t": "$\\sqrt{|x-3|}\\leqslant x-1$"
+    }
+   ],
+   "indication": "Préciser les domaines puis discuter les signes, ou poser $u=|x|$ selon les questions."
+  },
+  {
+   "num": "2.22",
+   "titre": "Inégalités classiques",
+   "etoiles": 3,
+   "enonce": "Démontrer les inégalités suivantes :",
+   "questions": [
+    {
+     "t": "pour tout $x\\geqslant1$, $\\ln(x)\\leqslant\\sqrt x$ ;"
+    },
+    {
+     "t": "pour tout $x\\geqslant0$, $x-\\frac{x^3}{6}\\leqslant\\sin(x)\\leqslant x$ ;"
+    },
+    {
+     "t": "pour tout $x\\leqslant0$, $1-x+\\frac{x^2}{2}\\leqslant e^{-x}$ ;"
+    },
+    {
+     "t": "pour tout $(n,x)\\in\\mathbb{N}\\times\\mathbb{R}_+$, $x^{n+1}\\geqslant(n+1)x-n$."
+    }
+   ],
+   "indication": "Étudier des différences de fonctions et traiter la dernière inégalité par récurrence."
+  },
+  {
+   "num": "2.23",
+   "titre": "Inégalité avec l'exponentielle",
+   "etoiles": 3,
+   "enonce": "Montrer que, pour tout $x\\in\\mathbb{R}^*$, $\\dfrac{e^x-1}{x}\\geqslant x+e-2$.",
+   "indication": "Séparer les cas $x>0$ et $x<0$, puis étudier une fonction auxiliaire."
+  },
+  {
+   "num": "2.24",
+   "titre": "Limite d'une somme de sinus",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $x\\in\\mathbb{R}_+$, $x-\\frac{x^3}{6}\\leqslant\\sin(x)\\leqslant x$."
+    },
+    {
+     "t": "On pose, pour $n\\in\\mathbb{N}^*$, $S_n:=\\displaystyle\\sum_{k=0}^{n}\\sin\\left(\\frac{k}{n^2}\\right)$. En déduire que $(S_n)$ converge et déterminer sa limite."
+    }
+   ],
+   "indication": "Exploiter l'inégalité précédente pour encadrer $S_n$."
+  },
+  {
+   "num": "2.25",
+   "titre": "Norme infinie",
+   "etoiles": 3,
+   "enonce": "Pour tout $x=(x_i)_{1\\leqslant i\\leqslant n}\\in\\mathbb{R}^n$, on pose $\\|x\\|:=\\max_{1\\leqslant i\\leqslant n}|x_i|$. Montrer que $\\forall(x,y)\\in(\\mathbb{R}^n)^2$, $\\|x+y\\|\\leqslant\\|x\\|+\\|y\\|$.",
+   "indication": "Raisonner coordonnée par coordonnée."
+  },
+  {
+   "num": "2.26",
+   "titre": "Fonction croissante et périodique",
+   "etoiles": 3,
+   "enonce": "Que dire d'une fonction $f:\\mathbb{R}\\to\\mathbb{R}$ croissante et périodique ?",
+   "indication": "Montrer que $f$ est constante."
+  },
+  {
+   "num": "2.27",
+   "titre": "Inéquations avec √x",
+   "etoiles": 4,
+   "enonce": "Résoudre les inéquations suivantes, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\dfrac{x+1}{2}-\\sqrt x\\leqslant\\dfrac{(x-1)^2}{8}$"
+    },
+    {
+     "t": "$\\dfrac{(x-1)^2}{8x}\\leqslant\\dfrac{x+1}{2}-\\sqrt x$"
+    }
+   ],
+   "indication": "Poser $t=\\sqrt x$ après avoir précisé le domaine."
+  },
+  {
+   "num": "2.28",
+   "titre": "Inégalité de Schur",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout $(a,b,c)\\in\\mathbb{R}_+^3$, $(a+b+c)^3+9abc\\geqslant4(a+b+c)(ab+ac+bc)$.",
+   "indication": "Ordonner $a$, $b$ et $c$, puis chercher une factorisation après développement."
+  },
+  {
+   "num": "2.29",
+   "titre": "Inégalité cyclique",
+   "etoiles": 4,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $(x,y,z)\\in(\\mathbb{R}_+^*)^3$, $\\frac{x^2}{y^2}+\\frac{y^2}{z^2}\\geqslant2\\frac xz$."
+    },
+    {
+     "t": "En déduire que $\\frac{x^2}{y^2}+\\frac{y^2}{z^2}+\\frac{z^2}{x^2}\\geqslant\\frac xz+\\frac yx+\\frac zy$."
+    }
+   ],
+   "indication": "Sommer trois versions obtenues par permutation circulaire."
+  },
+  {
+   "num": "2.30",
+   "titre": "Composées et monotonie",
+   "etoiles": 4,
+   "enonce": "Soit $f:\\mathbb{R}\\to\\mathbb{R}$ telle que $f\\circ f$ est croissante et $f\\circ f\\circ f$ est strictement décroissante. Montrer que $f$ est strictement décroissante.",
+   "indication": "Établir d'abord l'injectivité de $f$, puis comparer les images de deux réels ordonnés."
+  },
+  {
+   "num": "2.31",
+   "titre": "Inégalité de Young",
+   "etoiles": 4,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $x\\in\\mathbb{R}_+^*$ et tout $y\\in\\mathbb{R}$, $xy\\leqslant x\\ln(x)+e^{y-1}$."
+    },
+    {
+     "t": "En déduire que, pour tout $(x,y)\\in(\\mathbb{R}_+^*)^2$ et tout $z\\in\\mathbb{R}$, $xyz\\leqslant x\\ln(x)+e^{x\\ln(x)-1}+y\\ln(y)+e^{y\\ln(y)-1}+e^{z-1}$."
+    }
+   ],
+   "indication": "Pour la première question, étudier le membre de droite comme fonction de $y$, puis réutiliser l'inégalité obtenue."
+  },
+  {
+   "num": "2.32",
+   "titre": "Exponentielle et sommes partielles",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout $n\\in\\mathbb{N}$ et tout $x\\in\\mathbb{R}_+$, $e^x\\geqslant\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}$.",
+   "indication": "Raisonner par récurrence sur $n$ en étudiant la dérivée de la différence."
+  },
+  {
+   "num": "2.33",
+   "titre": "Inégalité de Cauchy-Schwarz",
+   "etoiles": 4,
+   "enonce": "Soient $(x_k)$ et $(y_k)$ deux éléments de $\\mathbb{R}^n$. Montrer que $$\\sum_{k=1}^{n}x_ky_k\\leqslant\\left|\\sum_{k=1}^{n}x_ky_k\\right|\\leqslant\\sqrt{\\sum_{k=1}^{n}x_k^2}\\sqrt{\\sum_{k=1}^{n}y_k^2}.$$ Étudier les cas d'égalité.",
+   "indication": "Étudier le signe de $t\\mapsto\\sum_{k=1}^{n}(x_k+ty_k)^2$, qui est le plus souvent un trinôme du second degré."
+  },
+  {
+   "num": "2.34",
+   "titre": "Somme et somme des inverses",
+   "etoiles": 3,
+   "enonce": "Soit $(a_i)\\in(\\mathbb{R}_+^*)^n$. Montrer que $\\displaystyle\\left(\\sum_{i=1}^{n}a_i\\right)\\left(\\sum_{i=1}^{n}\\frac1{a_i}\\right)\\geqslant n^2$. Étudier les cas d'égalité.",
+   "indication": "Utiliser l'inégalité de Cauchy-Schwarz."
+  },
+  {
+   "num": "2.35",
+   "titre": "Partie entière d'une somme",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $x\\in\\mathbb{R}$ et tout $k\\in\\mathbb{Z}$, $\\lfloor x+k\\rfloor=\\lfloor x\\rfloor+k$."
+    },
+    {
+     "t": "Trouver $(x,y)\\in\\mathbb{R}^2$ tel que $\\lfloor x\\rfloor+\\lfloor y\\rfloor\\neq\\lfloor x+y\\rfloor$."
+    },
+    {
+     "t": "Montrer que, pour tout $(x,y)\\in\\mathbb{R}^2$, $\\lfloor x\\rfloor+\\lfloor y\\rfloor\\leqslant\\lfloor x+y\\rfloor\\leqslant\\lfloor x\\rfloor+\\lfloor y\\rfloor+1$."
+    }
+   ],
+   "indication": "Encadrer chaque réel par sa partie entière et l'entier suivant."
+  },
+  {
+   "num": "2.36",
+   "titre": "Équation avec partie entière",
+   "etoiles": 2,
+   "enonce": "Résoudre l'équation $\\lfloor3x\\rfloor=2-\\lfloor x\\rfloor$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Poser $n=\\lfloor x\\rfloor$ puis encadrer simultanément $x$ et $3x$."
+  },
+  {
+   "num": "2.37",
+   "titre": "Partie entière de x et de −x",
+   "etoiles": 2,
+   "enonce": "Soient $x$ et $y$ deux nombres réels.",
+   "questions": [
+    {
+     "t": "Montrer que $\\lfloor x+y\\rfloor\\geqslant\\lfloor x\\rfloor+\\lfloor y\\rfloor$."
+    },
+    {
+     "t": "Calculer $\\lfloor x\\rfloor+\\lfloor-x\\rfloor$."
+    }
+   ],
+   "indication": "Utiliser la croissance de la partie entière, et distinguer selon que $x$ est entier ou non."
+  },
+  {
+   "num": "2.38",
+   "titre": "Équation avec partie entière d'une racine",
+   "etoiles": 2,
+   "enonce": "Résoudre l'équation $\\left\\lfloor\\sqrt{1+x^2}\\right\\rfloor=2$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Exploiter la caractérisation de la partie entière : $n=\\lfloor y\\rfloor\\iff n\\leqslant y<n+1$."
+  },
+  {
+   "num": "2.39",
+   "titre": "Encadrement par des puissances de 2",
+   "etoiles": 2,
+   "enonce": "Montrer que $\\forall n\\in\\mathbb{N}^*$, $\\exists!\\,p\\in\\mathbb{N}$, $2^p\\leqslant n<2^{p+1}$.",
+   "indication": "Utiliser la partie entière de $\\log_2(n)$."
+  },
+  {
+   "num": "2.40",
+   "titre": "Partie entière d'un carré",
+   "etoiles": 3,
+   "enonce": "Soit $n\\in\\mathbb{N}$. Montrer que $\\left\\lfloor\\left(\\sqrt n+\\sqrt{n+1}\\right)^2\\right\\rfloor=4n+1$.",
+   "indication": "Encadrer $2\\sqrt{n(n+1)}$ entre deux entiers consécutifs."
+  },
+  {
+   "num": "2.41",
+   "titre": "Équation ⌊x−4⌋ = ⌊2x−1⌋",
+   "etoiles": 3,
+   "enonce": "Soit $x\\in\\mathbb{R}$ et posons $n=\\lfloor x\\rfloor$.",
+   "questions": [
+    {
+     "t": "Exprimer en fonction de $n$ les quantités $\\lfloor x-4\\rfloor$ et $\\lfloor2x-1\\rfloor$."
+    },
+    {
+     "t": "Résoudre l'équation $\\lfloor x-4\\rfloor=\\lfloor2x-1\\rfloor$."
+    }
+   ],
+   "indication": "Distinguer les cas $x\\in[n,n+\\frac12[$ et $x\\in[n+\\frac12,n+1[$."
+  },
+  {
+   "num": "2.42",
+   "titre": "Équation ⌊√(x²+x)⌋ = ⌊x⌋",
+   "etoiles": 3,
+   "enonce": "Résoudre l'équation $\\left\\lfloor\\sqrt{x^2+x}\\right\\rfloor=\\lfloor x\\rfloor$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Poser $n=\\lfloor x\\rfloor$ et écrire $x=n+d$ avec $d\\in[0,1[$."
+  },
+  {
+   "num": "2.43",
+   "titre": "Identité ⌊x/2⌋ + ⌊(x+1)/2⌋",
+   "etoiles": 3,
+   "enonce": "Montrer que, pour tout $x\\in\\mathbb{R}$, $\\left\\lfloor\\frac x2\\right\\rfloor+\\left\\lfloor\\frac{x+1}{2}\\right\\rfloor=\\lfloor x\\rfloor$.",
+   "indication": "Distinguer les cas selon la parité de $\\lfloor x\\rfloor$."
+  },
+  {
+   "num": "2.44",
+   "titre": "Identité ⌊⌊nx⌋/n⌋",
+   "etoiles": 3,
+   "enonce": "Montrer que, pour tout $(n,x)\\in\\mathbb{N}^*\\times\\mathbb{R}$, $\\left\\lfloor\\frac{\\lfloor nx\\rfloor}{n}\\right\\rfloor=\\lfloor x\\rfloor$.",
+   "indication": "Partir de l'encadrement $\\lfloor x\\rfloor\\leqslant x<\\lfloor x\\rfloor+1$."
+  },
+  {
+   "num": "2.45",
+   "titre": "Somme télescopique de parties entières",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Pour tout $x\\in\\mathbb{R}$, montrer que $\\lfloor x\\rfloor+\\left\\lfloor x+\\frac12\\right\\rfloor=\\lfloor2x\\rfloor$."
+    },
+    {
+     "t": "Soient $x\\in\\mathbb{R}$ et $n\\in\\mathbb{N}$. Simplifier $\\displaystyle\\sum_{k=0}^{n}\\left\\lfloor\\frac{x+2^k}{2^{k+1}}\\right\\rfloor$."
+    }
+   ],
+   "indication": "Pour 1, poser $n:=\\lfloor x\\rfloor$ et distinguer $x\\in[n,n+\\frac12[$ et $x\\in[n+\\frac12,n+1[$. Pour 2, utiliser la question précédente pour obtenir une somme télescopique."
+  },
+  {
+   "num": "2.46",
+   "titre": "Somme de ⌊√k⌋",
+   "etoiles": 3,
+   "enonce": "Soit $n\\geqslant2$. Calculer $S_n:=\\displaystyle\\sum_{k=1}^{n^2-1}\\left\\lfloor\\sqrt k\\right\\rfloor$.",
+   "indication": "Découper la somme en sous-sommes pour lesquelles $k\\mapsto\\lfloor\\sqrt k\\rfloor$ est constante."
+  },
+  {
+   "num": "2.47",
+   "titre": "Existence et unicité d'un entier",
+   "etoiles": 3,
+   "enonce": "Soit $\\lambda\\in[0,1[$. Montrer qu'il existe un unique $n\\in\\mathbb{N}^*$ tel que $\\frac{n-1}{n}\\leqslant\\lambda<\\frac{n}{n+1}$.",
+   "indication": "Montrer et utiliser le fait que $x\\mapsto\\frac{x-1}{x}$ est strictement croissante sur $\\mathbb{R}_+^*$."
+  },
+  {
+   "num": "2.48",
+   "titre": "Radicaux imbriqués",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout $n\\in\\mathbb{N}^*$, $$\\left\\lfloor\\sqrt{n^2+\\sqrt{4n^2+\\sqrt{16n^2+\\sqrt{64n^2+1}}}}\\right\\rfloor=n.$$",
+   "indication": "Encadrer successivement les radicaux, en partant du plus intérieur."
+  },
+  {
+   "num": "2.49",
+   "titre": "Somme de parties entières (1)",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout $(n,x)\\in\\mathbb{N}^*\\times\\mathbb{R}$, $\\displaystyle\\sum_{k=0}^{n-1}\\left\\lfloor\\frac{x+k}{n}\\right\\rfloor=\\lfloor x\\rfloor$.",
+   "indication": "Utiliser la division euclidienne de $\\lfloor x\\rfloor$ par $n$."
+  },
+  {
+   "num": "2.50",
+   "titre": "Principe des tiroirs",
+   "etoiles": 4,
+   "enonce": "Soit $n\\in\\mathbb{N}^*$ et $(x_1,\\dots,x_n)\\in\\mathbb{R}^n$. Montrer qu'il existe $(i,j)\\in[\\![0,n]\\!]^2$ avec $i<j$ et $m\\in\\mathbb{Z}$ tels que $|x_{i+1}+\\dots+x_j-m|\\leqslant\\frac{1}{n+1}$.",
+   "indication": "Considérer les parties fractionnaires des sommes partielles et appliquer un principe des tiroirs."
+  },
+  {
+   "num": "2.51",
+   "titre": "Identité d'Hermite",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout $(n,x)\\in\\mathbb{N}^*\\times\\mathbb{R}$, $\\displaystyle\\sum_{k=0}^{n-1}\\left\\lfloor x+\\frac kn\\right\\rfloor=\\lfloor nx\\rfloor$.",
+   "indication": "Poser $m:=\\lfloor x\\rfloor$, puis introduire l'entier $p\\in[\\![0,n-1]\\!]$ tel que $x\\in[m+\\frac pn,m+\\frac{p+1}{n}[$."
+  },
+  {
+   "num": "2.52",
+   "titre": "Racines k-ièmes et logarithmes",
+   "etoiles": 5,
+   "enonce": "Soit $n\\geqslant2$. Montrer que $\\displaystyle\\sum_{k=2}^{n}\\left\\lfloor\\sqrt[k]{n}\\right\\rfloor=\\sum_{k=2}^{n}\\lfloor\\log_k(n)\\rfloor$.",
+   "indication": "Compter les couples $(k,p)$ tels que $k^p\\leqslant n$."
+  },
+  {
+   "num": "2.53",
+   "titre": "Retrouver un angle",
+   "etoiles": 2,
+   "enonce": "Soit $x\\in\\left]0,\\frac\\pi2\\right[$ tel que $\\cos(x)=\\dfrac{\\sqrt6+\\sqrt2}{4}$. Calculer $\\cos(2x)$, puis en déduire la valeur de $x$.",
+   "indication": "Utiliser une formule de duplication puis l'injectivité de $\\cos$ sur l'intervalle considéré."
+  },
+  {
+   "num": "2.54",
+   "titre": "Valeur de tan(π/8)",
+   "etoiles": 2,
+   "enonce": "Calculer la valeur exacte de $\\tan\\left(\\frac\\pi8\\right)$.",
+   "indication": "Utiliser $\\tan\\left(\\frac\\pi4\\right)=1$ et une formule de duplication."
+  },
+  {
+   "num": "2.55",
+   "titre": "Équations trigonométriques (1)",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $x\\in]-\\pi,\\pi]$ :",
+   "questions": [
+    {
+     "t": "$\\sin(x)+\\sin(2x)=0$"
+    },
+    {
+     "t": "$\\cos(3x)-\\cos(2x)=0$"
+    }
+   ],
+   "indication": "Factoriser à l'aide des formules somme-produit."
+  },
+  {
+   "num": "2.56",
+   "titre": "Équations a cos + b sin",
+   "etoiles": 2,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\cos(x)-\\sqrt3\\sin(x)=0$"
+    },
+    {
+     "t": "$\\sqrt6\\cos(2x)+\\sqrt2\\sin(2x)=-2$"
+    }
+   ],
+   "indication": "Mettre chaque combinaison linéaire sous la forme $A\\cos(x-\\varphi)$."
+  },
+  {
+   "num": "2.57",
+   "titre": "|cos| + |sin| ≥ 1",
+   "etoiles": 2,
+   "enonce": "Montrer que, pour tout $\\theta\\in\\mathbb{R}$, $|\\cos(\\theta)|+|\\sin(\\theta)|\\geqslant1$.",
+   "indication": "Élever au carré en utilisant $\\cos^2(\\theta)+\\sin^2(\\theta)=1$."
+  },
+  {
+   "num": "2.58",
+   "titre": "Équation sin = cos",
+   "etoiles": 2,
+   "enonce": "Résoudre l'équation $\\sin\\left(x+\\frac{3\\pi}{4}\\right)=\\cos\\left(2x-\\frac\\pi3\\right)$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Écrire $\\cos(y)=\\sin\\left(\\frac\\pi2-y\\right)$, puis utiliser $\\sin a=\\sin b\\iff a\\equiv b$ ou $a\\equiv\\pi-b\\ [2\\pi]$."
+  },
+  {
+   "num": "2.59",
+   "titre": "Inéquation du second degré en sin",
+   "etoiles": 2,
+   "enonce": "Résoudre l'inéquation $2\\sin^2(x)+3\\sin(x)-2\\geqslant0$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Poser $u=\\sin(x)$ en tenant compte de $u\\in[-1,1]$."
+  },
+  {
+   "num": "2.60",
+   "titre": "Étude d'une fonction trigonométrique",
+   "etoiles": 2,
+   "enonce": "Soit $f:x\\mapsto\\dfrac{\\cos(x)+\\sin(x)}{\\cos(x)-\\sin(x)}$.",
+   "questions": [
+    {
+     "t": "Déterminer le domaine de définition $D$ de $f$."
+    },
+    {
+     "t": "On admet que $f$ est dérivable. Calculer $f'(x)$ pour tout $x\\in D$."
+    },
+    {
+     "t": "Étudier les variations de $f$."
+    }
+   ],
+   "indication": "Utiliser les formules d'addition, puis simplifier le numérateur de $f'$."
+  },
+  {
+   "num": "2.61",
+   "titre": "Angle π/12",
+   "etoiles": 2,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Calculer $\\cos\\left(\\frac{\\pi}{12}\\right)$ et $\\tan\\left(\\frac{\\pi}{12}\\right)$."
+    },
+    {
+     "t": "Soit $n\\geqslant13$ et $x_1<\\dots<x_n$ des réels. Montrer qu'il existe $i\\in[\\![1,n-1]\\!]$ tel que $\\dfrac{x_{i+1}-x_i}{1+x_ix_{i+1}}<2-\\sqrt3$.",
+     "dur": true
+    }
+   ],
+   "indication": "Remarquer que $2\\times\\frac{\\pi}{12}=\\frac\\pi6$. Pour la seconde question, comparer des écarts d'arctangentes."
+  },
+  {
+   "num": "2.62",
+   "titre": "Encadrement de tan",
+   "etoiles": 3,
+   "enonce": "Montrer que, pour tout $x\\in\\left[0,\\frac\\pi4\\right]$, $x\\leqslant\\tan(x)\\leqslant\\frac{4x}{\\pi}$.",
+   "indication": "Étudier les variations de deux différences (ou utiliser la convexité de $\\tan$)."
+  },
+  {
+   "num": "2.63",
+   "titre": "Équations trigonométriques (2)",
+   "etoiles": 3,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\sin(x)+\\sin(5x)=\\sqrt3\\cos(2x)$"
+    },
+    {
+     "t": "$\\cos(x)-\\cos(3x)+\\cos(5x)=0$"
+    }
+   ],
+   "indication": "Regrouper les termes symétriques à l'aide des formules somme-produit."
+  },
+  {
+   "num": "2.64",
+   "titre": "Équations trigonométriques (3)",
+   "etoiles": 3,
+   "enonce": "Résoudre les équations suivantes, d'inconnue $x\\in\\mathbb{R}$ :",
+   "questions": [
+    {
+     "t": "$\\tan(2x)=3\\tan(x)$"
+    },
+    {
+     "t": "$2\\sin^2(x)+\\sin^2(2x)=2$"
+    }
+   ],
+   "indication": "Préciser les domaines, puis ramener chaque équation à une expression polynomiale en $\\tan(x)$ ou $\\sin^2(x)$."
+  },
+  {
+   "num": "2.65",
+   "titre": "cos³ + sin³ = 1",
+   "etoiles": 3,
+   "enonce": "Résoudre l'équation $\\cos^3(x)+\\sin^3(x)=1$, d'inconnue $x\\in\\mathbb{R}$.",
+   "indication": "Factoriser une somme de cubes et utiliser $\\cos^2(x)+\\sin^2(x)=1$."
+  },
+  {
+   "num": "2.66",
+   "titre": "Angles et tangentes",
+   "etoiles": 3,
+   "enonce": "",
+   "questions": [
+    {
+     "t": "Montrer qu'il existe un unique $(\\theta,\\varphi)\\in\\left[0,\\frac\\pi2\\right[^2$ tel que $\\tan(\\theta)=\\frac17$ et $\\tan(\\varphi)=2$."
+    },
+    {
+     "t": "Calculer $\\tan(\\theta+2\\varphi)$. En déduire la valeur de $\\theta+2\\varphi$."
+    },
+    {
+     "t": "Calculer $\\cos(\\varphi)$."
+    },
+    {
+     "t": "Montrer qu'il existe un unique $\\alpha\\in\\left]0,\\frac\\pi2\\right[$ tel que $\\cos(\\alpha)=\\frac35$."
+    },
+    {
+     "t": "Exprimer $\\theta$ et $\\varphi$ en fonction de $\\alpha$."
+    }
+   ],
+   "indication": "Combiner monotonie sur le premier quadrant, Pythagore et formules d'addition."
+  },
+  {
+   "num": "2.67",
+   "titre": "Périodicité",
+   "etoiles": 4,
+   "enonce": "Soit $\\alpha\\in\\mathbb{R}$.",
+   "questions": [
+    {
+     "t": "Montrer que $x\\mapsto\\cos(x)+\\cos(\\alpha x)$ est périodique si et seulement si $\\alpha\\in\\mathbb{Q}$."
+    },
+    {
+     "t": "Même question pour $x\\mapsto\\sin(x)+\\sin(\\alpha x)$."
+    }
+   ],
+   "indication": "Partir d'une période commune dans un sens et, dans l'autre, exploiter les identités somme-produit."
+  },
+  {
+   "num": "2.68",
+   "titre": "Radicaux et cosinus",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout entier $n\\geqslant2$, $2\\cos\\left(\\frac{\\pi}{2^n}\\right)=\\sqrt{2+\\sqrt{2+\\dots+\\sqrt2}}$, où le membre de droite comporte $n-1$ radicaux.",
+   "indication": "Itérer la formule de l'angle moitié en contrôlant le signe du cosinus."
+  },
+  {
+   "num": "2.69",
+   "titre": "Maximum de eᵗ sin t",
+   "etoiles": 4,
+   "enonce": "Montrer que, pour tout $t\\in[0,\\pi]$, $e^t\\sin(t)\\leqslant\\dfrac{e^{3\\pi/4}}{\\sqrt2}$.",
+   "indication": "Étudier les variations de $t\\mapsto e^t\\sin(t)$ sur $[0,\\pi]$."
+  },
+  {
+   "num": "2.70",
+   "titre": "sin x = (√5−1)/4",
+   "etoiles": 4,
+   "enonce": "Résoudre l'équation $\\sin(x)=\\dfrac{\\sqrt5-1}{4}$, d'inconnue $x\\in\\left]\\frac\\pi2,\\pi\\right[$.",
+   "indication": "Si $x$ est une solution, calculer $\\cos(4x)$."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Raisonnements",
+   "elements": [
+    {
+     "type": "Méthode",
+     "nom": "Analyse-synthèse",
+     "importance": 1,
+     "contenu": "Résoudre = trouver **l'ensemble** des solutions. Éviter les équivalences hasardeuses (élévation au carré…).\n- **Analyse** : on suppose $x$ solution et on en déduit des conditions nécessaires → liste de candidats.\n- **Synthèse** : on vérifie chaque candidat.\nEx. : $x-1=\\sqrt{x^2+1}$ n'a pas de solution ; $x=\\sqrt{2-x}$ a pour seule solution $1$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Discussion selon un paramètre",
+     "importance": 1,
+     "contenu": "Les paramètres ne sont pas des inconnues : on ne choisit pas leur valeur. Les solutions (et leur nombre) en dépendent : il faut **discuter** selon les cas. Ex. : $z+|z|=a+ib$."
+    }
+   ]
+  },
+  {
+   "titre": "Inégalités dans ℝ",
+   "elements": [
+    {
+     "type": "Proposition",
+     "nom": "Règles de calcul",
+     "importance": 1,
+     "contenu": "- On peut **additionner** des inégalités de même sens.\n- Multiplier par $c\\geqslant0$ conserve le sens ; par $c<0$ l'inverse.\n- On ne peut multiplier deux inégalités que si tout est **positif** : $0\\leqslant a\\leqslant c$, $0\\leqslant b\\leqslant d$ ⇒ $ab\\leqslant cd$.\n- $0\\leqslant a\\leqslant b$ ⇒ $a^n\\leqslant b^n$ ; $0<a<b$ ⇒ $\\frac1b<\\frac1a$.\n- On ne soustrait pas et on ne divise pas des inégalités.\n- Versions strictes analogues."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Inégalités classiques",
+     "importance": 1,
+     "contenu": "- $x^2\\geqslant0$ ; $x,y$ de même signe ⇔ $xy\\geqslant0$.\n- $\\sqrt{ab}\\leqslant\\frac{a+b}{2}$ pour $a,b\\geqslant0$ (car $(\\sqrt a-\\sqrt b)^2\\geqslant0$) ; $x+\\frac1x\\geqslant2$ pour $x>0$.\n- $xy\\leqslant|xy|\\leqslant\\frac{x^2+y^2}{2}$.\nRéflexe : pour montrer $A\\leqslant B$, étudier le signe de $B-A$ (souvent un carré)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Intervalles",
+     "importance": 2,
+     "contenu": "$[a,b]$, $]a,b[$, $[a,b[$, $]a,b]$, $[a,+\\infty[$, $]-\\infty,b]$, etc. $\\overline I$ : intervalle fermé de mêmes extrémités, $\\mathring I$ : ouvert."
+    },
+    {
+     "type": "Définition",
+     "nom": "Parties positive et négative",
+     "importance": 2,
+     "contenu": "$a^+=\\max(a,0)$, $a^-=\\max(-a,0)$ ; ils sont positifs et $a=a^+-a^-$, $|a|=a^++a^-$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Valeur absolue",
+     "importance": 1,
+     "contenu": "$|a|=\\max(a,-a)$ ; $\\sqrt{a^2}=|a|$ ; distance $d(a,b)=|b-a|$.\n- $|a|\\leqslant M\\iff-M\\leqslant a\\leqslant M$ ; $|a|\\geqslant M\\iff a\\leqslant-M$ ou $a\\geqslant M$.\n- $|x-a|\\leqslant r\\iff x\\in[a-r,a+r]$.\n- $\\max(a,b)=\\frac{a+b+|a-b|}{2}$, $\\min(a,b)=\\frac{a+b-|a-b|}{2}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Propriétés de la valeur absolue",
+     "importance": 2,
+     "contenu": "$|a|\\geqslant0$, $|a|=0\\iff a=0$, $|-a|=|a|$, $|ab|=|a||b|$, $\\left|\\frac1a\\right|=\\frac{1}{|a|}$, $|a^n|=|a|^n$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Inégalité triangulaire",
+     "importance": 1,
+     "contenu": "$|a+b|\\leqslant|a|+|b|$, égalité ssi $a$ et $b$ sont de même signe ; $\\left|\\sum a_k\\right|\\leqslant\\sum|a_k|$.\nSeconde forme : $\\big||a|-|b|\\big|\\leqslant|a\\pm b|$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Droite achevée",
+     "importance": 2,
+     "contenu": "$\\overline{\\mathbb{R}}=\\mathbb{R}\\cup\\{-\\infty,+\\infty\\}$ avec $-\\infty<x<+\\infty$ ; $(+\\infty)+(-\\infty)$ et $0\\times\\infty$ ne sont pas définis."
+    },
+    {
+     "type": "Définition",
+     "nom": "Majorant, minorant, max, min",
+     "importance": 2,
+     "contenu": "$A$ majorée : $\\exists M,\\ \\forall x\\in A,\\ x\\leqslant M$. Bornée ⇔ $\\exists M,\\ \\forall x\\in A,\\ |x|\\leqslant M$. $\\max A$ : majorant de $A$ **qui appartient à $A$** (unique s'il existe)."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Archimède",
+     "importance": 2,
+     "contenu": "Toute partie non vide majorée de $\\mathbb{Z}$ a un plus grand élément. $\\forall x\\in\\mathbb{R}_+,\\ \\exists n\\in\\mathbb{N},\\ x<n$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Partie entière",
+     "importance": 1,
+     "contenu": "$\\lfloor x\\rfloor=\\max\\{k\\in\\mathbb{Z}\\,|\\,k\\leqslant x\\}$. Caractérisation : $n=\\lfloor x\\rfloor\\iff n\\in\\mathbb{Z}$ et $n\\leqslant x<n+1$. Donc $x-1<\\lfloor x\\rfloor\\leqslant x$. Croissante ; $\\lfloor x+k\\rfloor=\\lfloor x\\rfloor+k$ pour $k\\in\\mathbb{Z}$ ; $\\frac{\\lfloor x\\rfloor}{x}\\to1$."
+    }
+   ]
+  },
+  {
+   "titre": "Trigonométrie",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "cos, sin, tan",
+     "importance": 2,
+     "contenu": "Coordonnées du point $M$ du cercle unité tel que $(\\vec\\imath,\\overrightarrow{OM})\\equiv\\theta\\,[2\\pi]$. $\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}$ défini ssi $\\theta\\notin\\frac\\pi2+\\pi\\mathbb{Z}$ ; $\\mathrm{cotan}=\\frac{\\cos}{\\sin}$ défini ssi $\\theta\\notin\\pi\\mathbb{Z}$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Pythagore",
+     "importance": 1,
+     "contenu": "$\\cos^2x+\\sin^2x=1$ ; $1+\\tan^2x=\\frac{1}{\\cos^2x}$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Addition",
+     "importance": 1,
+     "contenu": "- $\\cos(a\\pm b)=\\cos a\\cos b\\mp\\sin a\\sin b$\n- $\\sin(a\\pm b)=\\sin a\\cos b\\pm\\cos a\\sin b$\n- $\\tan(a\\pm b)=\\frac{\\tan a\\pm\\tan b}{1\\mp\\tan a\\tan b}$"
+    },
+    {
+     "type": "Formule",
+     "nom": "Duplication",
+     "importance": 1,
+     "contenu": "$\\cos2x=\\cos^2x-\\sin^2x=2\\cos^2x-1=1-2\\sin^2x$ ; $\\sin2x=2\\sin x\\cos x$ ; $\\tan2x=\\frac{2\\tan x}{1-\\tan^2x}$. D'où $\\cos^2x=\\frac{1+\\cos2x}{2}$, $\\sin^2x=\\frac{1-\\cos2x}{2}$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Angle moitié",
+     "importance": 2,
+     "contenu": "Avec $t=\\tan\\frac x2$ : $\\cos x=\\frac{1-t^2}{1+t^2}$, $\\sin x=\\frac{2t}{1+t^2}$, $\\tan x=\\frac{2t}{1-t^2}$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Symétries",
+     "importance": 2,
+     "contenu": "$\\cos(-x)=\\cos x$, $\\sin(-x)=-\\sin x$ ; $\\cos(\\pi\\pm x)=-\\cos x$ ; $\\sin(\\pi-x)=\\sin x$, $\\sin(\\pi+x)=-\\sin x$ ; $\\cos(\\frac\\pi2-x)=\\sin x$, $\\sin(\\frac\\pi2-x)=\\cos x$ ; $\\cos(\\frac\\pi2+x)=-\\sin x$, $\\sin(\\frac\\pi2+x)=\\cos x$. (Les retrouver sur le cercle.)"
+    },
+    {
+     "type": "Proposition",
+     "nom": "Équations trigonométriques",
+     "importance": 1,
+     "contenu": "- $\\cos x=\\cos y\\iff x\\equiv y$ ou $x\\equiv-y\\,[2\\pi]$\n- $\\sin x=\\sin y\\iff x\\equiv y$ ou $x\\equiv\\pi-y\\,[2\\pi]$\n- $\\tan x=\\tan y\\iff x\\equiv y\\,[\\pi]$"
+    },
+    {
+     "type": "Formule",
+     "nom": "Factorisation",
+     "importance": 1,
+     "contenu": "- $\\cos p+\\cos q=2\\cos\\frac{p+q}{2}\\cos\\frac{p-q}{2}$\n- $\\cos p-\\cos q=-2\\sin\\frac{p+q}{2}\\sin\\frac{p-q}{2}$\n- $\\sin p+\\sin q=2\\sin\\frac{p+q}{2}\\cos\\frac{p-q}{2}$\n- $\\sin p-\\sin q=2\\sin\\frac{p-q}{2}\\cos\\frac{p+q}{2}$\n(Se retrouvent avec $e^{ip}+e^{iq}$ et l'angle moitié.)"
+    },
+    {
+     "type": "Formule",
+     "nom": "Linéarisation",
+     "importance": 1,
+     "contenu": "$\\cos a\\cos b=\\frac12[\\cos(a+b)+\\cos(a-b)]$ ; $\\sin a\\sin b=\\frac12[\\cos(a-b)-\\cos(a+b)]$ ; $\\sin a\\cos b=\\frac12[\\sin(a+b)+\\sin(a-b)]$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Cotangente (hors programme)",
+     "importance": 2,
+     "contenu": "$\\frac{1}{\\sin^2x}=1+\\mathrm{cotan}^2x$ ; $\\mathrm{cotan}\\,2x=\\frac{\\mathrm{cotan}^2x-1}{2\\,\\mathrm{cotan}\\,x}$ ; $\\mathrm{cotan}(a+b)=\\frac{\\mathrm{cotan}\\,a\\,\\mathrm{cotan}\\,b-1}{\\mathrm{cotan}\\,a+\\mathrm{cotan}\\,b}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Fonctions sin et cos",
+     "importance": 2,
+     "contenu": "$\\sin$ impaire, $\\cos$ paire, $2\\pi$-périodiques, $\\mathscr C^\\infty$ ; $\\sin'=\\cos$, $\\cos'=-\\sin$ ; $\\cos^{(n)}(x)=\\cos(x+n\\frac\\pi2)$, $\\sin^{(n)}(x)=\\sin(x+n\\frac\\pi2)$. Et $|\\sin x|\\leqslant|x|$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Fonction tan",
+     "importance": 2,
+     "contenu": "Définie et dérivable sur $\\mathbb{R}\\setminus(\\frac\\pi2+\\pi\\mathbb{Z})$, impaire, $\\pi$-périodique, $\\tan'=1+\\tan^2=\\frac{1}{\\cos^2}$ ; $\\tan t\\to+\\infty$ quand $t\\to\\frac\\pi2^-$."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Les deux étapes d'un raisonnement par analyse-synthèse ?",
+   "v": "Analyse : on suppose une solution et on trouve des conditions nécessaires. Synthèse : on vérifie quels candidats conviennent."
+  },
+  {
+   "r": "Quand peut-on multiplier deux inégalités membre à membre ?",
+   "v": "Quand elles sont de même sens et que **tous les termes sont positifs** : $0\\leqslant a\\leqslant c$ et $0\\leqslant b\\leqslant d\\Rightarrow ab\\leqslant cd$."
+  },
+  {
+   "r": "Inégalité arithmético-géométrique pour $a,b\\geqslant0$ ?",
+   "v": "$\\sqrt{ab}\\leqslant\\dfrac{a+b}{2}$ (car $(\\sqrt a-\\sqrt b)^2\\geqslant0$)."
+  },
+  {
+   "r": "Inégalités triangulaires ?",
+   "v": "$\\big||a|-|b|\\big|\\leqslant|a+b|\\leqslant|a|+|b|$"
+  },
+  {
+   "r": "$|x-a|\\leqslant r\\iff$ ?",
+   "v": "$a-r\\leqslant x\\leqslant a+r$, c'est-à-dire $x\\in[a-r,a+r]$."
+  },
+  {
+   "r": "Caractérisation de $\\lfloor x\\rfloor$ ?",
+   "v": "Pour $n\\in\\mathbb{Z}$ : $n=\\lfloor x\\rfloor\\iff n\\leqslant x<n+1$."
+  },
+  {
+   "r": "$\\lfloor x\\rfloor+\\lfloor-x\\rfloor=$ ?",
+   "v": "$0$ si $x\\in\\mathbb{Z}$, $-1$ sinon."
+  },
+  {
+   "r": "$\\cos(a+b)$ et $\\sin(a+b)$ ?",
+   "v": "$\\cos a\\cos b-\\sin a\\sin b$ et $\\sin a\\cos b+\\cos a\\sin b$"
+  },
+  {
+   "r": "$\\tan(a+b)$ ?",
+   "v": "$\\dfrac{\\tan a+\\tan b}{1-\\tan a\\tan b}$"
+  },
+  {
+   "r": "Les trois expressions de $\\cos(2x)$ ?",
+   "v": "$\\cos^2x-\\sin^2x=2\\cos^2x-1=1-2\\sin^2x$"
+  },
+  {
+   "r": "$\\cos x$ et $\\sin x$ en fonction de $t=\\tan\\frac x2$ ?",
+   "v": "$\\cos x=\\dfrac{1-t^2}{1+t^2}$, $\\sin x=\\dfrac{2t}{1+t^2}$"
+  },
+  {
+   "r": "$\\cos(\\pi-x)$, $\\sin(\\pi-x)$, $\\cos(\\frac\\pi2-x)$ ?",
+   "v": "$-\\cos x$, $\\sin x$, $\\sin x$"
+  },
+  {
+   "r": "Résoudre $\\sin x=\\sin y$.",
+   "v": "$x\\equiv y\\ [2\\pi]$ ou $x\\equiv\\pi-y\\ [2\\pi]$"
+  },
+  {
+   "r": "Résoudre $\\cos x=\\cos y$.",
+   "v": "$x\\equiv y\\ [2\\pi]$ ou $x\\equiv-y\\ [2\\pi]$"
+  },
+  {
+   "r": "$\\cos p+\\cos q=$ ?",
+   "v": "$2\\cos\\frac{p+q}{2}\\cos\\frac{p-q}{2}$"
+  },
+  {
+   "r": "$\\sin p+\\sin q=$ ?",
+   "v": "$2\\sin\\frac{p+q}{2}\\cos\\frac{p-q}{2}$"
+  },
+  {
+   "r": "$\\cos p-\\cos q=$ ?",
+   "v": "$-2\\sin\\frac{p+q}{2}\\sin\\frac{p-q}{2}$"
+  },
+  {
+   "r": "Linéariser $\\cos a\\cos b$ et $\\sin a\\sin b$.",
+   "v": "$\\frac12[\\cos(a+b)+\\cos(a-b)]$ et $\\frac12[\\cos(a-b)-\\cos(a+b)]$"
+  },
+  {
+   "r": "Comment écrire $a\\cos x+b\\sin x$ sous la forme $A\\cos(x-\\varphi)$ ?",
+   "v": "$A=\\sqrt{a^2+b^2}$, $\\cos\\varphi=\\frac aA$, $\\sin\\varphi=\\frac bA$."
+  },
+  {
+   "r": "Dérivée de $\\tan$ ? Domaine ?",
+   "v": "$1+\\tan^2=\\frac{1}{\\cos^2}$ ; définie sur $\\mathbb{R}\\setminus\\left(\\frac\\pi2+\\pi\\mathbb{Z}\\right)$."
+  },
+  {
+   "r": "Valeurs : $\\cos\\frac\\pi6$, $\\sin\\frac\\pi6$, $\\tan\\frac\\pi6$, $\\tan\\frac\\pi3$ ?",
+   "v": "$\\frac{\\sqrt3}{2}$, $\\frac12$, $\\frac{1}{\\sqrt3}$, $\\sqrt3$"
+  },
+  {
+   "r": "Avant d'élever une inéquation au carré, que faut-il vérifier ?",
+   "v": "Que les deux membres sont positifs (sinon on perd l'équivalence)."
+  }
+ ]
+}

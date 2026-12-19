@@ -1,0 +1,412 @@
+{
+ "id": "maths-06",
+ "matiere": "maths",
+ "ordre": 6,
+ "code": "6",
+ "titre": "Intégrales et primitives",
+ "exercices": [
+  {
+   "num": "6.1",
+   "titre": "Primitives directes",
+   "etoiles": 1,
+   "enonce": "Déterminer une primitive des fonctions suivantes.",
+   "questions": [
+    {
+     "t": "$t\\mapsto 2t(3t^2-1)^3$"
+    },
+    {
+     "t": "$t\\mapsto \\dfrac{1}{t\\ln^4(t)}$"
+    },
+    {
+     "t": "$t\\mapsto (6t^2+8)\\sin(t^3+4t)$"
+    },
+    {
+     "t": "$t\\mapsto \\tan^2(t)$"
+    },
+    {
+     "t": "$t\\mapsto \\sqrt{5t+4}$"
+    },
+    {
+     "t": "$t\\mapsto \\dfrac{1}{t+\\sqrt{t}}$"
+    }
+   ],
+   "indication": "Reconnaître une dérivée composée dans les trois premiers cas, utiliser $\\tan^2(t)=\\frac{1}{\\cos^2(t)}-1$, puis poser respectivement $u=5t+4$ et $u=\\sqrt{t}$ dans les deux derniers cas."
+  },
+  {
+   "num": "6.2",
+   "titre": "Combinaison de primitives",
+   "etoiles": 2,
+   "enonce": "Calculer une primitive des fonctions :$$f:x\\mapsto\\frac{\\cos(x)}{\\sin(x)+\\cos(x)}\\qquad\\text{et}\\qquad g:x\\mapsto\\frac{\\sin(x)}{\\cos(x)+\\sin(x)}.$$",
+   "indication": "Primitiver $f+g$ et $f-g$, puis retrouver séparément une primitive de $f$ et une primitive de $g$."
+  },
+  {
+   "num": "6.3",
+   "titre": "Fractions rationnelles",
+   "etoiles": 2,
+   "enonce": "Déterminer une primitive des fonctions suivantes.",
+   "questions": [
+    {
+     "t": "$x\\mapsto\\dfrac{1}{1-x^2}$",
+     "ind": "Décomposer la fraction en éléments simples."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{1+2x+x^2}$",
+     "ind": "Factoriser le dénominateur."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{2+2x+x^2}$",
+     "ind": "Mettre le trinôme sous forme canonique."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{x+1}{x^4-x^2-2x+2}$",
+     "ind": "Factoriser le dénominateur en remarquant qu'il admet une racine évidente."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{x-a}$ où $a\\in\\mathbb{C}\\setminus\\mathbb{R}$",
+     "dur": true,
+     "ind": "Faire apparaître les parties réelle et imaginaire."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{(1+x+x^2)^2}$",
+     "dur": true,
+     "ind": "Mettre le trinôme sous forme canonique, puis faire un changement de variable pour utiliser $\\frac{1}{\\cos^2}=1+\\tan^2$."
+    }
+   ]
+  },
+  {
+   "num": "6.4",
+   "titre": "Intégrations par parties",
+   "etoiles": 2,
+   "enonce": "Déterminer une primitive des fonctions suivantes.",
+   "questions": [
+    {
+     "t": "$x\\mapsto x\\,\\mathrm{ch}(x)$"
+    },
+    {
+     "t": "$x\\mapsto x^2\\cos(x)$"
+    },
+    {
+     "t": "$x\\mapsto x\\sin^2(x)$"
+    },
+    {
+     "t": "$x\\mapsto \\mathrm{sh}(x)\\sin(x)$"
+    },
+    {
+     "t": "$x\\mapsto \\ln(1+x^2)$"
+    },
+    {
+     "t": "$x\\mapsto x^3\\ln(x)$"
+    },
+    {
+     "t": "$x\\mapsto x^3e^{x^2}$"
+    },
+    {
+     "t": "$x\\mapsto x\\ln^2(x)$"
+    },
+    {
+     "t": "$\\mathrm{Arccos}$"
+    },
+    {
+     "t": "$x\\mapsto x\\,\\mathrm{Arccos}(x)$"
+    },
+    {
+     "t": "$x\\mapsto x\\,\\mathrm{Arctan}(x)$"
+    },
+    {
+     "t": "$x\\mapsto \\mathrm{Arctan}(2x)$"
+    }
+   ],
+   "indication": "Choisir la première intégration par parties de façon à dériver le facteur algébrique ou la fonction réciproque, puis recommencer si une situation analogue subsiste."
+  },
+  {
+   "num": "6.5",
+   "titre": "Calcul d'intégrales",
+   "etoiles": 2,
+   "enonce": "Calculer les intégrales suivantes.",
+   "questions": [
+    {
+     "t": "$\\displaystyle\\int_0^{\\pi}(2t-1)\\cos(3t)\\,dt$",
+     "ind": "Intégrer par parties en dérivant $t\\mapsto 2t-1$."
+    },
+    {
+     "t": "$\\displaystyle\\int_0^{1}x^2e^{-x}\\,dx$",
+     "ind": "Effectuer deux intégrations par parties successives."
+    },
+    {
+     "t": "$\\displaystyle\\int_0^{\\pi}x^2e^{x}\\cos(x)\\,dx$",
+     "ind": "Partir d'une primitive de $x\\mapsto e^x\\cos(x)$, puis intégrer deux fois par parties."
+    },
+    {
+     "t": "$\\displaystyle\\int_0^{\\pi/4}\\frac{\\sin^3(x)}{1+\\cos^2(x)}\\,dx$",
+     "ind": "Poser $u=\\cos(x)$ et utiliser $\\sin^2=1-\\cos^2$."
+    },
+    {
+     "t": "$\\displaystyle\\int_0^{1}\\frac{e^x}{3e^x+1}\\,dx$",
+     "ind": "Poser $u=3e^x+1$."
+    },
+    {
+     "t": "$\\displaystyle\\int_0^{1}\\frac{1}{1+t+t^2}\\,dt$",
+     "ind": "Mettre le trinôme sous forme canonique."
+    },
+    {
+     "t": "$\\displaystyle\\int_1^{3}\\sqrt{8+4x-x^2}\\,dx$",
+     "dur": true,
+     "ind": "Mettre le trinôme sous le radical sous forme canonique, puis effectuer un changement de variable trigonométrique."
+    },
+    {
+     "t": "$\\displaystyle\\int_0^{1}x\\,\\mathrm{Arctan}^2(x)\\,dx$",
+     "ind": "Intégrer par parties en dérivant $\\mathrm{Arctan}^2$."
+    },
+    {
+     "t": "$\\displaystyle\\int_{\\pi/4}^{\\pi/2}\\frac{1}{\\sin(t)}\\,dt$",
+     "ind": "Reconnaître une primitive de $1/\\sin$."
+    }
+   ]
+  },
+  {
+   "num": "6.6",
+   "titre": "Nombres complexes et intégration par parties",
+   "etoiles": 3,
+   "enonce": "En utilisant les nombres complexes, déterminer une primitive de la fonction $t\\mapsto te^t\\sin(t)$.",
+   "indication": "Calculer par intégration par parties une primitive complexe de $t\\mapsto te^{(1+i)t}$, puis en prendre la partie imaginaire."
+  },
+  {
+   "num": "6.7",
+   "titre": "Changements de variable",
+   "etoiles": 3,
+   "enonce": "Déterminer une primitive des fonctions suivantes.",
+   "questions": [
+    {
+     "t": "$x\\mapsto\\dfrac{e^{2x}}{e^x+1}$",
+     "ind": "Poser $u=e^x$."
+    },
+    {
+     "t": "$x\\mapsto\\sin(2x)\\sqrt{\\cos(x)}$",
+     "ind": "Poser $u=\\cos(x)$."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{x^{1/2}+x^{3/2}}$",
+     "ind": "Poser $u=\\sqrt{x}$."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{\\mathrm{ch}(x)}$",
+     "ind": "Poser $u=\\mathrm{sh}(x)$."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{x}{\\sqrt{1+x}}$",
+     "ind": "Poser $u=\\sqrt{1+x}$."
+    },
+    {
+     "t": "$x\\mapsto\\sqrt{e^x-1}$",
+     "ind": "Poser $u=\\sqrt{e^x-1}$."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{\\sin(x)+\\cos(x)+2}$",
+     "ind": "Poser $u=\\tan\\left(\\frac{x}{2}\\right)$."
+    },
+    {
+     "t": "$x\\mapsto e^{\\mathrm{Arcsin}(x)}$",
+     "ind": "Poser $u=\\mathrm{Arcsin}(x)$."
+    },
+    {
+     "t": "$x\\mapsto\\dfrac{1}{(1-x^2)\\sqrt{1-x^2}}$",
+     "ind": "Poser $x=\\sin(\\theta)$."
+    },
+    {
+     "t": "$x\\mapsto\\sqrt{\\dfrac{1-x}{1+x}}$",
+     "ind": "Poser $u=\\sqrt{\\frac{1-x}{1+x}}$."
+    }
+   ]
+  },
+  {
+   "num": "6.8",
+   "titre": "Symétrie des bornes",
+   "etoiles": 3,
+   "enonce": "Calculer $$I=\\int_0^{\\pi/4}\\ln(1+\\tan(t))\\,dt$$ en effectuant un changement de variable affine échangeant les bornes.",
+   "indication": "Poser $u=\\pi/4-t$, puis simplifier $1+\\tan(\\pi/4-u)$ avant de comparer l'intégrale obtenue à $I$."
+  },
+  {
+   "num": "6.9",
+   "titre": "Dérivation d'une intégrale",
+   "etoiles": 3,
+   "enonce": "Soit $f:\\mathbb{R}\\to\\mathbb{C}$ continue. Montrer que la fonction $$g:x\\mapsto\\int_0^1 f(x+t)\\sin(t)\\,dt$$ est dérivable et calculer sa dérivée.",
+   "indication": "Effectuer le changement de variable $u=x+t$, puis utiliser une formule d'addition de $\\sin$ et le théorème fondamental de l'analyse."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Préliminaires",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "Continuité, classe $\\mathscr C^k$",
+     "importance": 2,
+     "contenu": "$f:I\\to\\mathbb{C}$ continue si $\\mathrm{Re}\\,f$ et $\\mathrm{Im}\\,f$ le sont. $\\mathscr C^k(I,\\mathbb{K})$ : $k$ fois dérivable de dérivée $k$-ième continue ; $\\mathscr C^\\infty$ : infiniment dérivable. Stable par somme, produit, quotient, composée."
+    },
+    {
+     "type": "Définition",
+     "nom": "Primitive",
+     "importance": 2,
+     "contenu": "$F$ est une primitive de $f$ si $F$ est dérivable et $F'=f$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Primitive d'une fonction continue",
+     "importance": 2,
+     "contenu": "Sur un **intervalle**, $f$ continue a une unique primitive valant $y_0$ en $t_0$ : $t\\mapsto y_0+\\int_{t_0}^tf(u)\\,du$. Deux primitives diffèrent d'une constante (faux hors d'un intervalle). Donc $\\left(\\int_{x_0}^xf\\right)'=f(x)$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Dériver $\\int_{u(x)}^{v(x)}f$",
+     "importance": 1,
+     "contenu": "Introduire une primitive $F$ : $\\int_{u(x)}^{v(x)}f=F(v(x))-F(u(x))$, de dérivée $v'(x)f(v(x))-u'(x)f(u(x))$. Ex. : $\\left(\\int_x^{2x}e^{t^2}dt\\right)'=2e^{4x^2}-e^{x^2}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Calcul d'une intégrale",
+     "importance": 2,
+     "contenu": "$\\int_a^bf(t)\\,dt=F(b)-F(a)=[F(t)]_a^b$ pour $F$ primitive de $f$ continue."
+    }
+   ]
+  },
+  {
+   "titre": "Fractions rationnelles",
+   "elements": [
+    {
+     "type": "Théorème",
+     "nom": "Décomposition en éléments simples",
+     "importance": 1,
+     "contenu": "Si les $\\alpha_k$ sont distincts et non racines de $A$ : $\\frac{A}{\\prod(X-\\alpha_k)^{\\omega_k}}=E+\\sum_k\\sum_{l=1}^{\\omega_k}\\frac{\\lambda_{k,l}}{(X-\\alpha_k)^l}$, de façon unique. $E$ = quotient de la division euclidienne ($E=0$ si $\\deg A<\\deg$ dénominateur)."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Trouver les coefficients",
+     "importance": 1,
+     "contenu": "Pôle simple $\\alpha$ : multiplier par $(X-\\alpha)$ puis évaluer en $\\alpha$. Pôle double : multiplier par $(X-\\alpha)^2$, évaluer en $\\alpha$ pour le coefficient de $\\frac{1}{(X-\\alpha)^2}$ ; le reste par une valeur particulière ou la limite de $xF(x)$ en $+\\infty$. Ex. : $\\frac{1}{X^2-3X+2}=\\frac{1}{X-2}-\\frac{1}{X-1}$."
+    }
+   ]
+  },
+  {
+   "titre": "Primitives usuelles",
+   "elements": [
+    {
+     "type": "Formule",
+     "nom": "Puissances et exponentielles",
+     "importance": 1,
+     "contenu": "$x^\\alpha\\to\\frac{x^{\\alpha+1}}{\\alpha+1}$ ($\\alpha\\neq-1$) ; $\\frac1x\\to\\ln|x|$ ; $e^x\\to e^x$ ; $a^x\\to\\frac{a^x}{\\ln a}$ ; $e^{\\lambda x}\\to\\frac{e^{\\lambda x}}{\\lambda}$ ($\\lambda\\in\\mathbb{C}^*$). Forme $\\frac{u'}{u}\\to\\ln|u|$, $u'u^\\alpha\\to\\frac{u^{\\alpha+1}}{\\alpha+1}$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Trigonométriques",
+     "importance": 1,
+     "contenu": "$\\sin\\to-\\cos$ ; $\\cos\\to\\sin$ ; $\\tan\\to-\\ln|\\cos|$ ; $1+\\tan^2=\\frac{1}{\\cos^2}\\to\\tan$ ; $\\frac{1}{\\sin^2}\\to-\\mathrm{cotan}$."
+    },
+    {
+     "type": "Formule",
+     "nom": "Réciproques et hyperboliques",
+     "importance": 1,
+     "contenu": "$\\frac{1}{1+x^2}\\to\\mathrm{Arctan}$ ; $\\frac{1}{\\sqrt{1-x^2}}\\to\\mathrm{Arcsin}$ ; $\\frac{1}{x^2+a^2}\\to\\frac1a\\mathrm{Arctan}\\frac xa$. $\\mathrm{sh}\\to\\mathrm{ch}$ ; $\\mathrm{ch}\\to\\mathrm{sh}$ ; $\\mathrm{th}\\to\\ln\\mathrm{ch}$ ; $\\frac{1}{\\mathrm{ch}^2}\\to\\mathrm{th}$ ; $\\frac{1}{\\mathrm{sh}^2}\\to-\\frac{\\mathrm{ch}}{\\mathrm{sh}}$."
+    },
+    {
+     "type": "Méthode",
+     "nom": "$e^{ax}\\cos(bx)$",
+     "importance": 1,
+     "contenu": "Écrire $e^{ax}\\cos bx=\\mathrm{Re}(e^{(a+ib)x})$, primitiver $\\frac{e^{(a+ib)x}}{a+ib}$, puis prendre la partie réelle (ou imaginaire pour $\\sin$)."
+    },
+    {
+     "type": "Méthode",
+     "nom": "$\\frac{1}{ax^2+bx+c}$",
+     "importance": 1,
+     "contenu": "- $\\Delta>0$ : éléments simples → logarithmes.\n- $\\Delta<0$ : forme canonique $(x+\\frac b{2a})^2+k^2$ → Arctan.\n- $\\frac{\\alpha x+\\beta}{x^2+x+1}$ : faire apparaître $\\frac{2x+1}{x^2+x+1}$ (→ $\\ln$) plus une constante sur le trinôme (→ Arctan)."
+    }
+   ]
+  },
+  {
+   "titre": "Techniques de calcul",
+   "elements": [
+    {
+     "type": "Théorème",
+     "nom": "Changement de variable",
+     "importance": 1,
+     "contenu": "$f$ continue, $\\varphi$ de classe $\\mathscr C^1$ : $\\int_{\\varphi(\\alpha)}^{\\varphi(\\beta)}f(t)\\,dt=\\int_\\alpha^\\beta f(\\varphi(u))\\varphi'(u)\\,du$. En pratique : poser $t=\\varphi(u)$, $dt=\\varphi'(u)du$, changer les bornes. Ex. : $\\int_0^1\\sqrt{1-x^2}dx$ avec $x=\\sin u$ ; $\\int\\frac{dx}{1+e^x}$ avec $u=e^x$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Intégration par parties",
+     "importance": 1,
+     "contenu": "$u,v$ de classe $\\mathscr C^1$ : $\\int_a^bu'v=[uv]_a^b-\\int_a^buv'$. Dériver le polynôme ou le $\\ln$, intégrer l'exponentielle ou le trigonométrique. Ex. : $\\int_1^2\\ln t\\,dt$ avec $u'=1$, $v=\\ln$."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Énoncer le théorème fondamental de l'analyse.",
+   "v": "Si $f$ est continue sur l'intervalle $I$ et $x_0\\in I$, alors $F:x\\mapsto\\int_{x_0}^x f(t)\\,dt$ est de classe $C^1$, $F'=f$, et c'est l'unique primitive de $f$ nulle en $x_0$."
+  },
+  {
+   "r": "Dérivée de $x\\mapsto\\displaystyle\\int_{u(x)}^{v(x)}f(t)\\,dt$ ($f$ continue, $u,v$ dérivables) ?",
+   "v": "$v'(x)\\,f(v(x))-u'(x)\\,f(u(x))$"
+  },
+  {
+   "r": "Formule d'intégration par parties, avec ses hypothèses.",
+   "v": "$u,v$ de classe $C^1$ : $$\\int_a^b u'v=\\big[uv\\big]_a^b-\\int_a^b uv'$$"
+  },
+  {
+   "r": "Formule du changement de variable, avec ses hypothèses.",
+   "v": "$f$ continue sur $I$, $\\varphi\\in C^1(J,I)$ : $$\\int_{\\varphi(\\alpha)}^{\\varphi(\\beta)}f(t)\\,dt=\\int_\\alpha^\\beta f(\\varphi(u))\\,\\varphi'(u)\\,du$$"
+  },
+  {
+   "r": "Primitive de $\\tan$ ?",
+   "v": "$-\\ln|\\cos x|$ sur $]-\\frac\\pi2+k\\pi,\\frac\\pi2+k\\pi[$"
+  },
+  {
+   "r": "Primitive de $x\\mapsto\\dfrac{1}{x^2+a^2}$ ($a\\neq0$) ?",
+   "v": "$\\dfrac1a\\mathrm{Arctan}\\dfrac{x}{a}$"
+  },
+  {
+   "r": "Primitive de $x\\mapsto\\dfrac{1}{\\sqrt{1-x^2}}$ ?",
+   "v": "$\\mathrm{Arcsin}(x)$ sur $]-1,1[$"
+  },
+  {
+   "r": "Primitives de $\\dfrac{1}{\\cos^2}$ et de $\\dfrac{1}{\\sin^2}$ ?",
+   "v": "$\\tan$ et $-\\mathrm{cotan}$"
+  },
+  {
+   "r": "Primitives de $\\mathrm{th}$ et de $\\dfrac{1}{\\mathrm{ch}^2}$ ?",
+   "v": "$\\ln(\\mathrm{ch}\\,x)$ et $\\mathrm{th}$"
+  },
+  {
+   "r": "Primitive de $x\\mapsto a^x$ ($a>0$, $a\\neq1$) ?",
+   "v": "$\\dfrac{a^x}{\\ln a}$"
+  },
+  {
+   "r": "Primitives de $\\dfrac{u'}{u}$, de $u'u^n$ ($n\\neq-1$) et de $\\dfrac{u'}{1+u^2}$ ?",
+   "v": "$\\ln|u|$, $\\dfrac{u^{n+1}}{n+1}$ et $\\mathrm{Arctan}(u)$"
+  },
+  {
+   "r": "Comment primitiver $\\dfrac{1}{ax^2+bx+c}$ quand $\\Delta<0$ ?",
+   "v": "Forme canonique $a\\big((x-\\alpha)^2+k^2\\big)$, puis $$\\int\\frac{dx}{(x-\\alpha)^2+k^2}=\\frac1k\\mathrm{Arctan}\\frac{x-\\alpha}{k}$$"
+  },
+  {
+   "r": "Comment primitiver $e^{ax}\\cos(bx)$ ?",
+   "v": "$e^{ax}\\cos(bx)=\\mathrm{Re}\\big(e^{(a+ib)x}\\big)$ ; une primitive de $e^{(a+ib)x}$ est $\\dfrac{e^{(a+ib)x}}{a+ib}$, on prend la partie réelle."
+  },
+  {
+   "r": "Éléments simples : comment obtenir le coefficient d'un pôle simple $a$ ?",
+   "v": "Multiplier la fraction par $(x-a)$, simplifier, puis évaluer en $x=a$."
+  },
+  {
+   "r": "IPP sur $P(x)e^x$ ou $P(x)\\cos x$ : que dérive-t-on ? Et sur $P(x)\\ln x$ ?",
+   "v": "On dérive le polynôme $P$. Avec $\\ln$ (ou $\\mathrm{Arctan}$), on dérive le $\\ln$ et on intègre $P$."
+  },
+  {
+   "r": "Primitives de $\\dfrac{1}{\\sin}$ et de $\\dfrac{1}{\\mathrm{ch}}$ ?",
+   "v": "$\\ln\\left|\\tan\\frac{x}{2}\\right|$ et $2\\,\\mathrm{Arctan}(e^x)$"
+  },
+  {
+   "r": "Deux primitives d'une même fonction diffèrent d'une constante : à quelle condition ?",
+   "v": "Sur un **intervalle**. Sur une réunion d'intervalles (ex. $\\mathbb{R}^*$), la constante peut changer d'un morceau à l'autre."
+  }
+ ]
+}

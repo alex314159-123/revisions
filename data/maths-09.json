@@ -1,0 +1,345 @@
+{
+ "id": "maths-09",
+ "matiere": "maths",
+ "ordre": 9,
+ "code": "9",
+ "titre": "Ensembles de nombres",
+ "exercices": [
+  {
+   "num": "9.1",
+   "titre": "Inverses des entiers",
+   "etoiles": 1,
+   "enonce": "L'ensemble $A:=\\left\\{\\frac1n,\\ n\\in\\mathbb{N}^*\\right\\}$ admet-il un minimum, un maximum, une borne inférieure et une borne supérieure dans $\\mathbb{R}$ ?",
+   "indication": "$\\max A=\\sup A=1$. $0$ minore $A$ et, par la propriété archimédienne, tout $\\varepsilon>0$ est dépassé par un $\\frac1n$ : $\\inf A=0\\notin A$, donc pas de minimum."
+  },
+  {
+   "num": "9.2",
+   "titre": "Sommes de deux inverses",
+   "etoiles": 1,
+   "enonce": "L'ensemble $A:=\\left\\{\\frac1n+\\frac1p,\\ (n,p)\\in(\\mathbb{N}^*)^2\\right\\}$ admet-il un minimum, un maximum, une borne inférieure et une borne supérieure dans $\\mathbb{R}$ ?",
+   "indication": "Majorer séparément les deux termes ($\\max=2$), puis prendre $n=p$ pour obtenir des éléments $\\frac2n$ aussi petits que voulu : $\\inf A=0$, non atteint."
+  },
+  {
+   "num": "9.3",
+   "titre": "Deux parties séparées",
+   "etoiles": 2,
+   "enonce": "Soient $A,B$ deux parties non vides de $\\mathbb{R}$ telles que $\\forall(a,b)\\in A\\times B$, $a\\leqslant b$.",
+   "questions": [
+    {
+     "t": "Montrer que $A$ admet une borne supérieure, $B$ une borne inférieure, et que $\\sup A\\leqslant\\inf B$."
+    },
+    {
+     "t": "On suppose de plus que, pour tout $\\varepsilon>0$, il existe $(a,b)\\in A\\times B$ tel que $b-a\\leqslant\\varepsilon$. Montrer que $\\sup A=\\inf B$."
+    }
+   ],
+   "indication": "Chaque $b\\in B$ majore $A$, donc $\\sup A\\leqslant b$ ; ainsi $\\sup A$ minore $B$. Pour 2 : $0\\leqslant\\inf B-\\sup A\\leqslant b-a\\leqslant\\varepsilon$ pour tout $\\varepsilon$."
+  },
+  {
+   "num": "9.4",
+   "titre": "Un ensemble à deux paramètres",
+   "etoiles": 3,
+   "enonce": "On pose $A:=\\left\\{\\dfrac{pq}{p^2+q^2+1},\\ (p,q)\\in(\\mathbb{N}^*)^2\\right\\}$. Montrer que $A$ admet une borne supérieure et une borne inférieure et les déterminer.",
+   "indication": "Comparer $p^2+q^2$ à $2pq$ pour majorer par $\\frac12$, puis prendre $p=q$ (sup $=\\frac12$ non atteint) et $q=1$, $p\\to\\infty$ (inf $=0$)."
+  },
+  {
+   "num": "9.5",
+   "titre": "Diamètre d'une partie bornée",
+   "etoiles": 3,
+   "enonce": "Soit $A$ une partie non vide et bornée de $\\mathbb{R}$. On pose $D:=\\{|b-a|,\\ (a,b)\\in A^2\\}$. Montrer que $D$ admet une borne supérieure et la déterminer.",
+   "indication": "Encadrer les éléments de $A$ par $\\inf A$ et $\\sup A$, puis choisir deux suites d'éléments de $A$ qui approchent ces bornes. On trouve $\\sup D=\\sup A-\\inf A$."
+  },
+  {
+   "num": "9.6",
+   "titre": "Distance à une partie",
+   "etoiles": 3,
+   "enonce": "Soit $A$ une partie non vide de $\\mathbb{R}$.",
+   "questions": [
+    {
+     "t": "Justifier, pour tout $x\\in\\mathbb{R}$, l'existence de $d(x,A):=\\inf\\{|x-a|,\\ a\\in A\\}$. Que vaut-il si $x\\in A$ ?"
+    },
+    {
+     "t": "Montrer que, pour tout $(x,y)\\in\\mathbb{R}^2$, $|d(x,A)-d(y,A)|\\leqslant|x-y|$."
+    },
+    {
+     "t": "Dans le cas $A=\\mathbb{Q}\\cap[0,1[$, exprimer $d(x,A)$ en fonction de $x$."
+    }
+   ],
+   "indication": "Inégalité triangulaire $|x-a|\\leqslant|x-y|+|y-a|$ avant de passer à la borne inférieure. Pour 3, distinguer $x<0$, $x\\in[0,1]$ (densité de $\\mathbb{Q}$) et $x>1$."
+  },
+  {
+   "num": "9.7",
+   "titre": "Morphismes additifs de ℝ",
+   "etoiles": 3,
+   "enonce": "Soit $f:\\mathbb{R}\\to\\mathbb{R}$ telle que $\\forall(x,y)\\in\\mathbb{R}^2$, $f(x+y)=f(x)+f(y)$.",
+   "questions": [
+    {
+     "t": "Montrer que, pour tout $(n,x)\\in\\mathbb{N}\\times\\mathbb{R}$, $f(nx)=nf(x)$, puis étendre à $(n,x)\\in\\mathbb{Z}\\times\\mathbb{R}$."
+    },
+    {
+     "t": "Montrer que, pour tout $(r,x)\\in\\mathbb{Q}\\times\\mathbb{R}$, $f(rx)=rf(x)$."
+    },
+    {
+     "t": "On suppose $f$ continue et on pose $a:=f(1)$. Montrer que $f(x)=ax$ pour tout $x$."
+    },
+    {
+     "t": "On suppose seulement $f$ croissante. Montrer que $f(x)=ax$ pour tout $x$.",
+     "dur": true
+    }
+   ],
+   "indication": "Calculer $f(0)$ puis $f(-x)$. Écrire $r=\\frac pq$ et calculer $qf\\left(\\frac pqx\\right)$. Pour 3, approcher $x$ par une suite de rationnels ; pour 4, encadrer $x$ par ses approximations décimales."
+  },
+  {
+   "num": "9.10",
+   "titre": "Encadrement par des puissances de deux",
+   "etoiles": 1,
+   "enonce": "Montrer que, pour tout $n\\in\\mathbb{N}^*$, il existe un unique $p\\in\\mathbb{N}$ tel que $2^p\\leqslant n<2^{p+1}$.",
+   "indication": "Considérer $\\{k\\in\\mathbb{N}\\,|\\,2^k\\leqslant n\\}$ : non vide et majoré (car $2^k\\geqslant k+1$), il admet un plus grand élément. Ou : $p=\\lfloor\\log_2n\\rfloor$."
+  },
+  {
+   "num": "9.11",
+   "titre": "Un découpage de [0, 1[",
+   "etoiles": 2,
+   "enonce": "Soit $\\lambda\\in[0,1[$. Montrer qu'il existe un unique $n\\in\\mathbb{N}^*$ tel que $\\dfrac{n-1}{n}\\leqslant\\lambda<\\dfrac{n}{n+1}$.",
+   "indication": "Étudier la bijection $x\\mapsto1-\\frac1x$ de $[1,+\\infty[$ sur $[0,1[$ : la condition équivaut à $n\\leqslant\\frac{1}{1-\\lambda}<n+1$, d'où $n=\\left\\lfloor\\frac{1}{1-\\lambda}\\right\\rfloor$."
+  },
+  {
+   "num": "9.12",
+   "titre": "Densité des dyadiques",
+   "etoiles": 2,
+   "enonce": "On pose $E:=\\left\\{\\frac{p}{2^n},\\ (p,n)\\in\\mathbb{Z}\\times\\mathbb{N}\\right\\}$. Montrer que $E$ est dense dans $\\mathbb{R}$.",
+   "indication": "Fixer $x<y$, choisir $n$ tel que $\\frac{1}{2^n}<y-x$, puis $p=\\lfloor2^nx\\rfloor+1$ : on a $x<\\frac{p}{2^n}<y$."
+  },
+  {
+   "num": "9.17",
+   "titre": "Bornes de deux fonctions",
+   "etoiles": 3,
+   "enonce": "Soit $X$ un ensemble. On munit $\\mathbb{R}^X$ de l'ordre ponctuel.",
+   "questions": [
+    {
+     "t": "Si $X=\\mathbb{R}$, montrer que $\\{-\\mathrm{Id}_\\mathbb{R},\\mathrm{Id}_\\mathbb{R}\\}$ admet une borne inférieure et une borne supérieure et les déterminer."
+    },
+    {
+     "t": "Soit $(f,g)\\in(\\mathbb{R}^X)^2$. Montrer que $\\{f,g\\}$ admet une borne inférieure et une borne supérieure. Admet-il toujours un maximum et un minimum ?"
+    }
+   ],
+   "indication": "Construire les candidats point par point : $\\max(f,g)$ et $\\min(f,g)$. Pour 1 : $x\\mapsto|x|$ et $x\\mapsto-|x|$. Pas de maximum si $f$ et $g$ ne sont pas comparables."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Entiers, rationnels, décimaux",
+   "elements": [
+    {
+     "type": "Théorème",
+     "nom": "Propriétés de $\\mathbb{N}$",
+     "importance": 1,
+     "contenu": "- Toute partie non vide de $\\mathbb{N}$ admet un plus petit élément.\n- Toute partie non vide et majorée de $\\mathbb{N}$ admet un plus grand élément.\n- $\\mathbb{N}$ n'a pas de plus grand élément.\nOn en déduit le principe de récurrence."
+    },
+    {
+     "type": "Définition",
+     "nom": "Anneau",
+     "importance": 2,
+     "contenu": "$(A,+,\\times)$ est un anneau si $(A,+)$ est un groupe abélien (neutre $0_A$) et $\\times$ est associative, a un neutre $1_A$ et est distributive sur $+$. Commutatif si $\\times$ l'est. Un corps est un anneau commutatif où tout élément non nul est inversible."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Propriétés de $\\mathbb{Z}$",
+     "importance": 1,
+     "contenu": "$(\\mathbb{Z},+,\\times)$ est un anneau commutatif totalement ordonné. Toute partie non vide et majorée (resp. minorée) de $\\mathbb{Z}$ a un plus grand (resp. plus petit) élément. C'est l'outil pour justifier l'existence d'un entier « optimal »."
+    },
+    {
+     "type": "Définition",
+     "nom": "Rationnels, décimaux",
+     "importance": 2,
+     "contenu": "- $\\mathbb{Q}=\\{\\frac pq,\\ (p,q)\\in\\mathbb{Z}\\times\\mathbb{N}^*\\}$ est un corps.\n- $\\mathbb{D}=\\{\\frac{p}{10^n},\\ (p,n)\\in\\mathbb{Z}\\times\\mathbb{N}\\}$ est un anneau ; $\\mathbb{D}\\subsetneq\\mathbb{Q}$ ($\\frac13\\notin\\mathbb{D}$).\n- Les irrationnels ne sont stables ni par $+$ ni par $\\times$ ($\\sqrt2-\\sqrt2$, $\\sqrt2\\times\\sqrt2$)."
+    }
+   ]
+  },
+  {
+   "titre": "Nombres réels, bornes",
+   "elements": [
+    {
+     "type": "Définition",
+     "nom": "$\\mathbb{R}$ et droite achevée",
+     "importance": 2,
+     "contenu": "$\\mathbb{R}$ est un corps totalement ordonné (ordre compatible avec les lois) qui prolonge $\\mathbb{Q}$. $\\overline{\\mathbb{R}}=\\mathbb{R}\\cup\\{-\\infty,+\\infty\\}$ avec $-\\infty<x<+\\infty$ ; $\\pm\\infty$ ne sont pas des réels."
+    },
+    {
+     "type": "Définition",
+     "nom": "Borne supérieure, borne inférieure",
+     "importance": 1,
+     "contenu": "Dans un ensemble ordonné : $\\sup A$ est le **plus petit des majorants** de $A$ (s'il existe), $\\inf A$ le plus grand des minorants. Si $A$ a un maximum, $\\sup A=\\max A$ ; mais $\\sup A$ n'est pas forcément dans $A$ ($\\sup[0,1[=1$)."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Caractérisation générale",
+     "importance": 2,
+     "contenu": "$\\alpha=\\sup A$ ssi $\\alpha$ majore $A$ et tout majorant $x$ de $A$ vérifie $x\\succcurlyeq\\alpha$. Ex. : dans $(\\mathscr P(E),\\subset)$, $\\sup\\{A,B\\}=A\\cup B$ et $\\inf\\{A,B\\}=A\\cap B$ ; dans $\\mathbb{Q}$, $\\{x\\,|\\,x^2\\leqslant2\\}$ n'a pas de borne sup."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Propriété de la borne supérieure",
+     "importance": 1,
+     "contenu": "Toute partie de $\\mathbb{R}$ **non vide et majorée** admet une borne supérieure ; non vide et minorée : une borne inférieure. Faux dans $\\mathbb{Q}$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Majorer une borne supérieure",
+     "importance": 1,
+     "contenu": "Si $A\\neq\\varnothing$ et $\\forall a\\in A,\\ a\\leqslant m$, alors $\\sup A$ existe et $\\sup A\\leqslant m$ (idem $\\inf A\\geqslant m$). Si $A$ est non vide bornée, $\\inf A\\leqslant\\sup A$, égalité ssi $A$ est un singleton."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Caractérisation par les epsilons",
+     "importance": 1,
+     "contenu": "$\\alpha=\\sup A\\iff\\begin{cases}\\forall x\\in A,\\ x\\leqslant\\alpha\\\\ \\forall\\varepsilon>0,\\ \\exists x\\in A,\\ \\alpha-\\varepsilon<x\\end{cases}$\n(pour $\\inf$ : $\\forall x\\in A,\\ x\\geqslant\\alpha$ et $\\forall\\varepsilon>0,\\ \\exists x\\in A,\\ x<\\alpha+\\varepsilon$)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Convergence d'une suite (rappel)",
+     "importance": 2,
+     "contenu": "$x_n\\to\\ell$ : $\\forall\\varepsilon>0,\\ \\exists n_0,\\ \\forall n\\geqslant n_0,\\ |x_n-\\ell|<\\varepsilon$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Caractérisation séquentielle",
+     "importance": 1,
+     "contenu": "$\\alpha=\\sup A$ ssi $\\alpha$ majore $A$ et il existe une suite d'éléments de $A$ qui converge vers $\\alpha$ (idem pour $\\inf$ avec un minorant)."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Déterminer sup / inf d'un ensemble",
+     "importance": 1,
+     "contenu": "1. Trouver un majorant candidat $\\alpha$ (inégalité).\n2. Montrer qu'il est optimal : exhiber une suite d'éléments de $A$ qui tend vers $\\alpha$.\n3. Pour le max : se demander si $\\alpha\\in A$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Exemples classiques",
+     "importance": 2,
+     "contenu": "Pour $A,B$ non vides majorées : $\\sup(A\\cup B)=\\max(\\sup A,\\sup B)$ et $\\sup(A+B)=\\sup A+\\sup B$. Pour une fonction : $\\sup_Af=\\sup f(A)$."
+    }
+   ]
+  },
+  {
+   "titre": "Archimède, partie entière, densité",
+   "elements": [
+    {
+     "type": "Proposition",
+     "nom": "Propriété archimédienne",
+     "importance": 1,
+     "contenu": "$\\forall x\\in\\mathbb{R}_+,\\ \\exists n\\in\\mathbb{N},\\ x<n$. Conséquence : $\\forall\\varepsilon>0,\\ \\forall A\\in\\mathbb{R}_+,\\ \\exists n,\\ A\\leqslant n\\varepsilon$ (donc $\\frac1n<\\varepsilon$ pour $n$ grand)."
+    },
+    {
+     "type": "Définition",
+     "nom": "Partie entière",
+     "importance": 1,
+     "contenu": "$\\lfloor x\\rfloor=\\max\\{k\\in\\mathbb{Z}\\,|\\,k\\leqslant x\\}$. Caractérisation : $n=\\lfloor x\\rfloor\\iff n\\in\\mathbb{Z}$ et $n\\leqslant x<n+1$. Donc $\\lfloor x\\rfloor\\leqslant x<\\lfloor x\\rfloor+1$ et $x-1<\\lfloor x\\rfloor\\leqslant x$. La fonction est croissante."
+    },
+    {
+     "type": "Définition",
+     "nom": "Valeur approchée",
+     "importance": 2,
+     "contenu": "$b$ approche $a$ à $\\varepsilon$ près si $|b-a|\\leqslant\\varepsilon$ ; par défaut si $b\\leqslant a$, par excès si $b\\geqslant a$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Approximations décimales",
+     "importance": 2,
+     "contenu": "$d_n=\\frac{\\lfloor10^na\\rfloor}{10^n}\\leqslant a<d_n+10^{-n}=d_n'$. $(d_n)$ croît, $(d_n')$ décroît, et les deux tendent vers $a$."
+    },
+    {
+     "type": "Définition",
+     "nom": "Densité",
+     "importance": 1,
+     "contenu": "$D$ est dense dans $\\mathbb{R}$ si tout intervalle ouvert non vide rencontre $D$ : $\\forall a<b,\\ \\exists d\\in D,\\ a<d<b$. Équivalent : tout réel est limite d'une suite d'éléments de $D$. Un tel intervalle contient alors une infinité d'éléments de $D$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Densité de $\\mathbb{D}$, $\\mathbb{Q}$, $\\mathbb{R}\\setminus\\mathbb{Q}$",
+     "importance": 1,
+     "contenu": "Entre deux réels $x<y$, il existe un décimal, un rationnel et un irrationnel."
+    },
+    {
+     "type": "Méthode",
+     "nom": "Montrer une densité",
+     "importance": 1,
+     "contenu": "Fixer $x<y$. Choisir un pas $\\frac1q$ (ou $\\frac{1}{2^n}$, $\\frac{1}{10^n}$) avec $\\frac1q<y-x$, puis $p=\\lfloor qx\\rfloor+1$ : $x<\\frac pq\\leqslant x+\\frac1q<y$."
+    },
+    {
+     "type": "Proposition",
+     "nom": "Description des segments",
+     "importance": 2,
+     "contenu": "Pour $a\\leqslant b$ : $[a,b]=\\{(1-t)a+tb,\\ t\\in[0,1]\\}$."
+    },
+    {
+     "type": "Théorème",
+     "nom": "Caractérisation des intervalles",
+     "importance": 1,
+     "contenu": "$I$ est convexe si $\\forall a,b\\in I,\\ a\\leqslant b\\Rightarrow[a,b]\\subset I$. Les intervalles de $\\mathbb{R}$ sont **exactement les parties convexes**. (Preuve : avec $a=\\inf I$, $b=\\sup I$, on montre $]a,b[\\subset I\\subset[a,b]$.)"
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "r": "Définition de $\\sup A$ ?",
+   "v": "Le plus petit des majorants de $A$ (s'il existe)."
+  },
+  {
+   "r": "Propriété de la borne supérieure ?",
+   "v": "Toute partie de $\\mathbb{R}$ non vide et majorée admet une borne supérieure."
+  },
+  {
+   "r": "Caractérisation de $\\alpha=\\sup A$ par les epsilons ?",
+   "v": "$\\alpha$ majore $A$ et $\\forall\\varepsilon>0,\\ \\exists x\\in A,\\ \\alpha-\\varepsilon<x$."
+  },
+  {
+   "r": "Caractérisation séquentielle de $\\alpha=\\sup A$ ?",
+   "v": "$\\alpha$ majore $A$ et il existe $(x_n)\\in A^{\\mathbb{N}}$ telle que $x_n\\to\\alpha$."
+  },
+  {
+   "r": "Différence entre max et sup ?",
+   "v": "Le max appartient à $A$ ; le sup pas forcément (ex. $\\sup[0,1[=1$, pas de max)."
+  },
+  {
+   "r": "Si $\\forall a\\in A,\\ a\\leqslant m$ ($A\\neq\\varnothing$), que dire de $\\sup A$ ?",
+   "v": "Il existe et $\\sup A\\leqslant m$."
+  },
+  {
+   "r": "Propriété archimédienne ?",
+   "v": "$\\forall x\\in\\mathbb{R}_+,\\ \\exists n\\in\\mathbb{N},\\ x<n$."
+  },
+  {
+   "r": "Définition de « $D$ dense dans $\\mathbb{R}$ » ?",
+   "v": "$\\forall a<b,\\ \\exists d\\in D,\\ a<d<b$ (équivalent : tout réel est limite d'une suite de $D$)."
+  },
+  {
+   "r": "Quels ensembles classiques sont denses dans $\\mathbb{R}$ ?",
+   "v": "$\\mathbb{D}$, $\\mathbb{Q}$ et $\\mathbb{R}\\setminus\\mathbb{Q}$."
+  },
+  {
+   "r": "Rationnel strictement entre $x$ et $y$ ($x<y$) ?",
+   "v": "Prendre $q$ avec $\\frac1q<y-x$, puis $\\frac{\\lfloor qx\\rfloor+1}{q}$."
+  },
+  {
+   "r": "Approximation décimale par défaut de $a$ à $10^{-n}$ ?",
+   "v": "$\\dfrac{\\lfloor10^na\\rfloor}{10^n}$"
+  },
+  {
+   "r": "Caractérisation des intervalles de $\\mathbb{R}$ ?",
+   "v": "Ce sont les parties convexes : $a,b\\in I$, $a\\leqslant b\\Rightarrow[a,b]\\subset I$."
+  },
+  {
+   "r": "$\\sup(A+B)$ ?",
+   "v": "$\\sup A+\\sup B$ (pour $A,B$ non vides majorées)."
+  },
+  {
+   "r": "Toute partie non vide de $\\mathbb{N}$… ?",
+   "v": "… admet un plus petit élément."
+  },
+  {
+   "r": "$\\inf\\left\\{\\frac1n,\\ n\\in\\mathbb{N}^*\\right\\}$ ? Est-ce un min ?",
+   "v": "$0$ ; non, $0$ n'est pas atteint."
+  }
+ ]
+}
