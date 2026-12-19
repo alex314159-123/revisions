@@ -1,5 +1,5 @@
 ﻿'use strict';
-const VERSION = '1.2';
+const VERSION = '1.3';
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const view = $('#view');
@@ -53,7 +53,7 @@ const addPhoto = (key, blob) => idb('photos', 'readwrite', s => s.add({ key, blo
 const delPhoto = id => idb('photos', 'readwrite', s => s.delete(id));
 
 /* ---------- Contenu ---------- */
-let CH = [], CORR = {};
+let CH = [], CORR = {}, EN = { themes: [] };
 const getJSON = u => fetch(u).then(r => r.json()).catch(() => null);
 async function loadContent() {
   let base = [];
@@ -62,7 +62,8 @@ async function loadContent() {
     base = await Promise.all(idx.map(f => fetch('data/' + f).then(r => r.json())));
     base.forEach(c => { c.pdf = `pdf/${c.id}.pdf`; });
   } catch (e) { console.warn('Contenu intégré indisponible', e); }
-  CORR = (await getJSON('corr/index.json')) || {};
+  [CORR, EN] = await Promise.all([getJSON('corr/index.json'), getJSON('data/anglais.json')]);
+  CORR ||= {}; EN ||= { themes: [] };
   const imp = (await idb('content', 'readonly', s => s.getAll())) || [];
   const m = new Map();
   [...base, ...imp].forEach(c => m.set(c.id, c));
@@ -204,13 +205,29 @@ function allCards(chId) {
   }
   return out;
 }
+// Vocabulaire d'anglais : chaque mot donne 2 cartes (anglais → français et français → anglais)
+function engCards(themeId) {
+  const out = [];
+  for (const th of EN.themes) {
+    if (themeId && th.id !== themeId) continue;
+    const g = { id: 'en-' + th.id, code: th.titre, titre: th.fr };
+    th.mots.forEach(([en, fr], i) => {
+      out.push({ id: `en|${th.id}|${i}|ef`, r: `**${en}**`, v: fr, ch: g, meta: `${th.titre} · anglais → français`, dir: 0 });
+      out.push({ id: `en|${th.id}|${i}|fe`, r: `**${fr}**`, v: en, ch: g, meta: `${th.titre} · français → anglais`, dir: 1 });
+    });
+  }
+  return out;
+}
+const cardsFor = scope => scope === 'en' ? engCards(null) : scope.startsWith('en:') ? engCards(scope.slice(3)) : allCards(scope === 'all' ? null : scope);
 function cardQueue(scope) {
   const t = today();
-  const cs = allCards(scope === 'all' ? null : scope);
+  const cs = cardsFor(scope);
   const due = cs.filter(k => S.cards[k.id] && S.cards[k.id].due <= t)
     .sort((a, b) => S.cards[a.id].due.localeCompare(S.cards[b.id].due));
   let nw = cs.filter(k => !S.cards[k.id]);
-  if (scope === 'all') {
+  // Anglais : un mot nouveau est d'abord vu dans le sens anglais → français, le sens inverse vient après
+  if (scope.startsWith('en')) nw.sort((a, b) => a.dir - b.dir);
+  if (scope === 'all' || scope === 'en') {
     // Cartes jamais vues : toutes proposées (pas de limite), en alternant les chapitres
     const by = new Map();
     nw.forEach(k => { if (!by.has(k.ch.id)) by.set(k.ch.id, []); by.get(k.ch.id).push(k); });
@@ -220,8 +237,8 @@ function cardQueue(scope) {
   }
   return [...due, ...nw];
 }
-const cardCounts = () => {
-  const t = today(), cs = allCards(null);
+const cardCounts = (scope = 'all') => {
+  const t = today(), cs = cardsFor(scope);
   return { due: cs.filter(k => S.cards[k.id] && S.cards[k.id].due <= t).length, nw: cs.filter(k => !S.cards[k.id]).length };
 };
 function rateCard(id, r) {
@@ -348,6 +365,13 @@ function vToday() {
   h += n ? row('#/cards/all', '◆', `${n} carte${n > 1 ? 's' : ''} à revoir aujourd'hui`,
       [due ? `${due} à revoir` : '', nw ? `${nw} jamais vue${nw > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · '))
     : `<div class="empty">Aucune carte à revoir aujourd'hui. Bravo !</div>`;
+
+  const en = cardCounts('en');
+  if (en.due + en.nw) {
+    h += `<h2 class="sec">Anglais</h2>`;
+    h += row('#/cards/en', 'EN', `${en.due + en.nw} carte${en.due + en.nw > 1 ? 's' : ''} de vocabulaire`,
+      [en.due ? `${en.due} à revoir` : '', en.nw ? `${en.nw} jamais vue${en.nw > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · '));
+  }
 
   h += `<h2 class="sec">DS</h2>`;
   if (S.ds?.chapters?.length) {
@@ -660,21 +684,45 @@ function vFiche(id) {
   $$('.seg button', view).forEach(b => b.onclick = () => { S.settings.essOnly = b.dataset.e === '1'; save(); vFiche(id); });
 }
 
+/* ---------- Vue : anglais (vocabulaire de khôlle) ---------- */
+function vAnglais() {
+  setHeader('Anglais');
+  const t = today();
+  const all = cardCounts('en');
+  let h = `<p class="m" style="margin-top:14px">Vocabulaire simple et réutilisable pour la khôlle, par thème. Chaque mot est demandé dans les deux sens : anglais → français, puis français → anglais.</p>`;
+  if (all.due + all.nw) h += row('#/cards/en', 'EN', `Réviser ${all.due + all.nw} cartes`, `Tous les thèmes${all.due ? ` · ${all.due} à revoir` : ''}`);
+  h += `<h2 class="sec">Thèmes</h2>`;
+  for (const th of EN.themes) {
+    const ks = engCards(th.id);
+    const seen = ks.filter(k => S.cards[k.id]).length;
+    const due = ks.filter(k => S.cards[k.id] && S.cards[k.id].due <= t).length;
+    h += row(`#/cards/en:${th.id}`, th.mots.length, esc(th.titre), `${esc(th.fr)} · ${seen}/${ks.length} cartes vues${due ? ` · ${due} à revoir` : ''}`);
+  }
+  h += `<details class="hint" style="margin-top:22px"><summary>Rappel : méthode de la khôlle</summary><div>
+    <b>Préparation (brouillon)</b> : ne pas tout écrire. Noter le vocabulaire clé, classer les idées par thème (society, economy, environment, science, politics), puis le plan.<br>
+    <b>Intro</b> : accroche, source et date, titre du document, sujet principal, problématique.<br>
+    <b>Compte rendu</b> : restitution structurée (pas linéaire) : causes / conséquences, avantages / inconvénients, solutions… avec chiffres et exemples. Reformuler, ne pas paraphraser.<br>
+    <b>Transition</b> : « Now I am going to comment on… » puis annonce du plan.<br>
+    <b>Commentaire</b> : enjeu du document, point de vue et ton du journaliste, culture générale et actualité, conclusion avec ouverture.<br>
+    <b>À l'oral</b> : regarder l'examinateur, ne pas lire ses notes, mains posées, débit régulier.</div></details>`;
+  view.innerHTML = h;
+}
+
 function vCards(scope) {
   setHeader('Flashcards', true);
   let q = cardQueue(scope), free = false;
-  if (!q.length && scope !== 'all') { q = shuffle(allCards(scope)); free = true; }
+  if (!q.length && scope !== 'all' && scope !== 'en') { q = shuffle(cardsFor(scope)); free = true; }
   if (!q.length) { view.innerHTML = `<div class="empty">Rien à revoir. Reviens demain !</div>`; return; }
   let i = 0;
   const again = new Set();
   const show = () => {
     if (i >= q.length) {
-      view.innerHTML = `<div class="empty big">Session terminée ✓<br><br><a class="btn" href="#/today">Retour</a></div>`;
+      view.innerHTML = `<div class="empty big">Session terminée ✓<br><br><a class="btn" href="#/${scope.startsWith('en') ? 'anglais' : 'today'}">Retour</a></div>`;
       return;
     }
     const k = q[i];
     view.innerHTML = `<div class="prog"><div style="width:${(i / q.length) * 100}%"></div></div>
-      <p class="meta">Ch. ${esc(k.ch.code)} · ${esc(k.ch.titre)}${free ? ' · révision libre' : ''} — ${i + 1}/${q.length}</p>
+      <p class="meta">${k.meta ? esc(k.meta) : `Ch. ${esc(k.ch.code)} · ${esc(k.ch.titre)}`}${free ? ' · révision libre' : ''} — ${i + 1}/${q.length}</p>
       <div class="card" id="card"><div class="recto">${rich(k.r)}</div><div class="verso hidden">${rich(k.v)}</div></div>
       <button class="btn wide" id="flip">Voir la réponse</button>
       <div class="rb hidden" id="rb">${RATINGS.map(([key, l]) => `<button data-r="${key}" class="r-${key}">${l}</button>`).join('')}</div>
@@ -819,6 +867,7 @@ function render() {
   const [r, a, b] = parts;
   let tab = { today: 'today', ds: 'today', chapters: 'chapters', chapter: 'chapters', ex: 'chapters', fiches: 'fiches', fiche: 'fiches', cards: 'fiches' }[r] || '';
   if ((r === 'ex' && (q.has('s') || q.has('ds'))) || (r === 'cards' && a === 'all')) tab = 'today';
+  if (r === 'anglais' || (r === 'cards' && a?.startsWith('en'))) tab = 'anglais';
   $$('#tabs button').forEach(x => x.classList.toggle('on', x.dataset.tab === tab));
   window.scrollTo(0, 0);
   switch (r) {
@@ -827,6 +876,7 @@ function render() {
     case 'chapter': return vChapter(a);
     case 'ex': return vEx(a, b, q.has('s') ? +q.get('s') : null, q.has('ds'));
     case 'ds': return vDS(a === 'edit');
+    case 'anglais': return vAnglais();
     case 'fiches': return vFiches();
     case 'fiche': return vFiche(a);
     case 'cards': return vCards(a || 'all');

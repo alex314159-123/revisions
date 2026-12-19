@@ -1,0 +1,92 @@
+{
+"themes": [
+{ "id": "society", "titre": "Society", "fr": "Société", "mots": [
+["society", "la société"], ["people (+ verbe au pluriel)", "les gens"], ["a citizen", "un citoyen"], ["the population", "la population"], ["a community", "une communauté"],
+["inequality", "l'inégalité"], ["equality", "l'égalité"], ["poverty", "la pauvreté"], ["the poor / the rich", "les pauvres / les riches"], ["wealth", "la richesse"],
+["homeless", "sans-abri"], ["housing", "le logement"], ["unemployment", "le chômage"], ["the middle class", "la classe moyenne"], ["the working class", "la classe ouvrière"],
+["education", "l'éducation, l'enseignement"], ["a school dropout", "un élève qui décroche"], ["a degree", "un diplôme (universitaire)"], ["tuition fees", "les frais de scolarité"], ["health", "la santé"],
+["healthcare", "les soins médicaux"], ["mental health", "la santé mentale"], ["the elderly", "les personnes âgées"], ["young people", "les jeunes"], ["a generation", "une génération"],
+["gender equality", "l'égalité hommes-femmes"], ["women's rights", "les droits des femmes"], ["discrimination", "la discrimination"], ["racism", "le racisme"], ["a minority", "une minorité"],
+["immigration", "l'immigration"], ["an immigrant", "un immigré"], ["a refugee", "un réfugié"], ["to integrate", "intégrer, s'intégrer"], ["diversity", "la diversité"],
+["violence", "la violence"], ["crime", "la criminalité"], ["a crime", "un délit, un crime"], ["safety", "la sécurité (physique)"], ["the police", "la police"],
+["social media", "les réseaux sociaux"], ["addiction", "l'addiction, la dépendance"], ["loneliness", "la solitude"], ["well-being", "le bien-être"], ["a lifestyle", "un mode de vie"],
+["a family", "une famille"], ["a single-parent family", "une famille monoparentale"], ["to raise children", "élever des enfants"], ["values", "les valeurs"], ["a tradition", "une tradition"],
+["religion", "la religion"], ["freedom of speech", "la liberté d'expression"], ["a debate", "un débat"], ["public opinion", "l'opinion publique"], ["a survey / a poll", "un sondage"],
+["to fight against", "lutter contre"], ["to improve", "améliorer"], ["to deal with", "faire face à, gérer"], ["an issue", "un problème, une question"], ["a challenge", "un défi"],
+["to raise awareness", "sensibiliser"], ["a charity", "une association caritative"], ["volunteering", "le bénévolat"], ["solidarity", "la solidarité"], ["to help", "aider"]
+]},
+{ "id": "environment", "titre": "Environment", "fr": "Environnement", "mots": [
+["the environment", "l'environnement"], ["climate change", "le changement climatique"], ["global warming", "le réchauffement climatique"], ["greenhouse gases", "les gaz à effet de serre"], ["carbon dioxide (CO2)", "le dioxyde de carbone"],
+["emissions", "les émissions"], ["to reduce", "réduire"], ["pollution", "la pollution"], ["to pollute", "polluer"], ["air quality", "la qualité de l'air"],
+["fossil fuels", "les énergies fossiles"], ["oil", "le pétrole"], ["coal", "le charbon"], ["gas", "le gaz"], ["renewable energy", "les énergies renouvelables"],
+["solar panels", "les panneaux solaires"], ["wind turbines", "les éoliennes"], ["nuclear power", "l'énergie nucléaire"], ["energy saving", "les économies d'énergie"], ["to waste", "gaspiller"],
+["waste", "les déchets ; le gaspillage"], ["plastic", "le plastique"], ["to recycle", "recycler"], ["recycling", "le recyclage"], ["a landfill", "une décharge"],
+["biodiversity", "la biodiversité"], ["an endangered species", "une espèce menacée"], ["extinction", "l'extinction (disparition)"], ["wildlife", "la faune sauvage"], ["deforestation", "la déforestation"],
+["a forest", "une forêt"], ["the ocean", "l'océan"], ["sea level rise", "la montée du niveau de la mer"], ["melting ice", "la fonte des glaces"], ["a drought", "une sécheresse"],
+["a flood", "une inondation"], ["a heatwave", "une canicule"], ["a wildfire", "un feu de forêt"], ["a storm", "une tempête"], ["a natural disaster", "une catastrophe naturelle"],
+["water shortage", "la pénurie d'eau"], ["sustainable", "durable"], ["sustainable development", "le développement durable"], ["eco-friendly", "écologique, respectueux de l'environnement"], ["green", "vert, écologique"],
+["organic food", "la nourriture bio"], ["to protect", "protéger"], ["to save the planet", "sauver la planète"], ["the carbon footprint", "l'empreinte carbone"], ["public transport", "les transports en commun"],
+["an electric car", "une voiture électrique"], ["to cycle", "faire du vélo"], ["a climate activist", "un militant pour le climat"], ["a climate summit", "un sommet sur le climat"], ["the Paris Agreement", "l'accord de Paris"],
+["a carbon tax", "une taxe carbone"], ["future generations", "les générations futures"], ["to take action", "agir"], ["it is high time we acted", "il est grand temps d'agir"], ["irreversible", "irréversible"]
+]},
+{ "id": "economy", "titre": "Economy", "fr": "Économie", "mots": [
+["the economy", "l'économie (d'un pays)"], ["economics", "l'économie (la science)"], ["economic", "économique (de l'économie)"], ["cheap / inexpensive", "bon marché"], ["expensive", "cher"],
+["growth", "la croissance"], ["a recession", "une récession"], ["a crisis", "une crise"], ["inflation", "l'inflation"], ["prices", "les prix"],
+["the cost of living", "le coût de la vie"], ["purchasing power", "le pouvoir d'achat"], ["a salary / wages", "un salaire"], ["to earn money", "gagner de l'argent"], ["to spend money", "dépenser de l'argent"],
+["to save money", "économiser"], ["income", "le revenu"], ["taxes", "les impôts, les taxes"], ["a taxpayer", "un contribuable"], ["debt", "la dette"],
+["a loan", "un prêt"], ["a bank", "une banque"], ["an investment", "un investissement"], ["to invest in", "investir dans"], ["profit", "le bénéfice"],
+["a company / a firm", "une entreprise"], ["a business", "une entreprise ; les affaires"], ["a start-up", "une start-up"], ["a multinational", "une multinationale"], ["a CEO", "un PDG"],
+["an employee", "un employé"], ["an employer", "un employeur"], ["a worker", "un travailleur, un ouvrier"], ["a job", "un emploi"], ["to hire", "embaucher"],
+["to fire / to lay off", "licencier"], ["unemployed", "au chômage"], ["a strike", "une grève"], ["a trade union", "un syndicat"], ["working conditions", "les conditions de travail"],
+["the market", "le marché"], ["supply and demand", "l'offre et la demande"], ["trade", "le commerce"], ["to export / to import", "exporter / importer"], ["globalisation", "la mondialisation"],
+["a consumer", "un consommateur"], ["consumption", "la consommation"], ["a customer", "un client"], ["to buy / to sell", "acheter / vendre"], ["online shopping", "les achats en ligne"],
+["a brand", "une marque"], ["advertising", "la publicité"], ["competition", "la concurrence"], ["a competitor", "un concurrent"], ["a shortage", "une pénurie"],
+["wealth gap", "l'écart de richesse"], ["the minimum wage", "le salaire minimum"], ["a budget", "un budget"], ["public spending", "les dépenses publiques"], ["to grow", "croître, augmenter"],
+["to increase / to rise", "augmenter"], ["to decrease / to fall", "baisser, diminuer"], ["a rate", "un taux"], ["the unemployment rate", "le taux de chômage"], ["a figure", "un chiffre"]
+]},
+{ "id": "science", "titre": "Science and Technology", "fr": "Sciences et technologies", "mots": [
+["science", "la science"], ["a scientist", "un scientifique"], ["research", "la recherche"], ["a researcher", "un chercheur"], ["a study", "une étude"],
+["an experiment", "une expérience (scientifique)"], ["a discovery", "une découverte"], ["to discover", "découvrir"], ["an invention", "une invention"], ["to invent", "inventer"],
+["technology", "la technologie"], ["a device", "un appareil"], ["a smartphone", "un smartphone"], ["a screen", "un écran"], ["screen time", "le temps d'écran"],
+["the Internet", "Internet"], ["a website", "un site web"], ["an app", "une application"], ["software", "le logiciel"], ["a computer", "un ordinateur"],
+["artificial intelligence (AI)", "l'intelligence artificielle (IA)"], ["a robot", "un robot"], ["automation", "l'automatisation"], ["to replace", "remplacer"], ["an algorithm", "un algorithme"],
+["data", "les données"], ["privacy", "la vie privée"], ["personal data", "les données personnelles"], ["cybersecurity", "la cybersécurité"], ["a hacker", "un pirate informatique"],
+["fake news", "les fausses informations"], ["misinformation", "la désinformation"], ["a social network", "un réseau social"], ["a user", "un utilisateur"], ["to share", "partager"],
+["to connect", "connecter, se connecter"], ["online / offline", "en ligne / hors ligne"], ["to download", "télécharger"], ["digital", "numérique"], ["the digital divide", "la fracture numérique"],
+["innovation", "l'innovation"], ["progress", "le progrès"], ["a breakthrough", "une avancée majeure"], ["a tool", "un outil"], ["efficient", "efficace"],
+["medicine", "la médecine ; un médicament"], ["a vaccine", "un vaccin"], ["a disease", "une maladie"], ["a cure", "un remède"], ["genetics", "la génétique"],
+["space exploration", "l'exploration spatiale"], ["a satellite", "un satellite"], ["a rocket", "une fusée"], ["engineering", "l'ingénierie"], ["an engineer", "un ingénieur"],
+["to develop", "développer"], ["to improve", "améliorer"], ["useful", "utile"], ["harmful", "nocif, dangereux"], ["ethics", "l'éthique"],
+["a risk", "un risque"], ["to rely on", "dépendre de, compter sur"], ["to monitor", "surveiller"], ["surveillance", "la surveillance"], ["a tech giant", "un géant de la tech"]
+]},
+{ "id": "politics", "titre": "Politics", "fr": "Politique", "mots": [
+["politics", "la politique (en général)"], ["a policy", "une politique (mesure précise)"], ["political", "politique (adjectif)"], ["a politician", "un homme / une femme politique"], ["the government", "le gouvernement"],
+["a democracy", "une démocratie"], ["democratic", "démocratique"], ["a dictatorship", "une dictature"], ["a country", "un pays"], ["a state", "un État"],
+["the President", "le président"], ["the Prime Minister", "le Premier ministre"], ["a minister", "un ministre"], ["Parliament", "le Parlement"], ["Congress", "le Congrès (États-Unis)"],
+["an election", "une élection"], ["to vote", "voter"], ["a voter", "un électeur"], ["the right to vote", "le droit de vote"], ["a candidate", "un candidat"],
+["to run for president", "se présenter à la présidentielle"], ["to win / to lose", "gagner / perdre"], ["a campaign", "une campagne"], ["a political party", "un parti politique"], ["left-wing / right-wing", "de gauche / de droite"],
+["the opposition", "l'opposition"], ["a law", "une loi"], ["to pass a law", "voter, adopter une loi"], ["a bill", "un projet de loi"], ["a reform", "une réforme"],
+["power", "le pouvoir"], ["to be in power", "être au pouvoir"], ["a leader", "un dirigeant"], ["the people", "le peuple"], ["rights", "les droits"],
+["human rights", "les droits de l'homme"], ["freedom", "la liberté"], ["justice", "la justice"], ["a court", "un tribunal"], ["the Supreme Court", "la Cour suprême"],
+["a protest / a demonstration", "une manifestation"], ["a protester", "un manifestant"], ["to protest against", "protester contre"], ["a referendum", "un référendum"], ["Brexit", "le Brexit"],
+["the European Union (EU)", "l'Union européenne (UE)"], ["foreign policy", "la politique étrangère"], ["a war", "une guerre"], ["peace", "la paix"], ["a conflict", "un conflit"],
+["an ally", "un allié"], ["a treaty", "un traité"], ["sanctions", "les sanctions"], ["a border", "une frontière"], ["security", "la sécurité"],
+["corruption", "la corruption"], ["a scandal", "un scandale"], ["to resign", "démissionner"], ["trust", "la confiance"], ["populism", "le populisme"],
+["the far right", "l'extrême droite"], ["a debate", "un débat"], ["to support", "soutenir"], ["to oppose", "s'opposer à"], ["a decision", "une décision"]
+]},
+{ "id": "kholle", "titre": "Khôlle : phrases utiles", "fr": "Expressions pour présenter et commenter", "mots": [
+["This document is an article from The Guardian", "Ce document est un article du Guardian"], ["It was published on (date)", "Il a été publié le (date)"], ["It was written by…", "Il a été écrit par…"], ["The article deals with…", "L'article traite de…"], ["The main topic is…", "Le sujet principal est…"],
+["The journalist explains that…", "Le journaliste explique que…"], ["The author points out that…", "L'auteur souligne que…"], ["According to the journalist,…", "D'après le journaliste,…"], ["The aim of the article is to…", "Le but de l'article est de…"], ["to inform / to denounce / to convince", "informer / dénoncer / convaincre"],
+["We may wonder whether…", "On peut se demander si…"], ["This raises the question of…", "Cela soulève la question de…"], ["To begin with,…", "Pour commencer,…"], ["First / Then / Finally", "D'abord / Ensuite / Enfin"], ["Moreover / Furthermore", "De plus"],
+["However", "Cependant"], ["On the one hand… on the other hand…", "D'un côté… de l'autre…"], ["Whereas / While", "Alors que, tandis que"], ["Therefore / As a result", "Par conséquent"], ["Because of…", "À cause de…"],
+["Thanks to…", "Grâce à…"], ["For instance / For example", "Par exemple"], ["such as", "tel(le)s que"], ["In other words", "En d'autres termes"], ["To sum up", "Pour résumer"],
+["In a nutshell", "En bref"], ["Now I am going to comment on the article", "Je vais maintenant commenter l'article"], ["I will focus on two aspects", "Je vais me concentrer sur deux aspects"], ["To conclude,…", "Pour conclure,…"], ["In my opinion / I think that…", "À mon avis / Je pense que…"],
+["I agree with… / I disagree with…", "Je suis d'accord avec… / Je ne suis pas d'accord avec…"], ["It is true that…, but…", "Il est vrai que…, mais…"], ["It depends on…", "Cela dépend de…"], ["either… or…", "soit… soit…"], ["neither… nor…", "ni… ni…"],
+["entirely", "entièrement"], ["to highlight", "mettre en évidence"], ["to tackle an issue", "s'attaquer à un problème"], ["a key issue", "un enjeu majeur"], ["the advantages and drawbacks", "les avantages et les inconvénients"],
+["the causes and consequences", "les causes et les conséquences"], ["a solution", "une solution"], ["a statistic / a figure", "une statistique / un chiffre"], ["a witness / a testimony", "un témoin / un témoignage"], ["the headline", "le titre (d'un article)"],
+["the reader", "le lecteur"], ["biased", "partial, orienté"], ["neutral", "neutre"], ["As far as I'm concerned,…", "En ce qui me concerne,…"], ["This reminds me of…", "Cela me rappelle…"],
+["To open the debate,…", "Pour ouvrir le débat,…"], ["Could you repeat the question, please?", "Pourriez-vous répéter la question, s'il vous plaît ?"], ["Let me think for a second", "Laissez-moi réfléchir une seconde"], ["That's a good question", "C'est une bonne question"], ["to discover (discovered)", "découvrir (découvert)"],
+["it can be facilitated (≠ can be facilitate)", "cela peut être facilité"], ["people explain (≠ people explains)", "les gens expliquent (people = pluriel)"], ["to ask somebody something", "demander quelque chose à quelqu'un"], ["to be able to", "être capable de, pouvoir"], ["the evolution is important (≠ are)", "l'évolution est importante"]
+]}
+]
+}
