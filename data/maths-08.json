@@ -790,6 +790,13 @@
    ]
   },
   {
+   "num": "8.6",
+   "titre": "Injection — Surjection — Bijection (rappel)",
+   "enonce": "1. La fonction $\\ln:\\mathbb{R}_+^*\\to\\mathbb{R}$ est une bijection et sa bijection réciproque est $\\exp:\\mathbb{R}\\to\\mathbb{R}_+^*$.\n2. L’application $\\mathbb{R}_+\\to\\mathbb{R}_+,\\ x\\mapsto\\sqrt x$ est bijective, tout comme $\\mathbb{R}_+\\to\\mathbb{R}_+,\\ x\\mapsto x^2$.",
+   "questions": [],
+   "lecture": true
+  },
+  {
    "num": "8.7",
    "titre": "Injection — Surjection — Bijection (rappel)",
    "enonce": "Soit $u:\\mathbb{R}^2\\to\\mathbb{R}^2,\\ (x,y)\\mapsto(x+y,2x+3y)$. Montrer que $u$ est bijective et déterminer sa bijection réciproque.",
@@ -807,6 +814,34 @@
      "t": "On suppose $I\\neq\\varnothing$. Montrer que si $f$ est injective, alors $f\\Big(\\bigcap_{i\\in I}A_i\\Big)=\\bigcap_{i\\in I}f(A_i)$."
     }
    ]
+  },
+  {
+   "num": "8.9",
+   "titre": "Définitions",
+   "enonce": "1. L’égalité sur $E$ est une relation binaire.\n2. La relation $\\leqslant$ sur $\\mathbb{R}$ est une relation binaire.\n3. La relation $\\perp$ sur l’ensemble des droites du plan est une relation binaire.\n4. La divisibilité sur $\\mathbb{N}$ est une relation binaire. Elle induit la relation d’égalité sur l’ensemble des nombres premiers.\n5. Soit $f:E\\to E$ une application. Elle définit une relation binaire $\\mathcal{R}_f$ sur $E$ par : $\\forall(x,y)\\in E^2,\\ x\\,\\mathcal{R}_f\\,y\\iff y=f(x)$.",
+   "questions": [],
+   "lecture": true
+  },
+  {
+   "num": "8.10",
+   "titre": "Définitions",
+   "enonce": "1. La relation $=$ sur $E$ est réflexive, transitive, symétrique et antisymétrique. C’est la seule.\n2. La relation $\\leqslant$ sur $\\mathbb{R}$ est réflexive, transitive et antisymétrique, mais pas symétrique.\n3. La relation $\\perp$ sur l’ensemble des droites du plan est symétrique, mais ni réflexive, ni transitive, ni antisymétrique.",
+   "questions": [],
+   "lecture": true
+  },
+  {
+   "num": "8.11",
+   "titre": "Relations d’équivalence",
+   "enonce": "1. L’égalité est une relation d’équivalence sur $E$.\n2. La relation $/\\!/$ (parallélisme) sur l’ensemble des droites est une relation d’équivalence.\n3. La relation $\\sim$ définie par : pour tout $(A,B,C,D)\\in\\mathcal{P}^4$, $(A,B)\\sim(C,D)$ ssi $ABDC$ est un parallélogramme, est une relation d’équivalence sur $\\mathcal{P}^2$.",
+   "questions": [],
+   "lecture": true
+  },
+  {
+   "num": "8.12",
+   "titre": "Définition",
+   "enonce": "1. La relation $\\leqslant$ sur $\\mathbb{R}$ est une relation d’ordre total.\n2. La relation $\\geqslant$ sur $\\mathbb{R}$ est une relation d’ordre total.\n3. La relation $\\mid$ sur $\\mathbb{N}$ est une relation d’ordre partiel, mais pas sur $\\mathbb{Z}$.\n4. La relation $\\subset$ est une relation d’ordre sur $\\mathcal{P}(E)$. Cet ordre est total si $E$ possède au plus un élément, et non total sinon.\n5. Si $(E,\\preccurlyeq)$ est un ensemble ordonné, la relation $\\succcurlyeq$ définie par $x\\succcurlyeq y\\iff y\\preccurlyeq x$ est une relation d’ordre sur $E$, appelée ordre opposé.",
+   "questions": [],
+   "lecture": true
   },
   {
    "num": "8.13",

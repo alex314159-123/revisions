@@ -902,6 +902,13 @@
    "questions": []
   },
   {
+   "num": "10.18",
+   "titre": "Suites adjacentes",
+   "enonce": "1. Les applications $\\mathbb{N}\\to\\mathbb{N},\\ n\\mapsto n+1$, $n\\mapsto 2n$ et $n\\mapsto 2n+1$ sont des extractrices.\n2. Si $\\varphi:\\mathbb{N}\\to\\mathbb{N}$ est une extractrice, alors $\\varphi(\\mathbb{N})$ est une partie infinie de $\\mathbb{N}$, car $\\varphi$ est injective (strictement croissante), donc $\\varphi$ réalise une bijection de $\\mathbb{N}$ sur $\\varphi(\\mathbb{N})$.\n3. Si $A$ est une partie infinie de $\\mathbb{N}$, il existe une unique extractrice $\\varphi$ telle que $\\varphi(\\mathbb{N})=A$. La donnée d’une extractrice équivaut donc à celle d’une partie infinie de $\\mathbb{N}$.",
+   "questions": [],
+   "lecture": true
+  },
+  {
    "num": "10.19",
    "titre": "Suites adjacentes",
    "enonce": "Soit $u$ une suite réelle non majorée. Montrer que l’on peut en extraire une sous-suite divergeant vers $+\\infty$.",

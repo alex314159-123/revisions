@@ -1,5 +1,5 @@
 ﻿'use strict';
-const VERSION = '1.3';
+const VERSION = '1.4';
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const view = $('#view');
@@ -89,7 +89,7 @@ function tex(t, display) {
   if (!display && /\\(sum|prod|int|bigcup|bigcap|lim|frac|binom)(?![a-zA-Z])/.test(t)) t = '\\displaystyle ' + t;
   try { return katex.renderToString(t, { displayMode: display, throwOnError: false }); } catch { return esc(t); }
 }
-const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|\n)- /g, '$1• ').replace(/\n/g, '<br>');
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*([^*\n]+?)\*/g, '<i>$1</i>').replace(/(^|\n)- /g, '$1• ').replace(/\n/g, '<br>');
 function rich(s = '') {
   let out = '', last = 0;
   for (const m of String(s).matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)) {
@@ -420,7 +420,7 @@ async function vEx(cid, exn, slotIdx, ds) {
   const photos = await photosFor(`${cid}|${exn}`);
   const prof = CORR[`${cid}|${exn}`];
   h += `<div class="actions">
-      <button class="btn" id="ai">Corriger avec l'IA</button>
+      ${ex.lecture ? '' : `<button class="btn" id="ai">Corriger avec l'IA</button>`}
       <button class="btn ghost" id="corr">Ma correction (cours)${photos.length ? ` (${photos.length})` : ''}</button>
       ${prof ? `<button class="btn ghost" id="prof">Correction du prof</button>` : ''}
     </div>`;
@@ -438,6 +438,8 @@ async function vEx(cid, exn, slotIdx, ds) {
         <div id="donebar" class="${shown.every(u => S.progress[u.id]?.lastDate === t) ? '' : 'hidden'}"><a class="btn wide" href="#/ds">Suivant →</a></div>`
       : `<p class="hintline">Raté : revient dans 3 jours · Difficile : 7 jours · Bien : 21 jours · Parfait : retiré</p>
         <div id="donebar" class="${slotDone(slot) ? '' : 'hidden'}"><a class="btn wide" href="#/today">Terminé ✓ Retour</a></div>`;
+  } else if (ex.lecture) {
+    h += `<p class="hintline">Exemple à connaître : il n'y a rien à rédiger, relis-le et retiens-le.</p>`;
   } else if (ex.exemple) {
     h += `<p class="hintline">Exemple du cours : proposé dans « Réviser un DS ».</p>`;
   } else if (ex.etoiles <= L) {
@@ -456,7 +458,7 @@ async function vEx(cid, exn, slotIdx, ds) {
     if (ds ? shown.every(u => S.progress[u.id]?.lastDate === t) : slotDone(slot)) $('#donebar').classList.remove('hidden');
   }));
   $$('[data-reset]', view).forEach(b => b.onclick = () => { delete S.progress[b.dataset.reset]; save(); render(); });
-  $('#ai').onclick = () => openAI(ch, ex, qs.filter(q => inSlot || !q.dur));
+  if ($('#ai')) $('#ai').onclick = () => openAI(ch, ex, qs.filter(q => inSlot || !q.dur));
   $('#corr').onclick = () => openPhotos(`${cid}|${exn}`, `${itemName(ex)} · ${ex.titre}`, n => {
     $('#corr').textContent = `Ma correction (cours)${n ? ` (${n})` : ''}`;
   });
@@ -564,9 +566,13 @@ function vChapter(id) {
   if (c.fiche?.length) h += row(`#/fiche/${c.id}`, '◆', 'Fiche et flashcards', `${(c.cartes || []).length} cartes`);
   const L = dayLevel();
   if (c.exemples?.length) {
-    h += `<details class="exl"><summary>Exemples du cours (${c.exemples.length})</summary>`;
-    for (const ex of c.exemples) h += row(`#/ex/${c.id}/${ex.num}`, esc(ex.num.slice(1)), esc(ex.titre), succeeded(`${c.id}|${ex.num}`) ? 'réussi' : S.progress[`${c.id}|${ex.num}`] ? 'à retravailler' : 'jamais fait');
-    h += `</details>`;
+    h += `<h2 class="sec">Exemples du cours</h2>`;
+    for (const ex of c.exemples) {
+      const us = units(c, ex);
+      const sub = ex.lecture ? 'à connaître · à lire'
+        : us.every(u => succeeded(u.id)) ? 'réussi' : us.some(u => S.progress[u.id]) ? 'à retravailler' : 'jamais fait';
+      h += row(`#/ex/${c.id}/${ex.num}`, esc(ex.num.slice(1)), esc(ex.titre), sub);
+    }
   }
   h += `<h2 class="sec">Feuille de TD</h2>`;
   for (const ex of c.exercices || []) {
@@ -586,7 +592,7 @@ function vChapter(id) {
 // Tous les exemples du cours et exercices des chapitres choisis. Les exemples comptent comme ★.
 function dsItems() {
   return (S.ds?.chapters || []).map(chap).filter(Boolean)
-    .flatMap(ch => [...(ch.exemples || []), ...(ch.exercices || [])].map(ex => [ch, ex]));
+    .flatMap(ch => [...(ch.exemples || []).filter(e => !e.lecture), ...(ch.exercices || [])].map(ex => [ch, ex]));
 }
 function dsState() {
   const items = dsItems(), L = levelOf(items);

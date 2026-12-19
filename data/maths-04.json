@@ -530,6 +530,13 @@
  ],
  "exemples": [
   {
+   "num": "4.1",
+   "titre": "Composition",
+   "enonce": "1. Si $f$ est dérivable et si $n\\in\\mathbb{N}^*$, alors $f^n$ est dérivable et $(f^n)'=nf'\\times f^{n-1}$.\n2. Si $f$ est dérivable et si $f>0$, $\\sqrt f$ est dérivable et $\\left(\\sqrt f\\right)'=\\frac{f'}{2\\sqrt f}$.",
+   "questions": [],
+   "lecture": true
+  },
+  {
    "num": "4.2",
    "titre": "Théorème des accroissements finis",
    "enonce": "Soit $x\\in\\mathbb{R}^*$. Montrer qu’il existe un réel $c$ strictement compris entre $0$ et $x$ tel que $\\sin(x)=x\\cos(c)$.",

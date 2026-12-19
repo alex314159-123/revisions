@@ -1143,6 +1143,13 @@
    "questions": []
   },
   {
+   "num": "3.4",
+   "titre": "Implication",
+   "enonce": "1. *Socrate est un homme. Tous les hommes sont mortels. Donc, Socrate est mortel.*\n2. **Attention à ne pas inverser les implications !** *Socrate est mortel. Tous les chats sont mortels. Donc, Socrate est un chat…*\n3. On sait que *toute fonction dérivable est continue*. On veut en déduire que $u:\\mathbb{R}\\to\\mathbb{R},\\ x\\mapsto x^2$ est continue. Notons $P(f)$ le prédicat ($f$ est dérivable) et $Q(f)$ le prédicat ($f$ est continue). Le résultat s'énonce : « pour toute fonction réelle $f$, $P(f)\\implies Q(f)$ ». Il suffit donc de vérifier $P(u)$ : fixons $a\\in\\mathbb{R}$ et $h\\in\\mathbb{R}^*$,\n$$\\frac{u(a+h)-u(a)}{h}=\\frac{a^2+2ah+h^2-a^2}{h}=2a+h\\xrightarrow[h\\to0]{}2a.$$\nAinsi $u$ est dérivable en tout $a\\in\\mathbb{R}$, donc dérivable, donc continue.",
+   "questions": [],
+   "lecture": true
+  },
+  {
    "num": "3.5",
    "titre": "Implication",
    "enonce": "Quelle est la négation de « si je porte des lunettes, alors je suis intelligent » ?",
@@ -1173,6 +1180,20 @@
      "t": "Soit $f:E\\to F$ telle qu’il existe $g:F\\to E$ telle que $f\\circ g=\\mathrm{Id}_F$. Montrer que $f$ est surjective. Est-elle nécessairement injective ?"
     }
    ]
+  },
+  {
+   "num": "3.8",
+   "titre": "Lois de composition interne",
+   "enonce": "L’addition, la multiplication, la soustraction dans $\\mathbb{R}$, la division dans $\\mathbb{R}^*$ sont des lois de composition interne.",
+   "questions": [],
+   "lecture": true
+  },
+  {
+   "num": "3.9",
+   "titre": "Corps",
+   "enonce": "1. $\\mathbb{Q}$ et $\\mathbb{R}$ munis de leurs additions et de leurs multiplications usuelles sont des corps.\n2. $\\mathbb{Z}$ muni de ses lois usuelles n’est pas un corps, car $(\\mathbb{Z}\\setminus\\{0\\},\\times)$ n’est pas un groupe : $2$ n’a pas d’inverse ($\\frac12$ n’est pas un entier !).",
+   "questions": [],
+   "lecture": true
   },
   {
    "num": "3.10",

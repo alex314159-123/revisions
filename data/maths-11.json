@@ -633,6 +633,13 @@
    "questions": []
   },
   {
+   "num": "11.3",
+   "titre": "Définition",
+   "enonce": "$(-7)\\wedge(-5)=1$ et $124\\wedge32=4$.",
+   "questions": [],
+   "lecture": true
+  },
+  {
    "num": "11.4",
    "titre": "Propriétés",
    "enonce": "Calculer $294\\wedge105$ et $(2n)\\wedge(3n+1)$ pour tout $n\\in\\mathbb{N}$.",
@@ -669,6 +676,13 @@
    "titre": "PGCD de plusieurs entiers",
    "enonce": "Résoudre l’équation $x^2+y^2=3z^2$ d’inconnue $(x,y,z)\\in\\mathbb{Z}^3$.",
    "questions": []
+  },
+  {
+   "num": "11.8",
+   "titre": "PGCD de plusieurs entiers",
+   "enonce": "$6\\vee9=18$, $(-7)\\vee(-5)=35$ et $124\\vee32=992$.",
+   "questions": [],
+   "lecture": true
   },
   {
    "num": "11.9",
